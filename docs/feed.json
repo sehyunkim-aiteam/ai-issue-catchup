@@ -1,7 +1,187 @@
 {
  "version": 4,
- "generated_at": "2026-11-28T17:34:16+00:00",
+ "generated_at": "2026-11-28T23:42:04+00:00",
  "items": [
+  {
+   "id": "88a4c9939257",
+   "url": "https://news.hada.io/topic?id=38024",
+   "title": "Patrick Collison, 거리 시설물에 대해서는 틀렸습니다!",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-11-28T22:40:57+00:00",
+   "image": "https://social.news.hada.io/topic/38024/pdd0305b2230cc2917c34eaa188462ac",
+   "summary": "거리 시설물이 투박해진 이유는 문화적 타락보다 유지관리 인건비 에서 찾을 수 있음.",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "aa9815c4a4ef",
+   "url": "https://news.hada.io/topic?id=38023",
+   "title": "Gmail의 외부 주소 ‘다른 주소로 메일 보내기’, 2027년 1월 종료",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-11-28T22:37:57+00:00",
+   "image": "https://social.news.hada.io/topic/38023/p722e98303963fdeae42f75b6f696a3d",
+   "summary": "Gmail이 2027년 1월부터 Google이 호스팅하지 않는 주소의 ‘Send as’ 기능 을 웹과 모바일 앱에서 제거함.",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "ebca2a01cf51",
+   "url": "https://news.hada.io/topic?id=38022",
+   "title": "이 경쟁은 불가피하지 않다",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-11-28T21:33:04+00:00",
+   "image": "https://social.news.hada.io/topic/38022/pa042e932b49d43a377deefab19aa408",
+   "summary": "AI가 사람의 작업을 돕던 도구에서 완성된 결과를 내놓는 시스템으로 바뀌면서, 인간이 주도하는 역할 이 줄고 통제하지 못할지도 모를 미래를 향한 경쟁이 진행되고 ",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "7ddd811506bb",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=679944",
+   "title": "한화에어로도 AI DC 시장 뛰어든 이유…무기 다음은 '군 데이터'",
+   "source": "블로터",
+   "source_id": "bloter",
+   "published_at": "2026-11-28T21:00:00+00:00",
+   "image": "https://cdn.bloter.net/news/thumbnail/202611/679944_295202_4545_v150.jpg",
+   "summary": "한화에어로스페이스가 경남 창원시에 군 전용 인공지능(AI) 데이터센터를 짓고 있다.",
+   "category": "business",
+   "buzz": 0
+  },
+  {
+   "id": "1bce179d56f7",
+   "url": "https://news.hada.io/topic?id=38021",
+   "title": "AI가 공개키 암호를 위협할 수 있다고 수학자들이 경고",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-11-28T20:50:22+00:00",
+   "image": "https://social.news.hada.io/topic/38021/p74f04315691ee08d044ccce50d18717",
+   "summary": "최근 몇 주간 AI가 인간이 수십 년 동안 풀지 못했던 수학 문제를 수십 개 해결하면서, 주요 수학자들이 현대 암호화 기술의 근간이 되는 수학적 난제 도 곧 풀릴",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "dcf0e93a3652",
+   "url": "https://news.hada.io/topic?id=38020",
+   "title": "Google, 곧 Android 개발자 주소를 전 세계에 공개",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-11-28T20:47:22+00:00",
+   "image": "https://social.news.hada.io/topic/38020/pf8c1b33e900a7bac5c9402e398549f8",
+   "summary": "Google은 2027년 3월 1일 부터 거래 사업자(trader)로 분류된 Android 개발자의 전화번호와 주소를 앱과 함께 전 세계 사용자에게 공개할 예정임",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "258ba1eb9b72",
+   "url": "https://news.hada.io/topic?id=38019",
+   "title": "Physics Breakthrough Simulator - AI에 “계속해”를 반복해 물리학을 뒤집는 풍자 클릭 게임",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-11-28T20:44:21+00:00",
+   "image": "https://social.news.hada.io/topic/38019/pd0fff1f02c14a73bb712bf4c2cf1548",
+   "summary": "AI 도우미에게 “yes, keep going”을 반복 해 물리학의 돌파구에 도달한다는 설정의 풍자 클릭 게임임 돌파구에 도달하기 위한 목표는 프롬프트 2,000",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "30b5c0f6d222",
+   "url": "https://news.hada.io/topic?id=38018",
+   "title": "Show HN: Luciole Mono - 가독성을 고려해 설계한 터미널 글꼴",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-11-28T20:41:21+00:00",
+   "image": "https://social.news.hada.io/topic/38018/pcb9e1433f189b914627c2764b2be8f4",
+   "summary": "Luciole Mono 는 시각장애 독자를 위해 설계된 Luciole의 디자인을 고정폭 격자에 맞춘 터미널/코드용 글꼴임 혼동하기 쉬운 문자를 구분하도록 숫자 0",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "f4d403467274",
+   "url": "https://news.hada.io/topic?id=38017",
+   "title": "컴퓨터병",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-11-28T20:38:21+00:00",
+   "image": "https://social.news.hada.io/topic/38017/p701cf65762397966044c79e65742a6d",
+   "summary": "",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "afd6c7066195",
+   "url": "https://news.hada.io/topic?id=38016",
+   "title": "Novita, StreamLake 등은 ByteDance Ark 래퍼다",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-11-28T19:38:07+00:00",
+   "image": "https://social.news.hada.io/topic/38016/p36a379dbc0eae6b42d9117223c4b2d2",
+   "summary": "Novita, StreamLake, Ant Digital의 일부 DeepSeek 요청 경로가 ByteDance Ark로 이어짐 을 이미지 다운로드 주체, 요청 I",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "9eefa90ac38b",
+   "url": "https://news.hada.io/topic?id=38014",
+   "title": "정신 건강 자원과 정치 참여",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-11-28T18:40:17+00:00",
+   "image": "https://social.news.hada.io/topic/38014/pd58649a16a5af3ffcb692e915903bc4",
+   "summary": "",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "2b86d8c38c8f",
+   "url": "https://news.hada.io/topic?id=38013",
+   "title": "16세기 지도첩 같은 3D 판타지 지도 만들기",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-11-28T18:37:17+00:00",
+   "image": "https://social.news.hada.io/topic/38013/pfc0dbf3e6e555aca0b8d420bd302b7c",
+   "summary": "The Game Dev Atlas 는 게임 개발 기법을 마을별로 배치하고, 각 기법에 간결한 설명과 시각적 예제를 연결한 탐색형 지도임 역사적 지도 자료와 타이포",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "c28b342d95b4",
+   "url": "https://news.hada.io/topic?id=38012",
+   "title": "모델의 능력을 몰래 떨어뜨리는 것은 사보타주다",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-11-28T18:34:17+00:00",
+   "image": "https://social.news.hada.io/topic/38012/pad98d158722b1831bf136f00c4d2ea6",
+   "summary": "자사 업무와 경쟁하는 개발자 작업에서 모델의 능력을 몰래 떨어뜨리는 행위 는 사보타주에 해당함 비판의 대상은 능력 저하 자체가 아니라, 자사와 경쟁하는 작업을 겨",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "642f1569c310",
+   "url": "https://news.hada.io/topic?id=38011",
+   "title": "Hugging Face의 악성코드 숨긴 GGUF LLM 모델, 다운로드 2,400건 넘어",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-11-28T17:41:28+00:00",
+   "image": "https://social.news.hada.io/topic/38011/p817725a3e140bd834ed1da3e4682ddd",
+   "summary": "Hugging Face 공개 모델 저장소 전수 검사에서 악성 GGUF 모델 5개 가 발견됐으며, 2026년 11월 27일 기준 다운로드는 2,428건 임.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "fe1aeba23efb",
+   "url": "https://news.hada.io/topic?id=38010",
+   "title": "Diablo II - 단순한 보상 반복을 확장한 액션 RPG의 설계와 개발 과정",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-11-28T17:38:28+00:00",
+   "image": "https://social.news.hada.io/topic/38010/p289aad5f3285cc3b54dc0e9eaaad5ee",
+   "summary": "Diablo II 는 몬스터 처치, 전리품 수집, 성장이라는 전작의 단순한 반복 구조를 유지하면서 세계의 규모와 캐릭터 육성의 깊이를 크게 늘린 후속작임 직업별 ",
+   "category": "etc",
+   "buzz": 0
+  },
   {
    "id": "110e990ae0d5",
    "url": "https://news.hada.io/topic?id=38009",
@@ -15,159 +195,15 @@
    "buzz": 0
   },
   {
-   "id": "c8c9bb0e1c5e",
-   "url": "https://news.hada.io/topic?id=38008",
-   "title": "Audible, 구매한 오디오북 다운로드 옵션 제거",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-11-28T15:32:54+00:00",
-   "image": "https://social.news.hada.io/topic/38008/p9d38dc6912c703ce0ef28ba1538e2c5",
-   "summary": "Audible 미국 웹사이트 에서 신용카드나 Audible 크레딧으로 구매한 오디오북을 컴퓨터 파일로 직접 다운로드하는 기능이 사라짐 웹에서는 인터넷 연결이 필요",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "64835993643b",
-   "url": "https://news.hada.io/topic?id=38007",
-   "title": "`ASan을 켜면 서버가 main() 전에 죽던 flaky 크래시 — 원인은 코드가 아니라 ASLR`",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-11-28T15:29:12+00:00",
-   "image": "https://social.news.hada.io/topic/38007/p68eaa91f7ce31adc1a98f0dc512a7e8",
-   "summary": "증상 : 서버가 main()에 들어가기 전에 SIGSEGV로 죽음.",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "66a3c46cc754",
-   "url": "https://news.hada.io/topic?id=38006",
-   "title": "KOCW 서비스 종료",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-11-28T15:14:07+00:00",
-   "image": "https://social.news.hada.io/topic/38006/pf2de339f63eeae4a248f1daf4b885ee",
-   "summary": "한국 대학강의를 무료로 제공했던 KOCW가 2026년 12월 30일 24시를 기점으로 서비스를 종료함 서비스 종료 사유는 유사 서비스와의 기능 중복과 활용 실적의",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "ad31614886c6",
-   "url": "https://news.hada.io/topic?id=38005",
-   "title": "Claude Code는 연구 작업을 방해하는가? GPU 커널과 nanoGPT 예비 실험",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-11-28T14:33:02+00:00",
-   "image": "https://social.news.hada.io/topic/38005/pd36a2e7d3725f232680337d608e03f6",
-   "summary": "Claude Code의 Opus 5.5 로 GPU 커널 최적화와 nanoGPT 버그 수정을 총 189회 시험함.",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "82e73ff0b7d7",
-   "url": "https://news.hada.io/topic?id=38004",
-   "title": "12개월 사이 세 번의 LLM 변곡점: 코딩 에이전트, Fable급 모델, 3D·게임 개발",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-11-28T13:42:11+00:00",
-   "image": "https://social.news.hada.io/topic/38004/p2914a7eee2cd1ac17872f1e310138a5",
-   "summary": "사이먼 윌리슨이 AI Engineer Code Summit 기조연설을 글로 정리.",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "8e1669f43221",
-   "url": "https://news.hada.io/topic?id=38003",
-   "title": "작별 인사: Heretic 개발 활동 종료와 저장소 아카이브",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-11-28T13:32:13+00:00",
-   "image": "https://social.news.hada.io/topic/38003/p8e1a545f554bb611bc32ac1d305e458",
-   "summary": "Heretic의 p-e-w가 프로젝트 개발 활동을 종료 하고, 현재 상태를 보존하기 위해 저장소를 아카이브함 아카이브 목적은 현재의 높은 품질을 유지 하고 이슈와",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "f34c4039df19",
-   "url": "https://news.hada.io/topic?id=38002",
-   "title": "Rayshader 1.0: 행렬을 벗어나 공간 데이터를 바로 3D로",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-11-28T12:34:17+00:00",
-   "image": "https://social.news.hada.io/topic/38002/p40cac9c15edd8940ecab5ff53c06ba3",
-   "summary": "R용 3D 시각화 패키지 Rayshader 1.0 은 지형의 좌표계와 범위, 높이 정보를 장면에 저장해, 사용자가 공간 데이터를 수동으로 행렬 좌표에 맞추던 작업",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "031d68ef85c3",
-   "url": "https://news.hada.io/topic?id=38001",
-   "title": "Show GN: 눈떠보니 건물주 – Expo로 1인 개발한 건물 운영 시뮬레이션 게임 (유료, iOS·Android)",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-11-28T12:06:40+00:00",
-   "image": "https://social.news.hada.io/topic/38001/p5277363611263491150bb9046781554",
-   "summary": "혼자 만든 모바일 게임입니다.",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "2b313342f050",
-   "url": "https://news.hada.io/topic?id=38000",
-   "title": "9/UX: Macintosh에서 영감을 받은 9front용 데스크톱",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-11-28T11:37:44+00:00",
-   "image": "https://social.news.hada.io/topic/38000/p8be0e0fc659291e23312e9552b8f146",
-   "summary": "9/UX 는 클래식 Mac과 A/UX의 공간형 데스크톱, 전역 메뉴 막대, 일관된 컨트롤과 대화상자를 9front에 구현하는 프로젝트임 9P 파일 인터페이스 로 ",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "fa2de99020e8",
-   "url": "https://news.hada.io/topic?id=37999",
-   "title": "도널드 커누스, 책 오류 제보 검토 일시 중단",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-11-28T11:34:44+00:00",
-   "image": "https://social.news.hada.io/topic/37999/p9275b5a8c139ea385064cd2112b1a7d",
-   "summary": "《컴퓨터 프로그래밍의 예술》 저자 도널드 커누스(Donald Knuth) 는 50년 넘게 독자가 제보한 오류를 다음 인쇄에 반영해 왔으나, 제보가 읽을 수 있는 ",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "a86a5d8de693",
-   "url": "https://news.hada.io/topic?id=37998",
-   "title": "낙관적 업데이트가 신뢰를 갉아먹는 이유",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-11-28T11:01:21+00:00",
-   "image": "https://social.news.hada.io/topic/37998/p0e3d2233ba5a106c521af22011dac0b",
-   "summary": "실제 작업이 성공하기 전에 UI에 성공으로 표시하는 낙관적 업데이트 는 사용자의 신뢰를 갉아먹음 사용자가 켠 스위치가 나중에 돌아왔을 때 꺼져 있다면, 요청대로 ",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "d682e9391e27",
-   "url": "https://news.hada.io/topic?id=37997",
-   "title": "AI 에이전트에게 일을 시키면, 정작 기다리는 쪽은 AI였다: 지시 2,939건을 세어 보니",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-11-28T10:58:45+00:00",
-   "image": "https://social.news.hada.io/topic/37997/p5e32e5a7803eac41a72e260695904c4",
-   "summary": "53일 동안 AI 에이전트에게 한 지시 2,939건의 기록(시각)으로 AI가 일한 시간과 결과물이 사람을 기다린 시간을 비교 AI 작업 1회는 중앙값 2.6분, ",
+   "id": "8b59aa0ae598",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217901",
+   "title": "정부 메가프로젝트 첫 GW급 AI 데이터센터, '동해'에서 첫 삽",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-11-28T14:05:00+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202611/217901_222299_569.jpg",
+   "summary": "정부의 3대 메가프로젝트 중 하나인 AI데이터센터(AIDC) 분야에서 첫 기가와트(GW)급 데이터센터가 강원도 동해에서 첫 삽을 떴다.",
    "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "38e7a395f9a2",
-   "url": "https://news.hada.io/topic?id=37996",
-   "title": "Tabernetes: 브라우저 탭을 노드로 사용하는 Kubernetes 클러스터",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-11-28T10:31:56+00:00",
-   "image": "https://social.news.hada.io/topic/37996/p4c2869b5319bbfaaa6ae2efed9b6cd2",
-   "summary": "Tabernetes 는 브라우저 탭을 Kubernetes 노드로 등록하고, 탭 안에서 부팅한 Linux 커널로 스케줄러가 배정한 파드의 프로그램을 실행함 클러스터",
-   "category": "etc",
    "buzz": 0
   },
   {
@@ -216,18 +252,6 @@
    "image": "https://cdn.aitimes.com/news/photo/202611/217899_222296_5810.jpeg",
    "summary": "중국 전기차 업체 샤오펑이 내년 출시할 휴머노이드 로봇의 가격을 전기차 수준으로 책정할 계획이라고 밝혔다.",
    "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "92b848abeb98",
-   "url": "https://news.hada.io/topic?id=37995",
-   "title": "Show HN: DragDropMath - 직접 조작하며 감각으로 배우는 수학",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-11-28T08:31:11+00:00",
-   "image": "https://social.news.hada.io/topic/37995/p04c09c15a678981c18d65b1875e25d3",
-   "summary": "DragDropMath 는 방정식의 일부를 드래그해 재배열하며 대수를 학습하는 도구임 드래그한 부분은 수학적으로 허용되는 방식 으로만 이동할 수 있음 방정식을 재",
-   "category": "etc",
    "buzz": 0
   },
   {
@@ -312,7 +336,7 @@
    "image": "https://cdn.aitimes.com/news/photo/202611/217893_222284_2536.png",
    "summary": "프리즘ML(PrismML)이 270억개 매개변수 규모의 AI 모델을 5.9GB로 압축한 오픈웨이트 모델을 출시했다.",
    "category": "vibe_coding",
-   "buzz": 0
+   "buzz": 1
   },
   {
    "id": "c0ff62d7857b",
@@ -419,18 +443,6 @@
    "published_at": "2026-11-28T00:15:00+00:00",
    "image": "https://cdn.aitimes.com/news/photo/202611/217836_222210_1912.jpg",
    "summary": "주택용 태양광 발전이 폭염에 따른 사망 위험을 낮추는 데 도움이 될 수 있다는 연구 결과가 나왔다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "090ef35fc42b",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217832",
-   "title": "태양광 패널, 새 배설물로 성능 최대 11.4% 저하…빗물 세척에도 한계",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-11-28T00:15:00+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202611/217832_222208_1043.jpg",
-   "summary": "새 배설물이 주요 오염원인 태양광 패널의 성능이 오염으로 최대 11.4% 저하됐다는 연구 결과가 나왔다.",
    "category": "ai",
    "buzz": 0
   },
@@ -648,7 +660,7 @@
    "image": "https://www.venturesquare.net/wp-content/uploads/2026/11/ax-8-720x522.jpg",
    "summary": "기업의 디지털 전환이 문서의 전자화에서 축적된 정보의 활용으로 옮겨가고 있다.",
    "category": "ai",
-   "buzz": 1
+   "buzz": 0
   },
   {
    "id": "8648426a207a",
@@ -996,7 +1008,7 @@
    "image": "https://discuss.pytorch.kr/uploads/default/optimized/3X/d/0/d06d685991c66cb9ff01774354ccefeaf7a0547e_2_1028x655.jpeg",
    "summary": "핵심 요약 PrismML이 Ternary Bonsai 2.5 27B 발표 글 에서 에이전트 작업에 맞춰 다시 다듬은 27B 모델을 Apache 2.0으로 공개했습",
    "category": "vibe_coding",
-   "buzz": 0
+   "buzz": 1
   },
   {
    "id": "6f1af7a129f1",
@@ -1047,18 +1059,6 @@
    "buzz": 0
   },
   {
-   "id": "2e36810e3cc5",
-   "url": "https://www.bloter.net/news/articleView.html?idxno=679762",
-   "title": "비투엔, 3분기 누적 SW 매출 3.2배…SMETA 8배 증가",
-   "source": "블로터",
-   "source_id": "bloter",
-   "published_at": "2026-11-26T08:16:17+00:00",
-   "image": "https://cdn.bloter.net/news/thumbnail/202611/679762_294987_1543_v150.jpg",
-   "summary": "비투엔의 올해 3분기 누적 소프트웨어(SW) 제품 매출이 전년 동기 대비 221% 증가했다.",
-   "category": "business",
-   "buzz": 0
-  },
-  {
    "id": "4ad99c84cfda",
    "url": "https://byline.network/2026/11/1126-4",
    "title": "금융권, 모바일 플랫폼 경쟁력 강화…농협은 맞춤형 마케팅·AI, KB는 슈퍼앱 확대",
@@ -1092,7 +1092,7 @@
    "image": "https://cdn.newstheai.com/news/photo/202611/22051_22846_473.jpg",
    "summary": "MS, AI 가치 확장의 네 가지 실행 원칙 제시 AI 성숙도 상위 10% 기업의 평균 AI 투자 수익은 4배 전사 AI 역량 강화 전략을 갖춘 곳은 20%에 그",
    "category": "ai",
-   "buzz": 1
+   "buzz": 0
   },
   {
    "id": "ec03a440c5f1",
