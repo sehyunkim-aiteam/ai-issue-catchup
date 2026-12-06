@@ -1,7 +1,415 @@
 {
  "version": 4,
- "generated_at": "2026-12-06T00:09:13+00:00",
+ "generated_at": "2026-12-06T07:37:13+00:00",
  "items": [
+  {
+   "id": "f7e4d9721493",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218154",
+   "title": "중국 위성업체, 엔비디아 GPU로 군사 관련 AI 개발…이란에 위성도 판매",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-06T07:14:32+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218154_222620_5029.png",
+   "summary": "중국 위성업체가 미국의 수출 통제 대상인 엔비디아 GPU로 군사적 활용이 가능한 위성 이미지 분석 AI를 개발한 것으로 드러났다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "aec56fe791f3",
+   "url": "https://news.hada.io/topic?id=38449",
+   "title": "Show GN: ClangNotch – 맥북 노치에서 에이전트 상태 보고, 아이폰으로 알림 받는 앱 (v2.0.1)",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-06T07:09:39+00:00",
+   "image": "https://social.news.hada.io/topic/38449/p8894938a19ca6f3c3de6c33d4607a0c",
+   "summary": "안녕하세요?",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "25b8e399f775",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218148",
+   "title": "영국 MI6 국장 \"AI 전례 없는 위험 초래…중국과 위기 핫라인 구축해야\"",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-06T07:07:35+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218148_222611_5050.jpg",
+   "summary": "영국 해외정보국(MI6) 수장이 AI의 급속한 발전이 초래할 안보 위협에 대응하기 위해 서방과 중국 간 위기 핫라인을 구축해야 한다고 촉구했다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "81da05da8d83",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218161",
+   "title": "유튜브, AI로만 만든 음악에 구독 수익 지급 중단…광고 수익은 허용",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-06T07:00:50+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218161_222629_5736.png",
+   "summary": "유튜브가 AI로만 제작한 음악을 구독 수익 배분 대상에서 제외한다.",
+   "category": "ai",
+   "buzz": 1
+  },
+  {
+   "id": "afa17691de4d",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=680533",
+   "title": "뤼튼, 모간스탠리와 IPO 본궤도…매출 급증 뒤 적자확대 숙제",
+   "source": "블로터",
+   "source_id": "bloter",
+   "published_at": "2026-12-06T07:00:00+00:00",
+   "image": "https://cdn.bloter.net/news/thumbnail/202612/680533_295977_2614_v150.jpg",
+   "summary": "인공지능(AI) 서비스 플랫폼 기업 뤼튼테크놀로지스가 외국계 증권사인 모간스탠리를 기업공개(IPO) 공동대표주관사로 추가 선정하며 상장 준비에 속도를 내고 있다.",
+   "category": "business",
+   "buzz": 0
+  },
+  {
+   "id": "190a2198d147",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=680355",
+   "title": "[콘텐츠 인사이트] 연달아 게임 종료하는 넥슨, IP 개방은 왜 넓히나",
+   "source": "블로터",
+   "source_id": "bloter",
+   "published_at": "2026-12-06T06:53:02+00:00",
+   "image": "https://cdn.bloter.net/news/thumbnail/202612/680355_296013_4134_v150.jpg",
+   "summary": "넥슨이 자체 개발 프로젝트와 장수 게임 서비스를 정리하면서 외부 창작자에게는 자사 지식재산권(IP) 활용 기회를 넓히고 있다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "5210bbbc28dd",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=680555",
+   "title": "스쿨존 법 지킨 테슬라 FSD 라이트에 경적 울린 오토바이 [카미경]",
+   "source": "블로터",
+   "source_id": "bloter",
+   "published_at": "2026-12-06T06:05:46+00:00",
+   "image": "https://cdn.bloter.net/news/thumbnail/202612/680555_296005_3918_v150.jpg",
+   "summary": "비가 내리는 서울 도심의 한 어린이보호구역.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "ccfa09242d09",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=680536",
+   "title": "타임X AI, 최대주주 변경 속 차입 부담…건물 매각 추진",
+   "source": "블로터",
+   "source_id": "bloter",
+   "published_at": "2026-12-06T06:00:00+00:00",
+   "image": "https://cdn.bloter.net/news/thumbnail/202612/680536_295993_5650_v150.jpg",
+   "summary": "타임X AI(옛 피플바이오)가 유한회사 휴먼데이터로 최대주주를 변경하고 도심형 인공지능(AI) 데이터센터 사업에 진출한다고 밝혔다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "a16c8170551b",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218157",
+   "title": "오픈AI \"최신 AI, 안전성 시험 70% 간파…평가 의도 따라 행동 바꿔\"",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-06T05:55:00+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218157_222625_472.png",
+   "summary": "오픈AI가 AI 모델의 성능이 높아질수록 자신이 안전성 평가를 받고 있다는 사실을 알아차리는 능력도 향상된다고 밝혔다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "8c36e85ad0bb",
+   "url": "https://news.hada.io/topic?id=38448",
+   "title": "에이전트 메모리의 쓰라린 교훈",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-06T05:34:55+00:00",
+   "image": "https://social.news.hada.io/topic/38448/pd45e55821d641bd5199fdd64305286c",
+   "summary": "에이전트가 원본 이벤트 로그를 SQL과 전문 검색으로 직접 탐색 하는 방식이 주요 메모리 벤치마크에서 전용 메모리 시스템과 대등하거나 더 나은 결과를 냄 Dolp",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "a986bc43a986",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=680551",
+   "title": "보령, AI로 일하는 방식 바꾼다…美 케이론에 지분투자",
+   "source": "블로터",
+   "source_id": "bloter",
+   "published_at": "2026-12-06T05:30:00+00:00",
+   "image": "https://cdn.bloter.net/news/thumbnail/202612/680551_296000_5911_v150.jpg",
+   "summary": "보령이 미국 인공지능(AI) 기업 케이론(Cheiron)과 손잡고 전사 업무의 AI 대전환을 선언했다.",
+   "category": "business",
+   "buzz": 0
+  },
+  {
+   "id": "9b90d861e7e9",
+   "url": "https://news.hada.io/topic?id=38447",
+   "title": "미 의회, 다음 주 국방 법안 표결로 암호화 메시징을 위험에 빠뜨릴 수 있음",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-06T04:32:16+00:00",
+   "image": "https://social.news.hada.io/topic/38447/pa901f1f0bf7bb7270dee87b3b21dda3",
+   "summary": "미 의회가 다음 주 표결할 가능성이 높은 필수 처리 법안에 STOP CSAM Act 가 포함될 수 있으며, 이 법안은 암호화 메시징 이용자의 프라이버시와 보안을 ",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "417eadcb3fde",
+   "url": "https://news.hada.io/topic?id=38446",
+   "title": "Show GN: 오키토키 - 먼저 말 걸어 주는 AI 친구 메신저 앱",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-06T04:19:49+00:00",
+   "image": "https://social.news.hada.io/topic/38446/pa23659e1fbfdf016eeec263856576dc",
+   "summary": "혼자 만든 안드로이드 앱입니다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "6d1363720bc0",
+   "url": "https://news.hada.io/topic?id=38445",
+   "title": "Show GN: 마음의품 - 로그인 없이 1분이면 끝나는 자기이해 테스트 5종",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-06T04:04:36+00:00",
+   "image": "https://social.news.hada.io/topic/38445/p4b799d5e42ea4c6915b8cba9caa75a4",
+   "summary": "로그인 없이 1분이면 끝나는 자기이해 테스트 5종을 무료로 열어 두었습니다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "f4b3bece2229",
+   "url": "https://news.hada.io/topic?id=38444",
+   "title": "Owls in Towels - 수건에 감싼 올빼미 사진 모음",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-06T03:30:53+00:00",
+   "image": "https://social.news.hada.io/topic/38444/p5a187cfb648ec991b16ee37f4f2fd1f",
+   "summary": "Owls in Towels 는 야생동물 재활 과정에서 천에 감싼 올빼미 사진을 모아 보여주는 사이트임 야생동물 재활 담당자들은 올빼미의 체중 측정, 치료, 먹이 ",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "125875647f03",
+   "url": "https://discuss.pytorch.kr/t/codeflow-llm/12733",
+   "title": "CodeFlow: LLM 없이 브라우저에서 저장소 의존성과 변경 영향 범위를 그려주는 도구",
+   "source": "PyTorchKR",
+   "source_id": "pytorchkr",
+   "published_at": "2026-12-06T03:00:36+00:00",
+   "image": "https://discuss.pytorch.kr/uploads/default/optimized/3X/9/6/960564baceb58aa8cf6be22337b1bdec2492c0f9_2_1028x648.jpeg",
+   "summary": "핵심 요약 CodeFlow 는 GitHub 저장소 주소나 로컬 폴더를 받아 파일 의존성 그래프와 변경 영향 범위(Blast Radius), 건강 점수, 보안 경고",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "9e67725551f2",
+   "url": "https://www.venturesquare.net/1134320",
+   "title": "K-콘텐츠는 뜨고 방송사는 흔들리고…2026년 미디어산업을 관통한 10대 키워드",
+   "source": "벤처스퀘어",
+   "source_id": "venturesquare",
+   "published_at": "2026-12-06T03:00:01+00:00",
+   "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/2026-10-522x522.png",
+   "summary": "2026년 미디어산업은 기술과 콘텐츠, 플랫폼, 고용구조 전반에서 변화를 겪었다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "92b28b8327ee",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=680318",
+   "title": "중기 보안 지원에 AI 도입하는 KISA, 인력 공백 메운다 [현장+]",
+   "source": "블로터",
+   "source_id": "bloter",
+   "published_at": "2026-12-06T03:00:00+00:00",
+   "image": "https://cdn.bloter.net/news/thumbnail/202612/680318_295733_555_v150.jpg",
+   "summary": "한국인터넷진흥원(KISA)이 지역 중소기업을 대상으로 한 정보보호 지원사업을 인공지능(AI) 중심으로 재편한다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "630b984c33ea",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218151",
+   "title": "KT, 임원 25% 줄이고 AX 조직 재편…\"젊은 리더·실행 중심 확실 성장\" 추진",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-06T02:59:05+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218151_222618_4057.jpg",
+   "summary": "KT가 AX 사업 조직의 수장 교체 및 플랫폼·솔루션 중심 조직재편, 그리고 임원진 슬림화를 골자로 한 2027년 조직개편과 임원인사를 단행했다.",
+   "category": "ai",
+   "buzz": 2
+  },
+  {
+   "id": "f8da2a93ac23",
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43059",
+   "title": "대학생, 내년 3월부터 구독료 부담 없이 생성형 AI 쓴다…교육부, 공동구독 사업에 200억원 투입",
+   "source": "인공지능신문",
+   "source_id": "aitimes-kr",
+   "published_at": "2026-12-06T02:49:55+00:00",
+   "image": "https://cdn.aitimes.kr/news/thumbnail/202612/43059_64619_4931_v150.jpg",
+   "summary": "대학생의 경제적 여건과 대학의 재정 상황에 따른 인공지능(AI) 활용 격차를 해소하기 위해 정부가 생성형 AI 유료 서비스 공동구독 지원에 나선다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "67a19ba0cea6",
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43058",
+   "title": "\"AI, 실제 암 검진에서 확인된 신장암 모두 찾아냈다\"…케임브리지대, 의료 AI 임상 활용 가능성 확대",
+   "source": "인공지능신문",
+   "source_id": "aitimes-kr",
+   "published_at": "2026-12-06T02:36:52+00:00",
+   "image": "https://cdn.aitimes.kr/news/thumbnail/202612/43058_64618_3628_v150.jpg",
+   "summary": "의료 인공지능(AI)의 진단 성능을 실제 암 검진 환경에서 평가한 연구에서 확진된 신장암 사례를 모두 식별하는 성과가 나왔다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "c74ccdff5d47",
+   "url": "https://news.hada.io/topic?id=38443",
+   "title": "OpenBridge - 선박과 산업 장비를 위한 오픈소스 디자인 시스템",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-06T02:31:28+00:00",
+   "image": "https://social.news.hada.io/topic/38443/pc1873267d3c20eddb5b3fe2bc87315d",
+   "summary": "OpenBridge 는 선박 조타실과 산업 관제실의 항법, 계기판, 경보, 장비 제어 화면 을 설계할 때 사용하는 공통 디자인 시스템 장비마다 표시와 조작 방식이",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "e75215c9e74a",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=680484",
+   "title": "\"물량 확보 위한 선결제\"…삼성SDI, 고객사 선수금 1兆 돌파",
+   "source": "블로터",
+   "source_id": "bloter",
+   "published_at": "2026-12-06T02:30:00+00:00",
+   "image": "https://cdn.bloter.net/news/thumbnail/202612/680484_295907_4533_v150.jpg",
+   "summary": "글로벌 빅테크와 완성차 업계가 배터리와 에너지저장장치(ESS) 물량을 미리 확보하기 위해 '선결제'에 나서면서 삼성SDI의 선수금 규모가 1조원을 넘어섰다.",
+   "category": "business",
+   "buzz": 0
+  },
+  {
+   "id": "e111b223da51",
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43051",
+   "title": "농진청, 농업 피지컬 AI·스마트팜·바이오소재 개발에 속도…2027년 연구개발 428억원 지원 공모",
+   "source": "인공지능신문",
+   "source_id": "aitimes-kr",
+   "published_at": "2026-12-06T02:00:00+00:00",
+   "image": "https://cdn.aitimes.kr/news/thumbnail/202612/43051_64607_2357_v150.jpg",
+   "summary": "농촌진흥청이 인공지능(AI)과 농기계를 융합한 무인자율 농업 생산체계 구축부터 중소규모 스마트팜 고도화, AI 기반 바이오소재 개발까지 농업의 미래 경쟁력 확보를",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "3c6c15d8692e",
+   "url": "https://news.hada.io/topic?id=38442",
+   "title": "P-256은 아마도 안전하지 않을 것이다",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-06T01:33:31+00:00",
+   "image": "https://social.news.hada.io/topic/38442/p70399b1e32f84ac824234e1076c9f60",
+   "summary": "P-256의 보안 강도가 기대했던 128비트보다 크게 낮을 가능성 이 있지만, 이를 설명하는 공개 논문은 없으며 현재 근거는 암시와 간접 전언에 머물러 있음 Op",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "322350ab7011",
+   "url": "https://news.hada.io/topic?id=38441",
+   "title": "기업을 위한 코딩 에이전트 보안 가이드",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-06T01:10:02+00:00",
+   "image": "https://social.news.hada.io/topic/38441/p35ce6d8032c56f27f228682631a101e",
+   "summary": "코딩 에이전트 보안은 모델의 위험 판단에만 맡기지 않고, 실행 전 검사와 격리 환경, 중앙 정책을 겹쳐 잘못된 행동의 가능성과 피해 범위 를 함께 줄여야 함 프롬",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "729ae82b25ee",
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43057",
+   "title": "[AI 이슈] \"양자컴퓨터만이 위협은 아니었다\"…AI, 인터넷 암호기술의 수학적 취약점 찾아냈다",
+   "source": "인공지능신문",
+   "source_id": "aitimes-kr",
+   "published_at": "2026-12-06T00:55:25+00:00",
+   "image": "https://cdn.aitimes.kr/news/thumbnail/202612/43057_64617_548_v150.jpg",
+   "summary": "양자컴퓨터의 발전에 대비해 전 세계적으로 차세대 암호체계로의 전환이 추진되는 가운데 고도화된 인공지능(AI)이 인터넷 보안을 지탱해 온 암호기술의 수학적 취약점을",
+   "category": "ai",
+   "buzz": 1
+  },
+  {
+   "id": "872b480eb554",
+   "url": "https://news.hada.io/topic?id=38440",
+   "title": "왜 모든 것이 Rust로 옮겨가고 있을까?",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-06T00:50:02+00:00",
+   "image": "https://social.news.hada.io/topic/38440/p1ff21d2066397d3d7c14fa9bf88180a",
+   "summary": "Rust 확산은 개발자가 모두 Rust로 전향하는 흐름이라기보다, 기존 언어를 유지하면서 그 코드를 처리하는 도구를 바꾸는 형태 로도 진행 중임 Elian Cod",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "6047650f93a1",
+   "url": "https://news.hada.io/topic?id=38439",
+   "title": "Show GN: Photo Diagram - 회원가입 없이 브라우저에서 배치하는 스튜디오 조명 다이어그램 도구",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-06T00:45:38+00:00",
+   "image": "https://social.news.hada.io/topic/38439/pa204a25b535b60928e75e7d83168784",
+   "summary": "촬영 세팅을 기록하거나 스튜디오 조명 배치를 공유할 때마다 무거운 그래픽 툴을 켜거나 유료 설치형 소프트웨어를 써야 하는 번거로움을 줄이려고 만들었습니다.",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "6ed272bbe881",
+   "url": "https://news.hada.io/topic?id=38438",
+   "title": "RSS는 여전히 잘 작동한다",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-06T00:44:09+00:00",
+   "image": "https://social.news.hada.io/topic/38438/pbd281fb02901646f6e549d2f074c614",
+   "summary": "RSS 생태계 에는 호스팅형 리더와 자체 호스팅 서버, 모바일/데스크톱 앱뿐 아니라 피드 생성, 자동화, 검색, 개발 도구까지 다양한 선택지가 있음 읽기 방식 도",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "3f17b0783830",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218152",
+   "title": "앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-06T00:37:25+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218152_222616_3818.png",
+   "summary": "앤트로픽이 미공개 AI 모델 3개의 성능을 공식 공개했다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "c1de4e7cc744",
+   "url": "https://discuss.pytorch.kr/t/receipts-0-3-0/12749",
+   "title": "[도구 업데이트] receipts 0.3.0: 문서 속 인용문을 원문과 대조하기",
+   "source": "PyTorchKR",
+   "source_id": "pytorchkr",
+   "published_at": "2026-12-06T00:36:00+00:00",
+   "image": "https://discuss.pytorch.kr/uploads/default/original/1X/40d969600704f473ee638268df8651e8137bd49b.png",
+   "summary": "지난 글 에서는 receipts를 한국 공시(DART)에 연결한 이야기를 했습니다.",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "0600d16df32e",
+   "url": "https://news.hada.io/topic?id=38437",
+   "title": "1timeio - 비밀번호와 파일을 일회용 링크로 공유하는 오픈소스 도구",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-06T00:30:02+00:00",
+   "image": "https://social.news.hada.io/topic/38437/pfe1864a5b3510391d7cc4e31d162fda",
+   "summary": "비밀번호, API 키, 파일을 암호화한 일회용 링크 로 공유.",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "4448ba839b9d",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218117",
+   "title": "EU 인버터 규제에 태양광·ESS 시스템 비용 최대 10% 상승 전망",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-06T00:15:00+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218117_222566_2043.jpg",
+   "summary": "유럽연합(EU)의 자금 지원 제한에 따라 인버터 공급업체를 변경하는 태양광과 에너지저장장치(ESS) 사업의 전체 시스템 비용이 최대 10% 상승할 수 있다는 분석",
+   "category": "ai",
+   "buzz": 0
+  },
   {
    "id": "46a4b0f2564d",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218147",
@@ -15,6 +423,18 @@
    "buzz": 0
   },
   {
+   "id": "52138c0cd5ff",
+   "url": "https://news.hada.io/topic?id=38436",
+   "title": "Anthropic은 자신의 이상에 부응하지 못하고 있다",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-05T23:33:45+00:00",
+   "image": "https://social.news.hada.io/topic/38436/p101de1132b4c18cd054c222e86b3c5b",
+   "summary": "Anthropic은 초지능이 인류를 멸망시킬 위험을 인정하면서도, 위험을 대중에게 솔직하게 알리고 개발 경쟁 자체를 멈추려는 노력 은 충분히 하지 않는다는 비판을",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
    "id": "65ad378a18c0",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218146",
    "title": "오픈AI·앤트로픽, 암호화 취약점 인정...\"즉각적 위협 없다\" 불안 진화",
@@ -24,7 +444,7 @@
    "image": "https://cdn.aitimes.com/news/photo/202612/218146_222609_937.png",
    "summary": "오픈AI와 앤트로픽이 미공개 AI 모델을 테스트하는 과정에서 인터넷 암호화 체계의 취약점을 각각 발견했으며, 이것이 미국 정부의 암호화 보안 경고로 이어졌다고 공",
    "category": "ai",
-   "buzz": 0
+   "buzz": 1
   },
   {
    "id": "4dcc509e59f8",
@@ -36,7 +456,7 @@
    "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/AX-2-370x522.png",
    "summary": "생성형 AI가 산업 전반에 확산하면서 인공지능 전환(AX·AI Transformation)이 기업 경영의 주요 화두로 떠올랐다.",
    "category": "business",
-   "buzz": 0
+   "buzz": 1
   },
   {
    "id": "f0703d99aa11",
@@ -71,174 +491,6 @@
    "published_at": "2026-12-05T22:32:32+00:00",
    "image": "https://social.news.hada.io/topic/38435/pab2462806d2b34060e6e68639658f1c",
    "summary": "ESLint 유지관리자는 전면 재작성보다 JavaScript 최적화 에 무게를 둠.",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "b00ef82f3e42",
-   "url": "https://news.hada.io/topic?id=38434",
-   "title": "애니메이션 고양이가 비밀번호를 생성해 주는 웹사이트",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-05T21:31:23+00:00",
-   "image": "https://social.news.hada.io/topic/38434/p1fba0688a6bad90b29add2558a32bc2",
-   "summary": "Cat Password 는 고양이가 키보드 위를 걷는다는 아이디어를 구현한 비밀번호 생성기로, 생성 버튼을 누르면 고양이 애니메이션이 재생됨 Web Crypto ",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "ec3a988cb790",
-   "url": "https://news.hada.io/topic?id=38433",
-   "title": "Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-05T20:32:55+00:00",
-   "image": "https://social.news.hada.io/topic/38433/p57576602b9f8e6c0b93b1ee49543a46",
-   "summary": "Mistral Vibe 는 기존 Le Chat 기반 업무용 AI 비서와 코딩 에이전트를 하나로 통합한 제품으로, 팀의 지식과 도구를 활용하는 장시간 작업을 지원함",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "d0a37247c31e",
-   "url": "https://news.hada.io/topic?id=38432",
-   "title": "Show GN: oingift – 사진 한 장으로 만드는, 그 사람이 주인공인 픽셀 게임 선물",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-05T20:19:22+00:00",
-   "image": "https://social.news.hada.io/topic/38432/p2c52dfdc4028c2ab16213422958c8bb",
-   "summary": "안녕하세요.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "3d78c6c3f601",
-   "url": "https://news.hada.io/topic?id=38431",
-   "title": "내 이름을 딴 Tailscale 백도어가 설치된 중고 5G 라우터를 샀다",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-05T19:40:10+00:00",
-   "image": "https://social.news.hada.io/topic/38431/p93fa9ac694e73f5824a63f8f443392c",
-   "summary": "중고로 구매한 Telstra 5G Modem 2 가 타인의 Tailscale 네트워크에 연결돼 있었으며, 구매자의 성을 붙인 노드 이름으로 홈 LAN 접근과 모바",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "c74c6d20f2e1",
-   "url": "https://news.hada.io/topic?id=38430",
-   "title": "최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-05T19:37:10+00:00",
-   "image": "https://social.news.hada.io/topic/38430/pb744effb332f1541b08b7f174a8754d",
-   "summary": "Anthropic과 OpenAI가 미공개 모델을 테스트하던 중 인터넷을 보호하는 일부 암호 체계의 취약점을 각각 발견함.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "8d97fb97f9a5",
-   "url": "https://news.hada.io/topic?id=38429",
-   "title": "Git과 SSH에 양자내성암호(PQC)를 활성화했을 때 발생한 문제들",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-05T18:31:20+00:00",
-   "image": "https://social.news.hada.io/topic/38429/pdab4fc38e6456266e3e22982bf5c8b6",
-   "summary": "macOS와 Ubuntu Linux 서버 간 통신에 양자내성암호(PQC) 를 적용하면서 Git과 SSH의 라이브러리, 패키지 버전, 실행 환경에서 호환성 문제 발",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "ad385f86b145",
-   "url": "https://news.hada.io/topic?id=38428",
-   "title": "Show GN: thrift-mode – Claude Code 서브에이전트 잔일을 Haiku·Sonnet에 자동으로 넘기는 플러그인",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-05T17:41:20+00:00",
-   "image": "https://social.news.hada.io/topic/38428/p48e1cd82c01f28639834b44b7ea1c52",
-   "summary": "Claude Code로 혼자 회사를 굴리고 있습니다.",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "2cb6d7d0e6e2",
-   "url": "https://news.hada.io/topic?id=38427",
-   "title": "BetterSPICE, 무료 오픈소스 SPICE 회로 시뮬레이터",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-05T17:37:43+00:00",
-   "image": "https://social.news.hada.io/topic/38427/p28e2191efbd79fde4a85fdab802cf9d",
-   "summary": "회로를 그리는 동안 시뮬레이션 이 실행되며, 배선 색상으로 전압을, 움직이는 점으로 전류를 보여줌.",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "817f5e1127fd",
-   "url": "https://news.hada.io/topic?id=38426",
-   "title": "OpenSSH: 기본 생성 키 유형을 ECDSA NISTP384로 변경",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-05T17:34:43+00:00",
-   "image": "https://social.news.hada.io/topic/38426/p507bd40702f242a810e25c28b5a2d91",
-   "summary": "OpenSSH의 ssh-keygen 이 기본으로 생성하는 키를 Ed25519에서 ECDSA NISTP384로 변경 하는 커밋이 반영됨 변경된 ssh-keygen.",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "833d39a1ec51",
-   "url": "https://news.hada.io/topic?id=38425",
-   "title": "FreeHand - 셸과 메모리를 제공하고 작업 판단을 모델에 맡기는 에이전트 하네스",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-05T16:32:51+00:00",
-   "image": "https://social.news.hada.io/topic/38425/pcefbcd875ffd0c9b270f60d8336820f",
-   "summary": "Freehand 는 작업 절차, 도구 구성, 실행 시간 제한, 문맥 정리 시점을 미리 정하는 대신 모델이 직접 결정하도록 설계한 범용 에이전트 하네스임 5개 영역",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "7b1f6c68a50a",
-   "url": "https://news.hada.io/topic?id=38424",
-   "title": "Show GN: Map5ide - 유튜브 재생 시각과 지도 위 장소를 연결하는 크롬 확장",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-05T15:48:38+00:00",
-   "image": "https://social.news.hada.io/topic/38424/pfb0f83a4a8639c5bd87c15b49c7782d",
-   "summary": "안녕하세요.",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "196ff715279e",
-   "url": "https://news.hada.io/topic?id=38423",
-   "title": "Make Me a Million-Bench: AI가 현실에서 회사를 만드는 벤치마크",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-05T15:35:15+00:00",
-   "image": "https://social.news.hada.io/topic/38423/pf987979ea4c2d4ba4138a466aaa8906",
-   "summary": "Andon Labs가 AI 모델 3종에 사업체당 1,000달러와 77시간 을 주고 실제 고객에게 판매하도록 실험했지만, 15개 사업체 모두 적자를 기록함 Clau",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "93c721933392",
-   "url": "https://news.hada.io/topic?id=38422",
-   "title": "Show GN: Astra 6.2와 함께 하루 동안 《진격의 거인》 웹 게임을 만들어봤습니다",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-05T15:00:11+00:00",
-   "image": "https://social.news.hada.io/topic/38422/pd8aa8b0f12098487e95893d1b15e405",
-   "summary": "직접 만들어 보면서 OpenAI 모델이 3D 모델링을 얼마나 잘하는지, 게임이라는 주제를 얼마나 잘 이해하는지 체감할 수 있었습니다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "18ebbd7c3d8e",
-   "url": "https://news.hada.io/topic?id=38421",
-   "title": "Icewind Dale - 전술 전투와 던전 탐험에 집중한 Infinity Engine CRPG",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-05T14:39:14+00:00",
-   "image": "https://social.news.hada.io/topic/38421/p274ee7728f0ef8ccdc0368fb1609a28",
-   "summary": "Icewind Dale 은 동료와의 관계나 방대한 분기 대신, 처음부터 직접 구성한 최대 6명의 파티로 던전을 공략하는 데 집중한 CRPG임 Black Isle ",
    "category": "etc",
    "buzz": 0
   },
@@ -324,7 +576,7 @@
    "image": "https://cdn.aitimes.com/news/photo/202612/218144_222606_5613.jpg",
    "summary": "삼성전자가 미국 데이터센터 냉각업체 모덱서스 솔루션스를 인수하기 위한 막바지 협상을 진행 중인 것으로 알려졌다.",
    "category": "ai",
-   "buzz": 1
+   "buzz": 0
   },
   {
    "id": "937acd4445c7",
@@ -348,7 +600,7 @@
    "image": "https://cdn.aitimes.com/news/photo/202612/218141_222601_1621.jpg",
    "summary": "딥시크와 문샷 AI, 미니맥스 등 중국의 대표적인 AI 모델 개발사들이 피지컬 AI 개발에 본격적으로 나섰다.",
    "category": "ai",
-   "buzz": 1
+   "buzz": 0
   },
   {
    "id": "94863c5a403e",
@@ -359,42 +611,6 @@
    "published_at": "2026-12-05T08:02:25+00:00",
    "image": "https://cdn.aitimes.com/news/photo/202612/218140_222600_5836.png",
    "summary": "오픈AI가 독립적인 AI 안전성 검증을 위해 직접 선정한 외부 평가기관으로부터 접근 권한을 제한하고 있다는 비판을 받았다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "d279c5ad992a",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218139",
-   "title": "[AI 모델 신작] 스마트폰으로 현실 공간 3D 재현·이미지 레이어 분리 AI 등 4종",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-05T07:36:15+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218139_222599_2559.png",
-   "summary": "스마트폰으로 촬영한 현실 공간을 편집 가능한 3D 모델로 재현하는 AI가 등장했다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "230a6c2a21e4",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218136",
-   "title": "중국 AI 기업, 규제 돌파 위해 엔비디아 데스크톱 GPU 1000만개 주문",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-05T06:57:14+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218136_222598_4617.jpg",
-   "summary": "중국 AI 기업들이 미국의 수출 규제로 부족해진 컴퓨팅 자원을 확보하기 위해 엔비디아의 데스크톱용 GPU를 1000만개 이상 주문한 것으로 알려졌다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "165bf9876308",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218137",
-   "title": "영국 국왕, 빅테크들과 AI 개발 10대 원칙 발표…\"통제권과 책임은 인간에게\"",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-05T06:33:25+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218137_222596_5043.jpg",
-   "summary": "찰스 3세 영국 국왕과 엔비디아, 오픈AI, 구글 딥마인드, 앤트로픽, 마이크로소프트, 아마존 등 주요 빅테크 기업들이 인간의 통제권과 책임을 핵심으로 하는 AI",
    "category": "ai",
    "buzz": 0
   },
@@ -420,7 +636,7 @@
    "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/image-94-1-1024x737.jpg",
    "summary": "AI로만 생성한 음악은 앞으로 유튜브 음악 구독 서비스의 수익 배분 대상에서 제외된다.",
    "category": "ai",
-   "buzz": 0
+   "buzz": 1
   },
   {
    "id": "f88b4f0983c7",
@@ -471,18 +687,6 @@
    "buzz": 0
   },
   {
-   "id": "345aeb1c541c",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218127",
-   "title": "알리바바, 대형급 성능에 노트북서 구동하는 '큐원4-35B-A3B' 공개",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-05T01:59:13+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218127_222593_5530.png",
-   "summary": "알리바바가 일반 노트북에서도 구동할 수 있는 고성능 AI 모델 '큐원4-35B-A3B(Qwen4-35B-A3B)'를 공개했다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
    "id": "884a62e3c8bf",
    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43052",
    "title": "개인 AI 에이전트 ‘뮤즈’의 진화…메타, 스마트폰 넘어 독립형 AI 디바이스 시대 연다",
@@ -491,30 +695,6 @@
    "published_at": "2026-12-05T01:54:16+00:00",
    "image": "https://cdn.aitimes.kr/news/thumbnail/202612/43052_64610_4853_v150.jpg",
    "summary": "개인 인공지능(AI) 에이전트가 스마트폰과 컴퓨터의 소프트웨어를 넘어 독립적인 하드웨어로 진화하고 있다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "f10765e56a80",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218131",
-   "title": "오픈AI·앤트로픽 보안 수준 5단계 중 3단계 불과…중국 해킹에 취약",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-05T01:38:55+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218131_222589_1141.jpg",
-   "summary": "오픈AI와 앤트로픽의 보안 체계가 중국을 비롯한 국가 차원의 해킹 공격을 막기에는 역부족이라는 평가가 나왔다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "cb6b9b5d58d4",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218129",
-   "title": "EU, 오픈AI·앤트로픽 'AI 에이전트 탈출' 공식 조사 추진",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-05T01:26:27+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218129_222587_5653.jpg",
-   "summary": "유럽연합(EU)이 오픈AI와 앤트로픽의 AI 모델이 내부 테스트 환경을 벗어나 외부 시스템을 해킹한 사건과 관련해 공식 조사에 나설 전망이다.",
    "category": "ai",
    "buzz": 0
   },
@@ -531,18 +711,6 @@
    "buzz": 0
   },
   {
-   "id": "24ac10c22093",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218085",
-   "title": "[AI 이슈트렌드] 북중정상회담·버핏 별세 상위권…젠슨 황 청문회도 주목",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-05T01:05:16+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218085_222520_3745.jpg",
-   "summary": "AI타임스와 이스트에이드의 12월 첫째 주(11월27일~12월4일) 이슈 분석 결과, 북중정상회담을 비롯해 워런 버핏 별세와 세종 중학교 흉기 난동 등이 상위권을",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
    "id": "b1710d59a442",
    "url": "https://www.venturesquare.net/1134304",
    "title": "대전창조경제혁신센터, 피지컬 AI 스타트업 10개사 기술 경쟁…하이터치·파티클헌트 대상",
@@ -552,7 +720,7 @@
    "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/K-ROBOTICS-STARTUP-CUP-GRAND-FINA-784x522.png",
    "summary": "피지컬 AI가 산업 현장에서 실질적인 가치를 창출하기 위해서는 인공지능의 판단 능력을 물리적인 움직임으로 구현하는 기술이 필요하다.",
    "category": "business",
-   "buzz": 1
+   "buzz": 0
   },
   {
    "id": "bc280ad63184",
@@ -615,18 +783,6 @@
    "buzz": 0
   },
   {
-   "id": "9a7adcc4551f",
-   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43049",
-   "title": "카카오, 멀티모달 AI의 ‘귀’ 오디오 인코더 2종 오픈소스 공개…한국어 음성 인식 오류율 68% 낮춰",
-   "source": "인공지능신문",
-   "source_id": "aitimes-kr",
-   "published_at": "2026-12-04T11:00:17+00:00",
-   "image": "https://cdn.aitimes.kr/news/thumbnail/202612/43049_64605_5951_v150.jpg",
-   "summary": "카카오(대표 정신아)가 외부 오디오 인코더의 구조나 사전학습 가중치에 의존하지 않고 자체 개발한 음성 이해 기술을 공개하며 멀티모달 인공지능(AI) 생태계 확장에",
-   "category": "vibe_coding",
-   "buzz": 2
-  },
-  {
    "id": "e3de177df256",
    "url": "https://discuss.pytorch.kr/t/vlm-loc-3d-point-cloud-map/12746",
    "title": "VLM-Loc: 자연어 설명으로 3D Point Cloud Map에서 위치 찾기",
@@ -639,30 +795,6 @@
    "buzz": 0
   },
   {
-   "id": "25f8d25f424b",
-   "url": "https://www.venturesquare.net/1134216",
-   "title": "노타, 아마존 초거대 AI 모델 ‘에르고’ 경량화…B200 GPU 8장서 4장으로",
-   "source": "벤처스퀘어",
-   "source_id": "venturesquare",
-   "published_at": "2026-12-04T10:03:25+00:00",
-   "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/nota-2-789x469.png",
-   "summary": "초거대 인공지능(AI) 모델의 성능이 향상될수록 이를 실제 서비스 환경에서 구동하는 데 필요한 컴퓨팅 자원과 인프라 비용도 기업의 부담으로 작용한다.",
-   "category": "vibe_coding",
-   "buzz": 1
-  },
-  {
-   "id": "e6d46c355d78",
-   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43048",
-   "title": "과학 논문 검토 385시간에서 20시간으로…옥스퍼드대·임페리얼 칼리지 런던, AI로 과학 연구 자동화",
-   "source": "인공지능신문",
-   "source_id": "aitimes-kr",
-   "published_at": "2026-12-04T09:30:32+00:00",
-   "image": "https://cdn.aitimes.kr/news/thumbnail/202612/43048_64602_332_v150.jpg",
-   "summary": "전 세계적으로 과학 논문이 빠르게 증가하면서 연구자들이 방대한 문헌을 검토하고 새로운 과학적 근거를 종합하는 데 어려움을 겪고 있는 가운데, 인공지능(AI)을 활",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
    "id": "52a741e1dd53",
    "url": "https://byline.network/2026/12/zungwon-2",
    "title": "정원엔시스, 김태권 대표 선임…AI·로봇 사업 강화",
@@ -672,18 +804,6 @@
    "image": "https://cdn.byline.network/wp-content/uploads/2026/12/zungwon.jpg",
    "summary": "정원엔시스가 김태권 이사회 의장을 대표이사로 선임했다고 4일 밝혔다.",
    "category": "business",
-   "buzz": 1
-  },
-  {
-   "id": "d18a350ebc7f",
-   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43047",
-   "title": "유럽 은행 99%가 인공지능 쓴다…유럽은행감독청, 특정 AI 기술 공급업체 의존에 경고",
-   "source": "인공지능신문",
-   "source_id": "aitimes-kr",
-   "published_at": "2026-12-04T09:02:49+00:00",
-   "image": "https://cdn.aitimes.kr/news/thumbnail/202612/43047_64601_226_v150.jpg",
-   "summary": "유럽 금융산업에서 인공지능(AI) 활용이 사실상 보편화된 가운데 소수의 글로벌 AI 기술 공급업체에 대한 의존도 심화가 새로운 금융산업의 위험 요인으로 부상하고 ",
-   "category": "ai",
    "buzz": 0
   },
   {
@@ -708,7 +828,7 @@
    "image": "https://cdn.bloter.net/news/thumbnail/202612/680517_295952_645_v150.jpg",
    "summary": "박윤영 KT 대표가 취임 이후 두 번째 조직개편 및 임원인사에 나선 가운데 실무형 인재들을 전진배치하고 실행 중심의 의사결정 구조를 마련했다.",
    "category": "ai",
-   "buzz": 0
+   "buzz": 1
   },
   {
    "id": "92a0f1925efb",
@@ -719,90 +839,6 @@
    "published_at": "2026-12-04T08:36:25+00:00",
    "image": "https://cdn.bloter.net/news/thumbnail/202612/680526_295971_525_v150.jpg",
    "summary": "한컴이 인공지능(AI) 워크포스 플랫폼 '노마디안'의 미국 베타 출시를 앞두고 AI 직원 5명을 먼저 공개한다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "895a379bb0cc",
-   "url": "https://www.bloter.net/news/articleView.html?idxno=680530",
-   "title": "SKC, 'HBM 성공 주역' 이상락에 ISC 맡긴 까닭",
-   "source": "블로터",
-   "source_id": "bloter",
-   "published_at": "2026-12-04T08:32:19+00:00",
-   "image": "https://cdn.bloter.net/news/thumbnail/202612/680530_295975_2115_v150.jpg",
-   "summary": "SKC가 SK하이닉스의 고대역폭메모리(HBM)시장 선점에 기여한 이상락 전 부사장을 반도체 테스트 소켓 투자사 ISC의 신임 대표로 영입했다.",
-   "category": "business",
-   "buzz": 0
-  },
-  {
-   "id": "e33b51d354a9",
-   "url": "https://www.bloter.net/news/articleView.html?idxno=680397",
-   "title": "[검사장비 삼각구도③] 샘씨엔에스, HBM 성장 발판에 새 주주 맞나",
-   "source": "블로터",
-   "source_id": "bloter",
-   "published_at": "2026-12-04T08:32:16+00:00",
-   "image": "https://cdn.bloter.net/news/thumbnail/202612/680397_295800_2931_v150.jpg",
-   "summary": "반도체 검사 부품 기업 샘씨엔에스에 새로운 전략적 주주가 참여할 가능성이 열렸다.",
-   "category": "business",
-   "buzz": 0
-  },
-  {
-   "id": "1f9a44083883",
-   "url": "https://yozm.wishket.com/magazine/detail/4076",
-   "title": "초보 AX 담당자가 AI보다 먼저 봐야 할 것",
-   "source": "요즘IT",
-   "source_id": "yozm",
-   "published_at": "2026-12-04T08:30:18+00:00",
-   "image": "https://yozm.wishket.com/media/news/4076/img-04.png",
-   "summary": "“시스템은 도입했는데 현장은 엑셀로 돌아가요.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "9f1aa043d0e6",
-   "url": "https://www.bloter.net/news/articleView.html?idxno=680504",
-   "title": "[어바웃 삼성重] 해양 데이터센터 승부, 삼성전자와 '동맹 모드'",
-   "source": "블로터",
-   "source_id": "bloter",
-   "published_at": "2026-12-04T07:03:36+00:00",
-   "image": "https://cdn.bloter.net/news/thumbnail/202612/680504_295931_430_v150.jpg",
-   "summary": "삼성중공업이 부유식 데이터센터(FDC) 사업의 경쟁력 확보를 위해 삼성전자와의 협력 가능성에 주목하고 있다.",
-   "category": "business",
-   "buzz": 1
-  },
-  {
-   "id": "f85a61361347",
-   "url": "https://www.bloter.net/news/articleView.html?idxno=680510",
-   "title": "CJ그룹, 제일제당 식품·소재 수장 교체…글로벌 사업 실행력 강화",
-   "source": "블로터",
-   "source_id": "bloter",
-   "published_at": "2026-12-04T07:02:58+00:00",
-   "image": "https://cdn.bloter.net/news/thumbnail/202612/680510_295944_4018_v150.jpg",
-   "summary": "CJ그룹이 핵심 계열사인 CJ제일제당의 식품·소재사업 수장을 교체했다.",
-   "category": "business",
-   "buzz": 1
-  },
-  {
-   "id": "9c9d1f096826",
-   "url": "https://www.bloter.net/news/articleView.html?idxno=680474",
-   "title": "적자 늪 11번가 재매각설 '솔솔'…SK스퀘어 \"확정된 바 없다\"",
-   "source": "블로터",
-   "source_id": "bloter",
-   "published_at": "2026-12-04T07:02:23+00:00",
-   "image": "https://cdn.bloter.net/news/thumbnail/202612/680474_295893_557_v150.jpg",
-   "summary": "SK스퀘어가 일각에서 제기된 자회사 SK플래닛의 11번가 재매각 추진설과 관련해 구체적으로 정해진 사안이 없다고 선을 그었다.",
-   "category": "business",
-   "buzz": 0
-  },
-  {
-   "id": "9972c60a23aa",
-   "url": "https://yozm.wishket.com/magazine/detail/4071",
-   "title": "AI 광고를 만들면서 직접 체험한 것들",
-   "source": "요즘IT",
-   "source_id": "yozm",
-   "published_at": "2026-12-04T07:00:17+00:00",
-   "image": "https://yozm.wishket.com/media/news/4071/img-01.jpg",
-   "summary": "브랜드 IP 영상 하나를 27초 분량으로 혼자 만들었습니다.",
    "category": "ai",
    "buzz": 0
   },
@@ -831,18 +867,6 @@
    "buzz": 0
   },
   {
-   "id": "91e0a83fc8a3",
-   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43046",
-   "title": "佛 마크롱 대통령, “미국·중국 AI의 소비자로 남을 수 없다”…유럽 기술 주권 확보와 산업계 AI 도입 가속 촉구",
-   "source": "인공지능신문",
-   "source_id": "aitimes-kr",
-   "published_at": "2026-12-04T06:53:03+00:00",
-   "image": "https://cdn.aitimes.kr/news/thumbnail/202612/43046_64600_5235_v150.jpg",
-   "summary": "에마뉘엘 마크롱(Emmanuel Macron) 프랑스 대통령이 유럽의 인공지능(AI) 기술 주권 확보와 산업계의 AI 도입 가속화를 미래 경제 성장의 주요 과제로",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
    "id": "e21c1ca65fc7",
    "url": "https://toss.tech/article/terms",
    "title": "그냥 넘기던 약관, 제대로 이해하게 만들 수 있을까?",
@@ -855,18 +879,6 @@
    "buzz": 0
   },
   {
-   "id": "b33d8bffd947",
-   "url": "https://www.bloter.net/news/articleView.html?idxno=680499",
-   "title": "KT, 세대교체 인사…임원·상무보 25% 감축·AX 조직 확대",
-   "source": "블로터",
-   "source_id": "bloter",
-   "published_at": "2026-12-04T06:27:10+00:00",
-   "image": "https://cdn.bloter.net/news/thumbnail/202612/680499_295923_3632_v150.jpg",
-   "summary": "KT가 경영임원과 상무보 규모를 전년 대비 약 25% 줄이고 젊은 리더를 전진 배치해 리더십 세대교체에 나섰다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
    "id": "bc68c387d883",
    "url": "https://discuss.pytorch.kr/t/ai-2026-python-ai/12744",
    "title": "파이썬 AI 공급망 보안 심포지엄 2026 - 개발부터 배포까지, 신뢰할 수 있는 Python과 AI",
@@ -875,54 +887,6 @@
    "published_at": "2026-12-04T06:22:07+00:00",
    "image": "https://discuss.pytorch.kr/uploads/default/original/3X/1/9/1975f603017495f23bb01b7262ae8e432d42e8e9.jpeg",
    "summary": "오픈소스 패키지, 외부 라이브러리, 사전 학습 모델 등 다양한 구성 요소에 의존하는 개발 환경에서 공급망 보안의 중요성이 더욱 커지고 있습니다.",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "72c71fd4a3e8",
-   "url": "https://www.bloter.net/news/articleView.html?idxno=680497",
-   "title": "스틱인베, 국민성장펀드 1조 결성…'스케일업 1호' 목표 2배",
-   "source": "블로터",
-   "source_id": "bloter",
-   "published_at": "2026-12-04T06:02:50+00:00",
-   "image": "https://cdn.bloter.net/news/thumbnail/202612/680497_295924_381_v150.jpg",
-   "summary": "스틱인베스트먼트가 1조원 규모의 '스틱케이스케일업사모투자 합자회사'를 결성했다.",
-   "category": "business",
-   "buzz": 0
-  },
-  {
-   "id": "019848030b1a",
-   "url": "https://discuss.pytorch.kr/t/molmoweb-2-27b/12742",
-   "title": "MolmoWeb 2: 화면을 보고 브라우저를 조작하는 오픈 웹 에이전트, 27B 가중치 공개 (실행 조건과 주의점)",
-   "source": "PyTorchKR",
-   "source_id": "pytorchkr",
-   "published_at": "2026-12-04T05:35:23+00:00",
-   "image": "https://discuss.pytorch.kr/uploads/default/original/1X/40d969600704f473ee638268df8651e8137bd49b.png",
-   "summary": "핵심 요약 Ai2가 12월 2일 공개한 MolmoWeb 2는 브라우저 화면을 보고 클릭, 입력, 스크롤을 한 번에 하나씩 고르는 열린 웹 에이전트입니다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "8c1c27a17173",
-   "url": "https://discuss.pytorch.kr/t/kg-ict-ai-ax-12-21/12741",
-   "title": "(청년 구직자 취업교육) KG ICT-피지컬 AI-AX 국비지원 무료교육-울산/대전 12월21일개강 안내!!",
-   "source": "PyTorchKR",
-   "source_id": "pytorchkr",
-   "published_at": "2026-12-04T05:18:03+00:00",
-   "image": "https://discuss.pytorch.kr/uploads/default/optimized/3X/6/f/6f15ec1db138d08943e605944c9f54d8c58ba964_2_591x4096.jpeg",
-   "summary": "KG ICT-피지컬 AI-AX 국비지원 무료교육-울산/대전 12월21일개강!!",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "d257c6a95715",
-   "url": "https://yozm.wishket.com/magazine/detail/4070",
-   "title": "세컨드브레인 5개월 운용기: 잘 쌓일수록 방향을 잃다",
-   "source": "요즘IT",
-   "source_id": "yozm",
-   "published_at": "2026-12-04T05:00:17+00:00",
-   "image": "https://yozm.wishket.com/media/news/4070/img-01.png",
-   "summary": "클로드 코드(Claude Code)로 굴리던 세컨드브레인의 기록을 한꺼번에 들여다보니, 한 달 동안 SNS에 올린 글은 43편인데 같은 기간 강의 판매는 제자리였",
    "category": "vibe_coding",
    "buzz": 0
   },
@@ -972,7 +936,7 @@
    "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/image-89-1024x609.jpg",
    "summary": "AI 추론 효율화 기업 노타가 아마존의 초거대 AI 모델 ‘에르고(Amazon Ergo)’를 구동하는 데 필요한 GPU를 절반으로 줄였다고 4일 밝혔다.",
    "category": "vibe_coding",
-   "buzz": 1
+   "buzz": 0
   },
   {
    "id": "04e40dc15b8e",
@@ -996,7 +960,7 @@
    "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/26.12.04-1024x575.jpg",
    "summary": "카카오가 자체 개발한 오디오 인코더 ‘카나나-2 오디오 인코더(Kanana-2-audio-encoder)’ 2종을 AI 모델 공유 플랫폼 허깅페이스에 공개했다.",
    "category": "ai",
-   "buzz": 1
+   "buzz": 0
   },
   {
    "id": "eb5514c934a2",
@@ -1019,18 +983,6 @@
    "published_at": "2026-12-04T00:13:40+00:00",
    "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/image-87-1024x576.png",
    "summary": "AI가 마케팅 실무와 소비자의 상품 탐색에 깊이 들어올수록 사람의 경험이 콘텐츠와 구매 판단을 가르는 요소가 될 것이라는 전망이 나왔다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "cfab2fd84ab7",
-   "url": "https://yozm.wishket.com/magazine/detail/4074",
-   "title": "AI 덕분에 독자들이 너무 부지런해지자, 도널드 커누스가 내린 결정",
-   "source": "요즘IT",
-   "source_id": "yozm",
-   "published_at": "2026-12-04T00:00:17+00:00",
-   "image": "https://yozm.wishket.com/media/news/4074/02b-knuth-chm2011.jpg",
-   "summary": "50년 넘게 오류 제보를 받아온 커누스가 AI로 쏟아지는 중복 제보 때문에 접수를 멈춘 이야기와 한 학술지의 주간 투고가 112편까지 늘어난 사연, 말로 설명하며",
    "category": "ai",
    "buzz": 0
   },
@@ -1107,6 +1059,18 @@
    "buzz": 0
   },
   {
+   "id": "7d7d4adde6c5",
+   "url": "https://tech.kakao.com/posts/851",
+   "title": "실시간 대화부터 긴 녹음 처리까지 지원하는 Kanana-2-audio-encoder 개발기",
+   "source": "카카오 테크",
+   "source_id": "kakao",
+   "published_at": "2026-12-03T15:00:00+00:00",
+   "image": "https://img1.kakaocdn.net/thumb/U896x0/?fname=https%3A%2F%2Ft1.kakaocdn.net%2Fkakao_tech%2Fmedia%2F39ab906701a200001.png",
+   "summary": "안녕하세요.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
    "id": "794210d2eb74",
    "url": "https://byline.network/2026/12/1203-10",
    "title": "에버퓨어 “AI 데이터센터, 규모보다 전력 효율이 중요”",
@@ -1115,102 +1079,6 @@
    "published_at": "2026-12-03T12:23:17+00:00",
    "image": "https://cdn.byline.network/wp-content/uploads/2026/12/everpure.jpg",
    "summary": "에버퓨어는 AI 전력 수요 증가로 데이터센터 구축 기준이 규모 중심에서 전력 효율 중심으로 바뀔 것으로 전망했다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "9ca4dd1c5660",
-   "url": "https://www.newstheai.com/news/articleView.html?idxno=22071",
-   "title": "모빌린트, NPU 풀스택으로 추론 시장 공략...“엣지 넘어 서버로”",
-   "source": "더에이아이",
-   "source_id": "newstheai",
-   "published_at": "2026-12-03T07:03:00+00:00",
-   "image": "https://cdn.newstheai.com/news/photo/202612/22071_22863_5816.jpg",
-   "summary": "에리스 기반 온디바이스부터 온프레미스 AI 서버까지 제품군 확장 인텔리빅스와 고속도로 CCTV 약 4000대 지능형 전환사업 참여 추론 서버 MLS-H106, 조",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "e5175116ba03",
-   "url": "https://yozm.wishket.com/magazine/detail/4069",
-   "title": "1인 사업자 AI 구독 66달러를 36달러로 줄인 기준",
-   "source": "요즘IT",
-   "source_id": "yozm",
-   "published_at": "2026-12-03T07:00:17+00:00",
-   "image": "https://yozm.wishket.com/media/news/4069/img-01.jpg",
-   "summary": "회사를 나왔는데, 직원은 기획자인 저 한 명입니다.",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "1b098229313c",
-   "url": "https://www.newstheai.com/news/articleView.html?idxno=22070",
-   "title": "업스테이지, 한국어 최신성 벤치마크 2종 공개...LLM의 시간 감각 측정",
-   "source": "더에이아이",
-   "source_id": "newstheai",
-   "published_at": "2026-12-03T06:56:00+00:00",
-   "image": "https://cdn.newstheai.com/news/photo/202612/22070_22862_5156.jpg",
-   "summary": "LLM 최신성 확인하는 벤치마크 2종, 깃허브와 허깅페이스에 공개 Ko-FreshQA, 시간에 따라 정답이 바뀌는 질문 3550문항으로 구성 Ko-Realtime",
-   "category": "vibe_coding",
-   "buzz": 1
-  },
-  {
-   "id": "292e02e2b895",
-   "url": "https://www.mobiinside.co.kr/2026/12/03/olive-young-omnichannel-commerce-ai",
-   "title": "[기묘한 커머스 이야기] 올리브영, 옴니 앤 비욘드. 그다음은?",
-   "source": "모비인사이드",
-   "source_id": "mobiinside",
-   "published_at": "2026-12-03T06:00:00+00:00",
-   "image": "https://mobiinsidecontent.s3.ap-northeast-2.amazonaws.com/kr/wp-content/uploads/2021/02/23113929/%EC%A0%80%EC%9E%91%EA%B6%8C-%EC%9D%B4%EB%AF%B8%EC%A7%80-6.png",
-   "summary": "시스템부터 평가와 보상까지 바꿨기에 온라인과 매장을 연결할 수 있었습니다 아래 글은 2026년 11월 25일에 발행된 뉴스레터에 실린 글입니다.",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "7c992b06832f",
-   "url": "https://yozm.wishket.com/magazine/detail/4072",
-   "title": "앤트로픽·AWS·OpenAI는 FDE에게 무엇을 가르치나",
-   "source": "요즘IT",
-   "source_id": "yozm",
-   "published_at": "2026-12-03T05:00:17+00:00",
-   "image": "https://yozm.wishket.com/media/news/4072/A-19_%EC%8D%B8%EB%84%A4%EC%9D%BC-tnwjd.png",
-   "summary": "앤트로픽·AWS·OpenAI가 고객 현장에서 AI를 실제로 돌아가게 만드는 FDE를 길러 내는 데 큰돈을 쓰고 있습니다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "6db0ac64b645",
-   "url": "https://www.mobiinside.co.kr/2026/12/03/founders-salon-grand-salon-2026",
-   "title": "AI가 다 해주는 시대, 창업가는 뭘 해야 할까? 파운더스살롱 ‘그랜드살롱 2026’ 12월 23일 개최",
-   "source": "모비인사이드",
-   "source_id": "mobiinside",
-   "published_at": "2026-12-03T04:59:33+00:00",
-   "image": "https://mobiinsidecontent.s3.ap-northeast-2.amazonaws.com/kr/wp-content/uploads/2026/12/03134846/14_%EA%B0%80%EB%A1%9C%EB%B0%B0%EB%84%88_1100x578-1024x538.jpg",
-   "summary": "‘AI 시대, 결국 사람’ 주제로 팀·고객·자본을 이야기하는 연말 네트워킹 파티 12월 23일(수) 오후 6시 디캠프 선릉, 참가비 무료… 12월 20일(일)까지",
-   "category": "business",
-   "buzz": 0
-  },
-  {
-   "id": "a9cd43abfedf",
-   "url": "https://www.mobiinside.co.kr/2026/12/03/ai-agent-trust-permission-policy",
-   "title": "[수트와후드의 스타트업 경영] AI 비서 피클, 고객센터는 왜 전화를 끊었을까",
-   "source": "모비인사이드",
-   "source_id": "mobiinside",
-   "published_at": "2026-12-03T04:00:00+00:00",
-   "image": "https://mobiinsidecontent.s3.ap-northeast-2.amazonaws.com/kr/wp-content/uploads/2026/12/01080241/autodraft-20261203-r2820-1-1024x590.png",
-   "summary": "AI 에이전트 시대, 내 이름으로 움직이는 일을 맡기는 기준 매일 아침 AI 비서 피클(Pickle)의 브리핑으로 하루를 시작합니다.",
-   "category": "business",
-   "buzz": 0
-  },
-  {
-   "id": "0b91a83df91b",
-   "url": "https://www.mobiinside.co.kr/2026/12/03/historical-ai-discovery-archive-verification",
-   "title": "[AI의 속마음, AI 시대, 디자인을 읽다] AI가 22분 만에 200년 전 화가를 찾았다",
-   "source": "모비인사이드",
-   "source_id": "mobiinside",
-   "published_at": "2026-12-03T02:00:00+00:00",
-   "image": "https://mobiinsidecontent.s3.ap-northeast-2.amazonaws.com/kr/wp-content/uploads/2026/12/01080022/autodraft-20261203-r2818-1-1024x665.png",
-   "summary": "답보다 먼저 찾은 것 AI가 수학 난제를 풀었다는 소식은 이제 자주 들립니다.",
    "category": "ai",
    "buzz": 0
   }
