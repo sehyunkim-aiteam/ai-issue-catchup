@@ -1,7 +1,103 @@
 {
  "version": 4,
- "generated_at": "2026-12-17T17:57:10+00:00",
+ "generated_at": "2026-12-17T22:07:31+00:00",
  "items": [
+  {
+   "id": "d496b0781f8f",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218540",
+   "title": "[12월17일] 실업률에는 드러나지 않는 AI 시대 노동시장의 변화",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-17T22:00:00+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218540_223196_019.jpg",
+   "summary": "지난 몇년간 AI로 인해 대규모 실업 사태가 발생할 것이라는 전망이 잇따랐습니다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "91264872e986",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=681731",
+   "title": "[데스크시각] 자이언트스텝, ‘안목’의 문제",
+   "source": "블로터",
+   "source_id": "bloter",
+   "published_at": "2026-12-17T21:30:00+00:00",
+   "image": "https://cdn.bloter.net/news/thumbnail/202612/681731_297526_377_v150.jpg",
+   "summary": "“이것은 AI의 문제가 아니라 안목의 문제입니다.",
+   "category": "business",
+   "buzz": 0
+  },
+  {
+   "id": "1ba2609b0278",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218582",
+   "title": "클로드, PC 전반서 음성으로 글 작성·편집...범용 AI 음성 입력 도구로",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-17T21:09:19+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218582_223259_949.png",
+   "summary": "앤트로픽이 컴퓨터의 각종 소프트웨어와 웹사이트에서 음성으로 글을 작성하고 편집할 수 있는 기능을 출시했다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "bd6f8453fbb5",
+   "url": "https://news.hada.io/topic?id=39191",
+   "title": "Mistral 5 Nano와 Flash - 자체 인프라에서 실행할 수 있는 오픈 웨이트 AI 모델 프리뷰 공개",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-17T20:32:36+00:00",
+   "image": "https://social.news.hada.io/topic/39191/p9d92555c391c0bccb2417fe85cd7b81",
+   "summary": "Mistral이 NVIDIA, Nemotron Coalition과 공동 개발한 Mistral 5 Nano와 Flash 를 공개함.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "95763acaa7c2",
+   "url": "https://news.hada.io/topic?id=39190",
+   "title": "Claude Conjectures - Claude와 과학자들이 함께 발굴한 생물학 연구 아이디어 수백 건을 담은 공개 카...",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-17T19:41:25+00:00",
+   "image": "https://social.news.hada.io/topic/39190/pde1486c91ec44e0ac65035781fef018",
+   "summary": "Anthropic이 두 달간 Claude 에이전트와 공개 유전체 데이터를 분석해 찾아낸 잠재적 발견 수만 건 중 유망한 수백 건을 선별해 공개함 수천 개의 에이전",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "7cf2fd76d80c",
+   "url": "https://news.hada.io/topic?id=39189",
+   "title": "Google, Gemini 약관 위반이 의심된다며 우리 GCP 프로젝트 전체 정지",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-17T19:38:25+00:00",
+   "image": "https://social.news.hada.io/topic/39189/p7bfdd34eaa15bac17e748fb8797b3e4",
+   "summary": "Google이 구체적인 위반 행위를 밝히지 않은 채 Canarics의 GCP 프로젝트 전체 를 정지하면서 Gemini뿐 아니라 데이터베이스, 로그인, 웹사이트, ",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "27ee36445b5f",
+   "url": "https://news.hada.io/topic?id=39188",
+   "title": "Spotify, 아티스트에게 돈을 주지 않고 음악을 유통하는 곳이 또 있다는 사실에 충격",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-17T18:39:34+00:00",
+   "image": "https://social.news.hada.io/topic/39188/pa59e450616e9a60ee199bf955ab97e3",
+   "summary": "",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "f14d3cae073c",
+   "url": "https://news.hada.io/topic?id=39187",
+   "title": "Mistral 5 Flash와 Nano 출시, Flash는 100만 토큰 컨텍스트 지원",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-17T18:36:33+00:00",
+   "image": "https://social.news.hada.io/topic/39187/pd9d5d93f69d41192c08dd81282b8267",
+   "summary": "Mistral AI가 자사 API에 Mistral 5 Flash 와 Mistral 5 Nano 모델을 추가함 Flash는 100만 토큰 컨텍스트 윈도우 를 갖추고",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
   {
    "id": "1e42c42b7628",
    "url": "https://www.bloter.net/news/articleView.html?idxno=681751",
@@ -15,6 +111,30 @@
    "buzz": 0
   },
   {
+   "id": "d0368ce74497",
+   "url": "https://news.hada.io/topic?id=39186",
+   "title": "Xorg-Server 26.1.0 - 5년 만의 메이저 릴리스, XQuartz에 X11 창 접근성 지원 추가",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-17T17:38:55+00:00",
+   "image": "https://social.news.hada.io/topic/39186/p90eef1b268428739662ccd251c14ac5",
+   "summary": "X.Org X 서버 26.1.0 이 출시됐으며, Xorg, Xephyr, Xnest, Xvfb, Xwin, XQuartz가 포함되고 Xwayland는 제외됨 ma",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "944a6aafd541",
+   "url": "https://news.hada.io/topic?id=39185",
+   "title": "xkcd의 ‘Internet Friends’를 읽고 든 생각",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-17T17:35:55+00:00",
+   "image": "https://social.news.hada.io/topic/39185/pda091d03e26bb72068faf46d7a23098",
+   "summary": "대형 소셜 미디어가 일상인 시대에 자랐지만, 직접 경험하지 못한 옛 인터넷 이 지금보다 더 개방적이고 인간적으로 느껴져 그리워짐 무언가를 보려면 또 계정을 만들고",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
    "id": "2286aade0a20",
    "url": "https://www.bloter.net/news/articleView.html?idxno=681750",
    "title": "마이크론, 뉴욕 HBM 패키징시설에 250억달러 투자…美 공급망 강화",
@@ -24,6 +144,30 @@
    "image": "https://cdn.bloter.net/news/thumbnail/202612/681750_297560_4229_v150.jpg",
    "summary": "미국 메모리업체 마이크론이 뉴욕주에 반도체 패키징 시설을 건설하기 위해 250억달러(33조6000억원)를 투자한다.",
    "category": "business",
+   "buzz": 0
+  },
+  {
+   "id": "48d07abc1abe",
+   "url": "https://news.hada.io/topic?id=39184",
+   "title": "OpenCode, Electron에서 Rust 네이티브 앱으로 전환해 최대 100배 빨라지고 RAM 사용량은 최저 40MB",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-17T16:40:13+00:00",
+   "image": "https://social.news.hada.io/topic/39184/p959e7d180dec1d42e0e84e1c10c2b56",
+   "summary": "OpenCode가 v2.6.0 에서 데스크톱 앱과 웹 UI를 Rust 기반 Rune 으로 통합함.",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "248f54cf3e32",
+   "url": "https://news.hada.io/topic?id=39183",
+   "title": "Ask HN: Google이 저희 회사의 청구서 수신용 이메일 계정을 갑자기 비활성화했습니다",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-17T16:37:13+00:00",
+   "image": "https://social.news.hada.io/topic/39183/p82c7723dc5c11fc9654ae0065d5bc12",
+   "summary": "회사의 모든 구독 관련 메일과 청구서를 받던 이메일 계정 이 갑자기 비활성화돼 해결 방법을 찾고 있음 SMS 인증 이 무한 반복돼 로그인할 수 없고, 계정 비활성",
+   "category": "ai",
    "buzz": 0
   },
   {
@@ -111,18 +255,6 @@
    "buzz": 0
   },
   {
-   "id": "da37f3d8b649",
-   "url": "https://news.hada.io/topic?id=39176",
-   "title": "Muse Ember 1.1 - 대량의 하위 작업을 병렬 처리하는 경량 멀티모달 모델",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-17T14:26:42+00:00",
-   "image": "https://social.news.hada.io/topic/39176/p7e214ebf320e3a9d5da11ccd0f4fa29",
-   "summary": "Meta가 코드 수정, 도구 호출, 문서 요약·정보 추출을 병렬로 처리하는 Muse Ember 1.1 을 공개함 Meta의 멀티모달 모델 중 가장 작고 비용 효율",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
    "id": "9d216a73c9c4",
    "url": "https://www.bloter.net/news/articleView.html?idxno=681746",
    "title": "[네이버 AI 팩토리] 18조 지급보증, 실제 부담은",
@@ -135,78 +267,6 @@
    "buzz": 0
   },
   {
-   "id": "9a9d886d3cf9",
-   "url": "https://news.hada.io/topic?id=39175",
-   "title": "PHP, 치명적 취약점을 수정하는 보안 업데이트 예고",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-17T13:53:25+00:00",
-   "image": "https://social.news.hada.io/topic/39175/p579fb0175a18bf9ac765244638c5f4d",
-   "summary": "PHP 보안팀이 2026년 12월 17일 목요일 14:00~14:30 UTC 에 보안 업데이트를 배포할 예정임 이번 업데이트는 정규 4주 릴리스 주기 의 일부로,",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "02769e0be9f8",
-   "url": "https://news.hada.io/topic?id=39174",
-   "title": "Show HN: 여든 살에 AI로 ‘지혜 놀이터’를 만들었습니다",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-17T13:50:25+00:00",
-   "image": "https://social.news.hada.io/topic/39174/p2b3b2041b9d535dd4af83a49ea9c8c4",
-   "summary": "The Wisdom Table 은 역사 속 현자들을 한자리에 불러 삶의 큰 질문을 탐구할 수 있는 AI 기반 놀이터임 슬픔, 사랑, 삶의 목적, 걱정, 용서, 나",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "2f12393ac028",
-   "url": "https://news.hada.io/topic?id=39173",
-   "title": "Linux v4.20부터 모든 커널에서 권한 상승 취약점 발견",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-17T13:47:25+00:00",
-   "image": "https://social.news.hada.io/topic/39173/pe9bff5c2d7e7d409ee0abeb3ba43496",
-   "summary": "Linux TLS 모듈인 kTLS의 Dirty Wrap(CVE-2026-145930) 취약점으로 일반 사용자가 읽기 권한만 있는 파일의 페이지 캐시를 덮어써 ro",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "77343cddd8ec",
-   "url": "https://news.hada.io/topic?id=39172",
-   "title": "RSS 리더는 왜 읽고 싶은 글을 숙제로 만들까?",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-17T13:45:56+00:00",
-   "image": "https://social.news.hada.io/topic/39172/p18db5e0510a09779c947071c72f1b13",
-   "summary": "정말 읽고 싶은 글은 바로 읽고, ‘언젠가 읽어야지’ 하며 미룬 글만 RSS 리더에 쌓이다가 결국 ‘모두 읽음’ 을 누르게 됨 읽지 않은 글 수 는 부담을 키우고",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "67c802b18038",
-   "url": "https://news.hada.io/topic?id=39171",
-   "title": "Windscribe, 캐나다를 떠난다",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-17T13:44:25+00:00",
-   "image": "https://social.news.hada.io/topic/39171/p0849246b2dea8d88be54ee00f4a2a2b",
-   "summary": "VPN 제공업체 Windscribe가 캐나다의 합법적 접근법(C-22) 제정에 따라 기존 무로그 정책 을 유지하기 위해 본사를 해외로 이전하기로 결정함 C-22는",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "0e0e8792e58b",
-   "url": "https://news.hada.io/topic?id=39170",
-   "title": "구형 CPU도 빠르다. 암호 연산 비용이 크다고 단정하지 말자",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-17T13:42:57+00:00",
-   "image": "https://social.news.hada.io/topic/39170/p0f27ac4e54e1fcea1a6b14f89cc5d11",
-   "summary": "2017년 출시된 Intel Xeon Gold 6134 두 개를 탑재한 워크스테이션에서 AES-256-GCM 처리량이 단일 코어 3.7GB/s, 전체 32개 스레",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
    "id": "47af9802557d",
    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43294",
    "title": "\"하나의 AI보다 협업하는 AI가 강하다\"…퍼플렉시티, 3210억 파라미터 멀티에이전트 AI 공개",
@@ -215,18 +275,6 @@
    "published_at": "2026-12-17T13:42:00+00:00",
    "image": "https://cdn.aitimes.kr/news/thumbnail/202612/43294_64972_4139_v150.jpg",
    "summary": "과학적 발견과 새로운 지식의 창출은 한 사람의 지적 능력뿐 아니라 여러 연구자의 협업을 통해 이뤄져 왔다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "6c3e29f10cc8",
-   "url": "https://news.hada.io/topic?id=39169",
-   "title": "인터넷 친구들 - xkcd가 그린 온라인 우정과 신뢰의 변화",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-17T13:39:56+00:00",
-   "image": "https://social.news.hada.io/topic/39169/p98ddf83fefdc12a1f8374acdb7980cc",
-   "summary": "전화선 모뎀부터 생성형 AI까지 인터넷의 역사를 따라가는 xkcd 장편 만화로, 인터넷의 가치는 정보의 양보다 화면 너머의 사람과 관계를 맺는 데 있었음을 보여줌",
    "category": "ai",
    "buzz": 0
   },
@@ -252,18 +300,6 @@
    "image": "https://cdn.aitimes.kr/news/thumbnail/202612/43293_64971_5547_v150.jpg",
    "summary": "글로벌 빅테크의 인공지능(AI) 개발 경쟁과 인간의 통제권 상실에 대한 우려가 법적 분쟁으로 확산되고 있다.",
    "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "afc382b79c29",
-   "url": "https://news.hada.io/topic?id=39168",
-   "title": "Show GN: 중력탈출 - 탈출게임 입니다.",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-17T12:32:23+00:00",
-   "image": "https://social.news.hada.io/topic/39168/pd643ff9e705d4c565a8575735b9b706",
-   "summary": "클로드 코드, godot, blender와 함께 만든 탈출 퍼즐게임 입니다.",
-   "category": "vibe_coding",
    "buzz": 0
   },
   {
@@ -420,7 +456,7 @@
    "image": "https://cdn.aitimes.kr/news/thumbnail/202612/43289_64964_110_v150.jpg",
    "summary": "생성형 인공지능이 개별 이미지와 짧은 영상을 제작하는 수준을 넘어 캐릭터와 대사, 음향, 장면 연출을 결합해 하나의 스토리를 완성하는 창작 파트너로 진화하고 있다",
    "category": "ai",
-   "buzz": 1
+   "buzz": 0
   },
   {
    "id": "515d0267defb",
@@ -504,7 +540,7 @@
    "image": "https://cdn.aitimes.com/news/photo/202612/218551_223213_5351.jpg",
    "summary": "메타가 개인용 AI 서비스 '뮤즈(Muse)'에 새로운 이미지·동영상 생성 모델을 도입했다.",
    "category": "ai",
-   "buzz": 1
+   "buzz": 0
   },
   {
    "id": "e493489395d9",
@@ -699,30 +735,6 @@
    "buzz": 0
   },
   {
-   "id": "ba2557280f9d",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218571",
-   "title": "앤트로픽·Arm, AI 하드웨어 연결 표준 개발...로봇·공장 설비로 확대",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-17T07:02:27+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218571_223240_4339.png",
-   "summary": "앤트로픽과 Arm이 AI 에이전트와 로봇, 공장 설비 등 물리적 장비를 연결하는 공통 표준 개발에 협력한다.",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "b6a0a2b80e1d",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218570",
-   "title": "구글, 판단 전용 AI '제미나이 디시전 2' 공개...성능 높이고 가격 유지",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-17T06:57:28+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218570_223238_2845.png",
-   "summary": "구글이 답변을 문장으로 생성하는 대신 정해진 질문에 대한 판단 결과를 확률이나 점수로 반환하는 AI 모델의 신제품을 공개했다.",
-   "category": "vibe_coding",
-   "buzz": 1
-  },
-  {
    "id": "e93970e9ab71",
    "url": "https://www.bloter.net/news/articleView.html?idxno=681688",
    "title": "SDV 시대 '방패'역 변상경…현대차 보안 지휘봉 쥔다",
@@ -831,18 +843,6 @@
    "buzz": 1
   },
   {
-   "id": "535d9b85106c",
-   "url": "https://www.bloter.net/news/articleView.html?idxno=681673",
-   "title": "오픈AI, 금융권 AI 보안 도입 촉구…전문 인재 1000명 키운다",
-   "source": "블로터",
-   "source_id": "bloter",
-   "published_at": "2026-12-17T06:13:07+00:00",
-   "image": "https://cdn.bloter.net/news/thumbnail/202612/681673_297446_2832_v150.jpg",
-   "summary": "오픈AI가 내년 1000여명의 국내 사이버보안 인재 육성에 나선다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
    "id": "f4636bae788a",
    "url": "https://platum.kr/archives/301497",
    "title": "사주·점성술·타로 계산은 엔진이, 풀이는 LLM이…AI 운세 ‘호리AI’ 10개월 만에 매출 30억원",
@@ -863,18 +863,6 @@
    "published_at": "2026-12-17T06:02:39+00:00",
    "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/image-292-1024x643.jpg",
    "summary": "조작자가 VR 헤드셋과 모션 트래커를 착용하고 몸을 움직이면 휴머노이드가 그 동작을 따라 걷고, 자세를 바꾸고, 물건을 집어 옮긴다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "032ad15b0e8b",
-   "url": "https://yozm.wishket.com/magazine/detail/4101",
-   "title": "피클부터 버드까지, 요즘 쏟아지는 AI 에이전트 6개 총정리",
-   "source": "요즘IT",
-   "source_id": "yozm",
-   "published_at": "2026-12-17T06:00:17+00:00",
-   "image": "https://yozm.wishket.com/media/news/4101/07-thumb-collage.jpg",
-   "summary": "대신 예약하고, 주문하고, 전화까지 거는 AI 에이전트가 쏟아지는데, 무엇이 다를까요?",
    "category": "ai",
    "buzz": 0
   },
@@ -915,18 +903,6 @@
    "buzz": 0
   },
   {
-   "id": "a600035ebc50",
-   "url": "https://yozm.wishket.com/magazine/detail/4093",
-   "title": "[인터뷰] 현직 FDE는 왜 FDE 커뮤니티를 만들었을까?",
-   "source": "요즘IT",
-   "source_id": "yozm",
-   "published_at": "2026-12-17T05:00:17+00:00",
-   "image": "https://yozm.wishket.com/media/news/4093/%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B0%95%EB%8F%99%ED%98%84FDE_%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0.png",
-   "summary": "“FDE가 뭔가요?”, “제가 하던 일도 FDE인가요?” FDE 커뮤니티 ‘비욘드디플로이’ 채팅방에 가장 자주 올라오는 질문입니다.",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
    "id": "c407d815c10f",
    "url": "https://discuss.pytorch.kr/t/llm/12878",
    "title": "프롬프트 엔지니어링과 에이전트를 활용한 소프트웨어 개발: LLM 동작 원리부터 에이전트 코드 검증까지 다룬 무료 온라인 교재",
@@ -948,18 +924,6 @@
    "image": "https://mobiinsidecontent.s3.ap-northeast-2.amazonaws.com/kr/wp-content/uploads/2026/12/15080020/autodraft-20261217-r2863-1-1024x576.png",
    "summary": "여러 AI가 동시에 일하는 라우터와 워커 구조 중국의 딥시크(DeepSeek)는 새 모델이 아닌 새롭게 ‘일하는 방식’을 발표했다.",
    "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "2588382fa1ab",
-   "url": "https://yozm.wishket.com/magazine/detail/4085",
-   "title": "보안 담당자가 SSO 밖 서비스 계정부터 챙겨야 하는 이유",
-   "source": "요즘IT",
-   "source_id": "yozm",
-   "published_at": "2026-12-17T00:00:17+00:00",
-   "image": "https://yozm.wishket.com/media/news/4085/img-01.png",
-   "summary": "어느 날 상위 조직에서 모든 시스템의 패스워드와 인증서를 전면 교체하라는 지시가 내려왔습니다.",
-   "category": "etc",
    "buzz": 0
   },
   {
@@ -995,6 +959,18 @@
    "published_at": "2026-12-16T23:01:00+00:00",
    "image": "https://discuss.pytorch.kr/uploads/default/optimized/3X/5/4/5449bbce968b319f5b910c5f54e4d0cae190a227_2_1028x657.jpeg",
    "summary": "핵심 요약 Google은 ATLAS 2.0 보고서 에서 Gemini 앱, 검색의 AI Mode, Gemini API의 비식별 대화 60,311,896건을 직업, ",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "894b6dd3830b",
+   "url": "https://tech.kakao.com/posts/856",
+   "title": "지갑 속에 남는 행사, AI 에이전트와 만든 if(kakao)26 디지털카드",
+   "source": "카카오 테크",
+   "source_id": "kakao",
+   "published_at": "2026-12-16T15:00:00+00:00",
+   "image": "https://img1.kakaocdn.net/thumb/U896x0/?fname=https%3A%2F%2Ft1.kakaocdn.net%2Fkakao_tech%2Fmedia%2F8255829f01a200001.png",
+   "summary": "카카오 참가자 플랫폼에서 if(kakao)26 디지털카드의 기획·운영·QA를 맡았던 jay.now입니다.",
    "category": "ai",
    "buzz": 0
   },
@@ -1095,18 +1071,6 @@
    "buzz": 0
   },
   {
-   "id": "3532bddff68a",
-   "url": "https://yozm.wishket.com/magazine/detail/4097",
-   "title": "진짜 기업 현장의 AX는 어떨까? FDE 해커톤 ‘포워드톤’의 하루",
-   "source": "요즘IT",
-   "source_id": "yozm",
-   "published_at": "2026-12-16T05:00:17+00:00",
-   "image": "https://yozm.wishket.com/media/news/4097/img-18.jpg",
-   "summary": "가상으로 만든 데이터와 환경, 정해진 로직대로 굴러가는 에이전트로는 현실을 온전히 알 수 없습니다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
    "id": "f58eee5101f8",
    "url": "https://www.mobiinside.co.kr/2026/12/16/ai-human-judgment-originality",
    "title": "[브루스의 영감노트] 당신은 원본입니까?",
@@ -1128,18 +1092,6 @@
    "image": "https://static.toss.im/ipd-tcs/toss_core/live/4cf04fe3-287f-499d-af08-974703baeb5b/sfu.png",
    "summary": "은행에 전화로 문의하면 상담원이 먼저 본인이 맞는지 확인해요.",
    "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "67fb215aba14",
-   "url": "https://yozm.wishket.com/magazine/detail/4088",
-   "title": "비개발자가 LLM 위키 만들어 콘텐츠 기획에 쓰기까지",
-   "source": "요즘IT",
-   "source_id": "yozm",
-   "published_at": "2026-12-16T00:00:17+00:00",
-   "image": "https://yozm.wishket.com/media/news/4088/img-01.png",
-   "summary": "세컨드 브레인이라 불리는 LLM 위키, 느낌만으로 코딩할 수 있다는 이 시대에 비개발자도 만들어 볼 수 있을지, 만든 뒤에는 어떻게 활용할 수 있을지 다뤄 본다.",
-   "category": "vibe_coding",
    "buzz": 0
   },
   {
@@ -1215,18 +1167,6 @@
    "buzz": 0
   },
   {
-   "id": "5a546379d434",
-   "url": "https://yozm.wishket.com/magazine/detail/4083",
-   "title": "20억 물류 자동화 제안서, PM이 다시 짠 순서",
-   "source": "요즘IT",
-   "source_id": "yozm",
-   "published_at": "2026-12-15T05:00:17+00:00",
-   "image": "https://yozm.wishket.com/media/news/4083/img-01.jpg",
-   "summary": "제안서 제출까지 2주, 실제로 쓸 수 있는 시간은 1주일뿐이었던 국내 1위 타이어 기업의 20억 원 물류 자동화 프로젝트.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
    "id": "13c6dae506f2",
    "url": "https://toss.tech/article/nfs-open-close-timeout",
    "title": "같은 파일을 몇 ms 차이로 열고 닫았을 뿐인데: 2년 묵은 NFS 타임아웃 추적기",
@@ -1235,18 +1175,6 @@
    "published_at": "2026-12-15T01:57:00+00:00",
    "image": "https://static.toss.im/ipd-tcs/toss_core/live/9e561b30-caa7-41a7-a80d-3dcd7caee094/tt-1-summary-v2.png",
    "summary": "안녕하세요, 토스뱅크 서버 개발자 신승훈, 전종호입니다.",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "168e70acb861",
-   "url": "https://yozm.wishket.com/magazine/detail/4087",
-   "title": "AI로 요구사항 비교해도 코드를 다시 여는 이유(일본 4년차 개발자)",
-   "source": "요즘IT",
-   "source_id": "yozm",
-   "published_at": "2026-12-15T00:00:17+00:00",
-   "image": "https://yozm.wishket.com/media/news/4087/img-01.png",
-   "summary": "아침 정례회의에 들어갈 때만 해도 회계 프로그램 문서를 쓰기로 했는데, 오후 내내 예전 코드만 들여다본 날이 있습니다.",
    "category": "vibe_coding",
    "buzz": 0
   }
