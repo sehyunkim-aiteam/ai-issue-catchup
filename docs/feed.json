@@ -1,11 +1,191 @@
 {
  "version": 4,
- "generated_at": "2026-12-18T19:46:28+00:00",
+ "generated_at": "2026-12-19T00:31:06+00:00",
  "items": [
+  {
+   "id": "f59b880a0545",
+   "url": "https://discuss.pytorch.kr/t/pytorch-2-16/12905",
+   "title": "PyTorch 2.16 출시 공지 | 파이토치 한국 사용자 모임",
+   "source": "PyTorchKR",
+   "source_id": "pytorchkr",
+   "published_at": "2026-12-19T00:30:45+00:00",
+   "image": "https://discuss.pytorch.kr/uploads/default/original/1X/40d969600704f473ee638268df8651e8137bd49b.png",
+   "summary": "PyTorch® 2.16( 릴리즈 노트 )의 출시를 발표하게 되어 기쁩니다!",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "14551e3f8bf4",
+   "url": "https://news.hada.io/topic?id=39264",
+   "title": "1983년산 터미널이 드러낸 systemd의 시스템 정보 노출 문제",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-19T00:08:23+00:00",
+   "image": "https://social.news.hada.io/topic/39264/pf278d5b6dfe719fdccffbe7385eee7c",
+   "summary": "1983년산 ADDS Viewpoint/3A+ 터미널로 Debian을 부팅하자 알 수 없는 문자열이 쏟아지고, 로그인한 뒤에는 Bash 프롬프트까지 뒤엉킴 원인은",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "8cdaeace71ee",
+   "url": "https://news.hada.io/topic?id=39263",
+   "title": "ADHD 시뮬레이터",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-19T00:05:23+00:00",
+   "image": "https://social.news.hada.io/topic/39263/p4b096f96726f27d23a50e0d957c6fd8",
+   "summary": "ADHD 당사자인 기자들의 경험과 20명과의 인터뷰 를 바탕으로 만든 시뮬레이터로, 커피 한 잔을 만들며 ADHD가 일상에 미치는 영향을 체험할 수 있음 ADHD",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "03a692542ee3",
+   "url": "https://www.venturesquare.net/1138624",
+   "title": "디지털상공인연합, ‘라이프스타일 스타트업 컨퍼런스’ 개최…글로벌·AI 성장 해법 공유",
+   "source": "벤처스퀘어",
+   "source_id": "venturesquare",
+   "published_at": "2026-12-18T23:50:47+00:00",
+   "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/sme-789x444.jpeg",
+   "summary": "디지털상공인연합이 17일 코엑스 스타트업브랜치에서 개최한 ‘라이프스타일 스타트업 컨퍼런스’ 현장 (사진 제공: 디지털상공인연합) 디지털상공인연합이 17일 서울 코",
+   "category": "business",
+   "buzz": 0
+  },
+  {
+   "id": "52b2733543eb",
+   "url": "https://news.hada.io/topic?id=39262",
+   "title": "Signal의 보안을 기계어 수준에서 정형 검증하기",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-18T23:33:21+00:00",
+   "image": "https://social.news.hada.io/topic/39262/p75d31a8e56cdeec6c7374c8e222e7b7",
+   "summary": "Google DeepMind의 AlphaProof Code 가 Signal 프로토콜의 참조 구현체인 libsignal을 수정 없이 컴파일한 기계어가 주요 정확성 ",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "e3f83480c519",
+   "url": "https://news.hada.io/topic?id=39261",
+   "title": "Mathocalypse Tracker - 수학 난제 100개의 해결 현황과 AI 기여도를 추적하는 서비스",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-18T22:40:22+00:00",
+   "image": "https://social.news.hada.io/topic/39261/p96164d6d4c5146a5ddd4de6718a9d49",
+   "summary": "2026년 1월 기준 가장 많이 연구된 수학 난제 100개 중 41개에 증명 공개일이 기록됐으며, 이 중 40개에 AI가 관여함 리만 가설 , 지수 시간 가설, ",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "561753d52292",
+   "url": "https://news.hada.io/topic?id=39260",
+   "title": "캐나다 C-22 법안으로 축적될 데이터, 정부가 자체 위협 평가에서 경고한 바로 그 공격 표적",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-18T22:37:22+00:00",
+   "image": "https://social.news.hada.io/topic/39260/p0a4d9e86d89cbd757f64c1d8552e134",
+   "summary": "캐나다에서 국왕 재가를 받은 C-22 법안 은 정부가 서비스 제공업체에 수백만 명의 메타데이터를 최대 6개월간 보관 하도록 명령할 수 있게 함 보관 대상에는 사업",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "63557e0c8ab1",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218592",
+   "title": "[12월18일] \"GTA 6도 수개월이면 만든다\"...발칵 뒤집힌 게임업계",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-18T22:00:00+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218592_223267_3116.jpg",
+   "summary": "생성 AI 등장 이후 가장 강하게 반발해 온 산업 중 하나가 게임업계입니다.",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "2c70a8d5b4c4",
+   "url": "https://news.hada.io/topic?id=39259",
+   "title": "JPEG 라이브러리 libjpeg-turbo의 미래",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-18T21:48:42+00:00",
+   "image": "https://social.news.hada.io/topic/39259/pe80591e61f09193f9e011fa8ac2b3cd",
+   "summary": "AI로 버그 보고가 최소 10배 늘어나면서 유지보수 비용을 감당할 수 없게 된 libjpeg-turbo가 최소 2028년까지 신규 기능 개발을 동결 함 버그 발견",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "c5050ad1b009",
+   "url": "https://news.hada.io/topic?id=39258",
+   "title": "Ask HN: 크리스마스 연휴에 사이버 공격이 폭증할까 봐 걱정되는 분 있나요?",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-18T21:45:42+00:00",
+   "image": "https://social.news.hada.io/topic/39258/p7d841d3a8efab42aa5eb771060a0d39",
+   "summary": "사이버 공격 규모를 사실상 무한히 키울 수 있는 첫 크리스마스처럼 느껴짐 대부분의 서구 국가에서 보안팀이 연휴 동안 최소 인력 으로 운영됨 국가 차원의 공격자나 ",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "5aedfc6f3936",
+   "url": "https://news.hada.io/topic?id=39257",
+   "title": "영국 국세청, 해킹으로 850만 명의 개인정보를 도난당하고도 당사자에게 알리지 않아",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-18T21:42:41+00:00",
+   "image": "https://social.news.hada.io/topic/39257/p2186e7aa8d67e00c496d760fd807be7",
+   "summary": "영국 국세청(HMRC)은 2017년 공개된 Oracle WebLogic 취약점 을 뒤늦게 발견하고도 데이터센터 이전이 임박했다는 이유로 패치하지 않았고, 5개월 ",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "844bb5b0cd7b",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218629",
+   "title": "구글, '제미나이 헬륨' 출시...오퍼스 5.5와 동급 성능에 비용은 3분의 1",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-18T21:07:52+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218629_223311_4255.png",
+   "summary": "구글이 종합 지능 평가에서 앤트로픽의 '클로드 오퍼스 5.5'와 동점을 기록하면서도 작업 비용은 3분의 1에 불과한 중급 AI 모델을 출시했다.",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "0278d3742fa1",
+   "url": "https://news.hada.io/topic?id=39256",
+   "title": "Ask HN: HN에도 자체 /meet 페이지가 있어야 할까요?",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-18T19:45:52+00:00",
+   "image": "https://social.news.hada.io/topic/39256/p1038e81685b7a012a19ef6069b79276",
+   "summary": "meet.hn 이 다시 주목받으면서 제작자가 HN 자체에 /meet 페이지를 추가하는 방안을 다시 논의하길 원함 2024년 9월에 dang 에게 문의했을 당시 장",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "766731c9e987",
+   "url": "https://news.hada.io/topic?id=39255",
+   "title": "Contabo가 털렸다. 피해가 얼마나 크냐고? Contabo도 그게 궁금하다",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-18T19:42:52+00:00",
+   "image": "https://social.news.hada.io/topic/39255/pde110132b83cfc10a0273e1d5513114",
+   "summary": "호스팅 업체 Contabo가 시스템 침입을 탐지한 지 33일 만에 한 고객에게 공격자가 고객의 서버 2대에 접근했을 가능성을 배제할 수 없다고 통보함 포렌식 조사",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "e9f1f5a9ea79",
+   "url": "https://news.hada.io/topic?id=39254",
+   "title": "Anna's Archive 토렌트 스웜 상태 진단 및 분류",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-18T19:39:52+00:00",
+   "image": "https://social.news.hada.io/topic/39254/p6e73393ceb72fec7d8a59a0eb1aa9df",
+   "summary": "ATor 는 Anna's Archive의 토렌트별 스웜 상태와 조각(fragments) 수를 한눈에 확인할 수 있는 대시보드임 목록에 나온 토렌트 300개 모두 ",
+   "category": "etc",
+   "buzz": 0
+  },
   {
    "id": "f192cb60a828",
    "url": "https://news.hada.io/topic?id=39253",
-   "title": "전이중 비디오를 지원하는 GPT-Live-1.2",
+   "title": "OpenAI, 실시간 영상을 보면서 동시에 듣고 말하는 GPT-Live-1.2 공개",
    "source": "GeekNews",
    "source_id": "geeknews",
    "published_at": "2026-12-18T18:50:44+00:00",
@@ -29,7 +209,7 @@
   {
    "id": "25cf2e91eb97",
    "url": "https://news.hada.io/topic?id=39251",
-   "title": "Anthropic의 Rattle - 실행 파일까지 정형 검증하는 Rust 스타일 프로그래밍 언어",
+   "title": "Anthropic의 Rattle - x86 실행 파일까지 정형 검증하는 Rust 스타일 언어",
    "source": "GeekNews",
    "source_id": "geeknews",
    "published_at": "2026-12-18T18:44:43+00:00",
@@ -41,145 +221,13 @@
   {
    "id": "63b270377074",
    "url": "https://news.hada.io/topic?id=39250",
-   "title": "Gemini Helium - 대량 작업을 빠르게 처리하는 Google의 AI 모델",
+   "title": "Google, 대량 작업과 병렬 에이전트 실행에 최적화한 Gemini Helium 공개",
    "source": "GeekNews",
    "source_id": "geeknews",
    "published_at": "2026-12-18T18:41:43+00:00",
    "image": "https://social.news.hada.io/topic/39250/p61c8b8a1b3156075727bf5c271cfd2c",
    "summary": "Google이 병렬 하위 에이전트 실행 과 복잡한 다단계 작업에 최적화한 Gemini Helium을 Gemini API, Gemini 앱 등에 순차 출시함 기본 ",
    "category": "vibe_coding",
-   "buzz": 2
-  },
-  {
-   "id": "bb0a0e5b1bfb",
-   "url": "https://news.hada.io/topic?id=39249",
-   "title": "Show GN: Fardel - 여행 준비물·일정·경비 정산을 한곳에서 관리하는 iPhone 앱",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-18T18:00:58+00:00",
-   "image": "https://social.news.hada.io/topic/39249/pf37b7c516a9c1d870b01792743ea532",
-   "summary": "안녕하세요.",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "3b0c933eb3c2",
-   "url": "https://news.hada.io/topic?id=39248",
-   "title": "TikTok, 유럽서 ‘중독 유발 설계’로 역대 최대 20억 달러 과징금",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-18T17:53:27+00:00",
-   "image": "https://social.news.hada.io/topic/39248/p6469c35f1df2698fcdd8cf9e93ce97f",
-   "summary": "EU는 TikTok이 청소년과 취약한 성인에게 미치는 유해한 영향을 충분히 고려하지 않았다며 디지털서비스법(DSA) 위반 사상 최대 과징금 인 19억 유로를 부과",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "59f689ac3d27",
-   "url": "https://news.hada.io/topic?id=39247",
-   "title": "Go 1.28 릴리스 후보(RC) 공개 - 빌드 속도 약 20% 향상",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-18T17:50:27+00:00",
-   "image": "https://social.news.hada.io/topic/39247/pce43b6f3a4bc2eb21a9bef616aa3a23",
-   "summary": "2027년 2월 정식 출시가 예상되는 Go 1.28은 빌드 병렬화와 제네릭 컴파일 최적화로 빌드 속도가 약 20% 빨라지고 오브젝트 파일 크기도 평균 약 20% ",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "b211c5bf9ff7",
-   "url": "https://news.hada.io/topic?id=39246",
-   "title": "Dive Makeup - Go로 만든 OpenAI Skydive 오픈소스 대안, 메모리 약 30MB",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-18T17:47:27+00:00",
-   "image": "https://social.news.hada.io/topic/39246/p0f93ae29723e2fefa1221bb17b77027",
-   "summary": "Dive Makeup 은 AI가 데스크톱 화면을 보면서 클릭할 위치를 표시하고 음성으로 사용법을 안내하는 오픈소스 앱 기본은 읽기 전용 이며, 사용자가 제어 모드",
-   "category": "vibe_coding",
-   "buzz": 1
-  },
-  {
-   "id": "12de2cba4aa9",
-   "url": "https://news.hada.io/topic?id=39245",
-   "title": "선전에서 AI와 함께 15일 만에 만든 첫 하드웨어, 공기질 측정기 Piaf",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-18T17:44:27+00:00",
-   "image": "https://social.news.hada.io/topic/39245/p1a8fa9c626a099d8d789331781b98d4",
-   "summary": "PCB 설계와 CAD가 모두 처음인 개발자가 중국 선전에서 15일 만에 공기질 측정기 Piaf 를 만든 경험담 브레드보드로 시험하는 단계를 건너뛰고 Gemini에",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "6cc5a4441b48",
-   "url": "https://news.hada.io/topic?id=39244",
-   "title": "창업자들은 왜 초대형 VC를 선택할까?",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-18T17:25:34+00:00",
-   "image": "https://social.news.hada.io/topic/39244/pa2e06d7370e745e36f3797cb441e7fa",
-   "summary": "a16z는 벤처캐피털(VC) 시장이 양극화되고 초대형 펀드 가 부상한 배경에 더 많은 지원을 한곳에서 받으려는 창업자들의 선택이 있다고 봄 자금만으로 차별화하기 ",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "f9ce6558b21a",
-   "url": "https://news.hada.io/topic?id=39243",
-   "title": "AI 평가 기준을 정할 때 디자이너가 필요한 이유",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-18T17:23:56+00:00",
-   "image": "https://social.news.hada.io/topic/39243/p6850e1cd47e819f687dd6dcaa077409",
-   "summary": "AI가 써 준 인사 평가서에 뚜렷한 오류가 없어 보여도, 근거가 빈약한 성과를 확신에 찬 어조로 단정 하면 사용자가 그대로 믿을 수 있음 이런 문제를 평가 항목에",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "fbabd0e22f10",
-   "url": "https://news.hada.io/topic?id=39242",
-   "title": "채팅은 사라지지 않는다",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-18T17:22:01+00:00",
-   "image": "https://social.news.hada.io/topic/39242/p16e175e7cc3018a8f609562b78c4426",
-   "summary": "ChatGPT에 “해적 말투로 날씨 좀 알려 줘”라고 하던 때부터 Claude에 “리만 가설을 증명해 줘”라고 하는 지금까지, AI에 무언가를 부탁하는 곳은 여전",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "462716e00eb7",
-   "url": "https://news.hada.io/topic?id=39241",
-   "title": "AI가 제품 개발보다 빨리 변할 때, GitHub Next가 미래를 설계하는 법",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-18T17:20:42+00:00",
-   "image": "https://social.news.hada.io/topic/39241/pcf0a6cb6ca0df13cbfdbde7c95bc89e",
-   "summary": "AI가 제품 설계 주기보다 빠르게 발전하면 지금 AI가 못 하는 일 을 전제로 만든 제품은 출시할 때쯤 이미 쓸모가 줄어들 수 있음 GitHub Next의 Mag",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "ef0c9066d7df",
-   "url": "https://news.hada.io/topic?id=39240",
-   "title": "Bun의 AOT 컴파일러는 JIT 없이 어떻게 JavaScript를 최적화하나?",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-18T17:16:28+00:00",
-   "image": "https://social.news.hada.io/topic/39240/pc1ce15ffc9bb173d35d6b03253a1d88",
-   "summary": "Bun의 실험적 bun compile 명령은 npm 패키지를 포함한 TypeScript 또는 JavaScript 프로그램 전체를 미리 기계어로 컴파일하고, JIT",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "8117c0b90edd",
-   "url": "https://news.hada.io/topic?id=39239",
-   "title": "타원곡선 암호",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-18T17:11:01+00:00",
-   "image": "https://social.news.hada.io/topic/39239/pdfe2502c48c1d99e238b3858a5c9cd2",
-   "summary": "타원곡선 암호 를 이용하면 두 사람이 공개된 인터넷에서 비밀키를 직접 주고받지 않고도 동일한 공유 비밀을 생성할 수 있음 X25519 의 보안은 타원곡선 위의 점",
-   "category": "ai",
    "buzz": 0
   },
   {
@@ -413,7 +461,7 @@
   {
    "id": "513bafc70b19",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218603",
-   "title": "구글 AI, 에볼라 발생 지역 18곳 중 15곳 예측...수주 걸리던 분석도 수분 만에",
+   "title": "구글 AI, 에볼라 발생 지역 18곳 중 15곳 예측...수주 분석 수분 만에",
    "source": "AI타임스",
    "source_id": "aitimes",
    "published_at": "2026-12-18T07:38:31+00:00",
@@ -432,7 +480,7 @@
    "image": "https://cdn.aitimes.com/news/photo/202612/218626_223304_1234.png",
    "summary": "미라 무라티가 이끄는 싱킹머신즈가 사용자와 실시간으로 대화하면서 여러 작업을 동시에 처리하는 AI 모델을 공개했다.",
    "category": "ai",
-   "buzz": 1
+   "buzz": 0
   },
   {
    "id": "115a7ad7bd6b",
@@ -505,18 +553,6 @@
    "summary": "생성형 인공지능(AI)의 발전으로 음악 제작의 진입 장벽이 낮아졌지만, AI가 생성한 모든 음악을 광고나 방송, 매장 등 상업적 환경에서 활용할 수 있는 것은 아",
    "category": "business",
    "buzz": 1
-  },
-  {
-   "id": "fd5f62957380",
-   "url": "https://www.venturesquare.net/1138494",
-   "title": "엠바스, AI 바이브 코딩에 베트남 현지 인프라 결합…허니트리와 아시아 진출 첫발",
-   "source": "벤처스퀘어",
-   "source_id": "venturesquare",
-   "published_at": "2026-12-18T07:07:30+00:00",
-   "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/EM-757x522.jpg",
-   "summary": "생성형 인공지능(AI)을 활용해 자연어만으로 소프트웨어를 개발하는 바이브 코딩(Vibe Coding)이 서비스 개발의 진입 장벽을 낮췄다.",
-   "category": "vibe_coding",
-   "buzz": 0
   },
   {
    "id": "d3e337207f7c",
@@ -651,18 +687,6 @@
    "buzz": 0
   },
   {
-   "id": "46b1b8e704ba",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218602",
-   "title": "메타, 내년 상반기 기업용 '뮤즈' 출시 추진...오픈AI·MS와 경쟁",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-18T05:55:41+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218602_223278_128.jpg",
-   "summary": "메타가 내년 상반기 기업용 AI 에이전트 '뮤즈 포 엔터프라이즈(Muse for Enterprise)'를 출시할 계획인 것으로 알려졌다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
    "id": "aadab6c5d4aa",
    "url": "https://www.bloter.net/news/articleView.html?idxno=681816",
    "title": "왕좌로 돌아온 삼성전자, 'D램 1위' 전망…범용·HBM '쌍끌이'",
@@ -673,18 +697,6 @@
    "summary": "삼성전자가 1년 만에 글로벌 D램 시장에서 연간 매출 기준 1위 자리를 되찾을 전망이다.",
    "category": "business",
    "buzz": 0
-  },
-  {
-   "id": "8aa8fe106443",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218601",
-   "title": "정부, AI 해킹에 'AI 방패'로 맞선다…'상시 예방' 체계로 전환",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-18T05:49:35+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218601_223279_239.png",
-   "summary": "정부가 AI를 악용한 사이버 공격과 잇따른 개인정보 유출에 대응하기 위해 국가 보호체계를 정기점검·사후제재 중심에서 상시 예방·능동 방어 중심으로 바꾼다.",
-   "category": "ai",
-   "buzz": 1
   },
   {
    "id": "56d77c6d87c2",
@@ -816,7 +828,7 @@
    "image": "https://cdn.byline.network/wp-content/uploads/2026/12/N-Cyber-Security_261218.jpg",
    "summary": "정부가 AI 시대 전방위로 확산·고도화되는 사이버위협에 맞서 상시 예방과 능동 방어 중심으로 국가 보호 체계를 전환한다.",
    "category": "ai",
-   "buzz": 1
+   "buzz": 0
   },
   {
    "id": "0500783b595d",
@@ -948,7 +960,7 @@
    "image": "https://discuss.pytorch.kr/uploads/default/optimized/3X/c/6/c6e4079af37daed80730e44e2bf0574e599f4624_2_1028x685.jpeg",
    "summary": "핵심 요약 Opensky 는 음성이나 텍스트로 지시하면 앱을 열고, 버튼을 가리키고, 클릭, 스크롤, 입력을 대신하는 데스크톱 AI 에이전트입니다.",
    "category": "vibe_coding",
-   "buzz": 1
+   "buzz": 0
   },
   {
    "id": "89008326ab89",
@@ -1021,18 +1033,6 @@
    "summary": "직업의 파편화, 그리고 기업이 원하는 인재의 변화 우리 회사 해외영업팀의 달라진 일상 우리 회사는 해외 화장품 브랜드에 신제품을 제안하고 개발하여 공급하는 일을 ",
    "category": "ai",
    "buzz": 0
-  },
-  {
-   "id": "2106cb4ed249",
-   "url": "https://discuss.pytorch.kr/t/google-gemini-decision-2-aa-decision-index-66-79-1m-0-10/12879",
-   "title": "Google, 결정 모델 Gemini Decision 2 출시: AA Decision Index 66 → 79 (입력 1M 토큰당 $0.10 유지)",
-   "source": "PyTorchKR",
-   "source_id": "pytorchkr",
-   "published_at": "2026-12-17T05:30:41+00:00",
-   "image": "https://discuss.pytorch.kr/uploads/default/optimized/3X/c/a/ca06e2a016686c3343b2d02d4c3800d578299277_2_1028x647.jpeg",
-   "summary": "핵심 요약 Google이 2026년 12월 15일 Gemini Decision 2 발표 글 에서 문장 대신 선택지별 확률을 돌려주는 두 번째 결정 모델을 출시했습",
-   "category": "vibe_coding",
-   "buzz": 1
   },
   {
    "id": "fc2415adf080",
