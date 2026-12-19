@@ -1,7 +1,211 @@
 {
  "version": 4,
- "generated_at": "2026-12-19T09:16:43+00:00",
+ "generated_at": "2026-12-19T15:02:05+00:00",
  "items": [
+  {
+   "id": "9d94224226e2",
+   "url": "https://news.hada.io/topic?id=39305",
+   "title": "서로의 모델을 도입하는 빅테크, AI 영상 시장은 ‘경쟁과 협력의 시대’에 접어들었나?",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-19T13:47:19+00:00",
+   "image": "https://social.news.hada.io/topic/39305/p1ba5466ec97db7d7bb8f49927fa098c",
+   "summary": "상용화 수준에 도달한 AI 영상 모델이 늘면서 경쟁의 중심이 개별 모델 성능에서 창작 과정 전체를 지원하는 플랫폼 으로 옮겨가고 있음 바이트댄스, 알리바바, 텐센",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "a53162975382",
+   "url": "https://news.hada.io/topic?id=39304",
+   "title": "후회의 경제",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-19T13:44:18+00:00",
+   "image": "https://social.news.hada.io/topic/39304/p2f3fd81a24f2c1096a1f4502a6d53ae",
+   "summary": "소셜 미디어와 온라인 도박을 비롯한 21세기 여가 산업은 사람들이 그다지 즐기지도 않고 나중에 후회하면서도 반복하는 행동을 수익화하는 후회 경제 를 형성함 미국인",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "2d0f6660ae8e",
+   "url": "https://news.hada.io/topic?id=39303",
+   "title": "OpenAI, 연구 에이전트가 내린 결정을 연구자가 얼마나 아는지 측정",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-19T12:59:46+00:00",
+   "image": "https://social.news.hada.io/topic/39303/pe47d547ca31e1d680b5bee35d319904",
+   "summary": "OpenAI가 4월부터 11월까지 사내 연구에서 Codex 에이전트의 작업 기록 15만 건을 분석해, 에이전트가 내린 설계 결정과 연구자의 파악 정도를 측정 대량",
+   "category": "vibe_coding",
+   "buzz": 1
+  },
+  {
+   "id": "38e4af2f2a56",
+   "url": "https://news.hada.io/topic?id=39302",
+   "title": "Wix가 내 .com 도메인 이전 비용을 환불하고 계정을 잠근 뒤, 이제는 도메인 소유권까지 주장",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-19T12:32:12+00:00",
+   "image": "https://social.news.hada.io/topic/39302/p99ec3efb666fe389d8acfb285945af5",
+   "summary": "한 이용자가 수년간 보유한 .com 도메인 을 Wix로 옮긴 뒤, 도메인 이전에만 사용한 신규 계정 이 차단됨 Wix는 이전 비용을 환불 했으므로 이제 도메인이 ",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "b1d37fc5a03e",
+   "url": "https://news.hada.io/topic?id=39301",
+   "title": "Show GN: nest-ultrafast - NestJS 앱을 코드 수정 없이 실행 파일 하나로 빌드하기",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-19T11:44:29+00:00",
+   "image": "https://social.news.hada.io/topic/39301/p8bf54e552620855b97e1f39497ba6b3",
+   "summary": "NestJS 앱을 코드 수정 없이 실행 파일 하나로 만들어주는 빌드 도구를 만들고 있어서 소개드립니다.",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "6221770d093a",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218646",
+   "title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-19T11:22:01+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218646_223340_3246.png",
+   "summary": "마이크로소프트(MS)가 핵심 제품과 서비스의 양자내성암호 전환 시점을 2029년에서 내년 말로 2년 앞당겼다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "4b2813376621",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218647",
+   "title": "머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-19T11:05:35+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218647_223341_22.png",
+   "summary": "일론 머스크 CEO의 스페이스X가 오픈AI도 도입한 것으로 알려진 '루프 트랜스포머(Looped Transformer)'를 차세대 AI 모델에 적용했다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "183c55985729",
+   "url": "https://news.hada.io/topic?id=39300",
+   "title": "눈이 보이지 않으면 코드는 어떻게 보일까",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-19T11:02:13+00:00",
+   "image": "https://social.news.hada.io/topic/39300/p1320d6f3b9f197c21ed89bd194b7cd7",
+   "summary": "앞을 전혀 볼 수 없는 한 개발자는 화면 낭독기로 코드를 분당 약 910단어 속도로 듣고, 머릿속에서는 자신만의 6점 점자 로 떠올림 화면 낭독기가 읽지 않는 문",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "2628d5b9f1c3",
+   "url": "https://news.hada.io/topic?id=39299",
+   "title": "M5 Max 맥북의 Linux 환경에서 Cyberpunk 2077을 70 FPS로 플레이 가능",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-19T10:57:12+00:00",
+   "image": "https://social.news.hada.io/topic/39299/p380ce18c0cee271c1497102df36f101",
+   "summary": "M5 Max 탑재 16인치 MacBook Pro에서 Cyberpunk 2077을 2560×1600 네이티브 해상도, High 설정 으로 실행한 결과, Linux가",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "dd74a6c24249",
+   "url": "https://byline.network/2026/12/19_kakao-2",
+   "title": "AI가 플랫폼을 없앤다는데, 카카오는 왜 플랫폼을 차렸나",
+   "source": "바이라인네트워크",
+   "source_id": "byline",
+   "published_at": "2026-12-19T10:52:02+00:00",
+   "image": "https://cdn.byline.network/wp-content/uploads/2026/12/kakao-platform.jpg",
+   "summary": "AI 에이전트가 그렇게 일을 잘한다는데, 정작 AI 에이전트를 만드는 회사들은 다른 회사들을 찾아다니며 제휴를 맺느라 바쁘다.",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "333680484862",
+   "url": "https://discuss.pytorch.kr/t/programmatic-inference-ibm/12881",
+   "title": "Programmatic Inference: IBM이 소개한, 요청을 검사 코드가 붙은 프로그램으로 바꿔 답하는 추론 기법 (단, 생성기 어댑터는 미공개)",
+   "source": "PyTorchKR",
+   "source_id": "pytorchkr",
+   "published_at": "2026-12-19T10:30:19+00:00",
+   "image": "https://discuss.pytorch.kr/uploads/default/optimized/3X/7/f/7f2a3dd1f1824f74558081dcb1fa1d643fb87450_2_1028x675.jpeg",
+   "summary": "핵심 요약 IBM Research는 Programmatic Inference 블로그 글 에서, 언어 모델이 요청에 바로 답하는 대신 요청마다 검사 코드가 붙은 P",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "e317cceb3ffd",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218645",
+   "title": "엔비디아, '고객의 고객'까지 확인 요구...미국은 메가스피드 계열사 제재",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-19T10:25:56+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218645_223339_2235.jpg",
+   "summary": "엔비디아가 AI 클라우드 업체에 자사 칩을 사용하는 '고객의 고객'까지 확인하도록 요구했다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "b91ebff396a2",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218648",
+   "title": "오픈AI·앤트로픽 전 연구원들 \"안전성 검증은 모델 출시를 위한 절차에 불과\"",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-19T10:20:00+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218648_223342_168.jpg",
+   "summary": "오픈AI와 앤트로픽이 AI 개발 경쟁에서 뒤처지지 않기 위해 자체 안전 기준을 완화하고 검증 결과를 긍정적으로 포장하도록 요구했다는 내부 증언이 나왔다.",
+   "category": "ai",
+   "buzz": 1
+  },
+  {
+   "id": "f6bdbeec4e66",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218644",
+   "title": "GPT-6.3 아스트라, 이번에는 파쇄 문서 20분 만에 복원",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-19T10:02:40+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218644_223338_5359.png",
+   "summary": "오픈AI의 최신 모델 'GPT-6.3 아스트라'가 문서 파쇄기로 잘게 자른 종잇조각을 촬영한 사진만으로 원본을 복원하는 데 성공했다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "f95a280504ee",
+   "url": "https://news.hada.io/topic?id=39298",
+   "title": "Git, 3.0 출시 준비 중",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-19T10:02:12+00:00",
+   "image": "https://social.news.hada.io/topic/39298/pc69d6ee64915a47973257c20311a83b",
+   "summary": "Git 3.0 은 2027년 4월 출시 예정으로, 새 저장소의 기본 해시 함수를 SHA-1에서 SHA-256 으로 변경할 계획임 현재 SHA-256 저장소와 SH",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "6ca342573fbb",
+   "url": "https://news.hada.io/topic?id=39297",
+   "title": "Ask HN: 오픈 모델 개선에 어떻게 기여할 수 있을까요?",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-19T09:32:01+00:00",
+   "image": "https://social.news.hada.io/topic/39297/p8a7024b5d84518fbb71a6c823413375",
+   "summary": "Anthropic이 사전학습 연구 에 제한을 둔 것을 계기로, 개인이 오픈 모델 개선 에 어떻게 기여할 수 있을지 궁금함",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "49d8633e5713",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218643",
+   "title": "오픈AI, '스카이다이브' 윈도우로 확대...애플워치선 '닷츠'와 통화",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-19T09:31:38+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218643_223337_252.png",
+   "summary": "오픈AI가 음성으로 컴퓨터를 실시간 제어하는 '스카이다이브'를 맥에 이어 윈도우에도 출시했다.",
+   "category": "ai",
+   "buzz": 0
+  },
   {
    "id": "030d640cfd6b",
    "url": "https://www.venturesquare.net/1138641",
@@ -132,7 +336,7 @@
    "image": "https://cdn.aitimes.com/news/photo/202612/218630_223314_2211.png",
    "summary": "오픈AI가 연구진을 대상으로 AI 에이전트의 의사결정에 대한 이해도를 조사한 결과, 핵심 결정에 관한 질문의 정답률이 51%에 그쳤다.",
    "category": "vibe_coding",
-   "buzz": 0
+   "buzz": 1
   },
   {
    "id": "c4f045e37b6d",
@@ -197,7 +401,7 @@
   {
    "id": "e0201f48cb65",
    "url": "https://news.hada.io/topic?id=39291",
-   "title": "Anthropic, Claude를 활용한 AI 연구에 대한 안전장치 확대",
+   "title": "Anthropic, 차기 Claude Opus부터 LLM 사전학습 연구 요청 차단",
    "source": "GeekNews",
    "source_id": "geeknews",
    "published_at": "2026-12-19T05:34:19+00:00",
@@ -219,18 +423,6 @@
    "buzz": 0
   },
   {
-   "id": "8fd76b654270",
-   "url": "https://news.hada.io/topic?id=39290",
-   "title": "Immich v4.0 - FUTO Backups로 클라우드 백업 지원",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-19T04:33:02+00:00",
-   "image": "https://social.news.hada.io/topic/39290/p238c67b4b03e3e3055517ff6d5a7e76",
-   "summary": "FUTO Backups 공개 베타를 통합해 현재 무료로 클라우드 백업을 이용할 수 있으며, 2027년 1월 중 월 3달러부터 유료화할 예정임 패스키 로그인 을 지",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
    "id": "b15bb0e43453",
    "url": "https://platum.kr/archives/301667",
    "title": "전화 걸고 환불받는 AI 비서, 피클에 이용자가 몰린 이유",
@@ -240,30 +432,6 @@
    "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/pickle.jpg",
    "summary": "박채근 피클 대표가 18일 서울 코엑스 마곡에서 열린 ‘에이전틱 AI 커넥트 2026’에서 강연을 하고 있다.",
    "category": "business",
-   "buzz": 0
-  },
-  {
-   "id": "fb1f9c04329e",
-   "url": "https://news.hada.io/topic?id=39289",
-   "title": "Redis, GitHub 침해 확인… 공격자가 탈취한 계정으로 패키지 서명 키 보관 환경까지 접근",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-19T03:33:02+00:00",
-   "image": "https://social.news.hada.io/topic/39289/pea92254d145279482e6bc20243471b7",
-   "summary": "공격자가 Redis 엔지니어 2명의 GitHub 계정 을 탈취해 공개 저장소 최소 9곳에 CI 시크릿을 빼내는 GitHub Actions 워크플로를 추가함 침해된",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "c384db32d463",
-   "url": "https://news.hada.io/topic?id=39288",
-   "title": "Show GN: Luma Music - Navidrome용 오픈소스 iPhone/iPad 음악 플레이어",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-19T03:25:42+00:00",
-   "image": "https://social.news.hada.io/topic/39288/pdcd1b2ff257118f1c01177b9cc37b41",
-   "summary": "셀프호스팅 음악 서버(Navidrome, OpenSubsonic, Jellyfin)에 연결해서 쓰는 iPhone/iPad용 네이티브 SwiftUI 음악 플레이어입",
-   "category": "vibe_coding",
    "buzz": 0
   },
   {
@@ -327,18 +495,6 @@
    "buzz": 0
   },
   {
-   "id": "5609fc29c552",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218635",
-   "title": "구글서도 AI 안전 문제로 잇단 사임...\"AI판 체르노빌\" 경고",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-19T02:26:14+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218635_223321_5949.jpg",
-   "summary": "구글 딥마인드의 핵심 연구원이 AI 개발 속도를 늦추는 데 전념하겠다며 사임했다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
    "id": "368a8b905fae",
    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43317",
    "title": "보고 듣고 말하는 AI, 실시간 상호작용으로 진화…오픈AI, GPT 라이브 1.2 공개",
@@ -351,18 +507,6 @@
    "buzz": 1
   },
   {
-   "id": "12017bb97b72",
-   "url": "https://news.hada.io/topic?id=39286",
-   "title": "Show GN: naver-mcp - Claude에서 네이버 메일 · 캘린더 · 지도를 쓰는 MCP 서버",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-19T02:06:23+00:00",
-   "image": "https://social.news.hada.io/topic/39286/p921532c5036de0e1b92d1557fcee267",
-   "summary": "Claude에서 네이버 메일을 찾아 읽고, 네이버 캘린더 일정을 조회·등록하고, 일정 장소까지 몇 시에 나서야 하는지 물어볼 수 있게 해 주는 MCP 서버입니다.",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
    "id": "ba4f9d863dc9",
    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43316",
    "title": "알리바바, AI 모델 수익화 본격화…AI 모델·서비스 연간 환산 반복 매출 6조원 돌파",
@@ -371,66 +515,6 @@
    "published_at": "2026-12-19T02:03:04+00:00",
    "image": "https://cdn.aitimes.kr/news/thumbnail/202612/43316_64995_235_v150.jpg",
    "summary": "중국 인공지능(AI) 산업이 모델 성능과 기술적 우위를 확보하기 위한 경쟁을 넘어 본격적인 수익화 경쟁에 돌입하고 있다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "3c62c21b91e3",
-   "url": "https://news.hada.io/topic?id=39285",
-   "title": "평범한 파일에 숨은 데이터 - 사진의 GPS 좌표부터 PNG 한 장에 담긴 게임까지",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-19T02:00:03+00:00",
-   "image": "https://social.news.hada.io/topic/39285/pb9164b3791fdeeef6850e35f81abb2e",
-   "summary": "이미지 뷰어에서는 평범한 그림으로 보이는 PNG 파일에 화이트보드 편집 원본 이나 실행 가능한 게임 하나를 통째로 담을 수 있음 Excalidraw는 PNG가 텍",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "d0253818d792",
-   "url": "https://news.hada.io/topic?id=39284",
-   "title": "Swarmholler - Anna’s Archive와 다른 도서 및 논문 카탈로그를 오프라인으로 검색",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-19T01:53:38+00:00",
-   "image": "https://social.news.hada.io/topic/39284/pec2ca58e5099fe4b7cae3295b79e8f4",
-   "summary": "Anna’s Archive 데이터베이스 덤프와 다른 카탈로그로 SQLite 인덱스 를 구축해 브라우저나 터미널에서 네트워크 연결 없이 검색할 수 있음 파일을 선택",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "82cce5ee857a",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218634",
-   "title": "일본, 독자 AI 개발 첫 성과...오픈AI 'GPT-OSS'·알리바바 '큐원3' 앞서",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-19T01:51:57+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218634_223319_4839.jpg",
-   "summary": "일본 정부와 주요 기업들이 추진하는 독자 AI 개발 사업에서 첫 대형언어모델(LLM) 2종이 나왔다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "2386cef3cbd1",
-   "url": "https://news.hada.io/topic?id=39283",
-   "title": "Show HN: RTX 3090 한 장으로 Mistral 5 Nano(95B)에서 초당 107.9토큰 생성",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-19T01:50:38+00:00",
-   "image": "https://social.news.hada.io/topic/39283/p6d45b863cb8bcbc8e1903338d4d2a04",
-   "summary": "chonk.cpp 는 llama.cpp를 수정해 49.72GiB 모델 중 44.6GiB의 전문가 가중치를 시스템 RAM에 두고, GPU에는 필요한 전문가를 캐싱해",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "e83747ec50c3",
-   "url": "https://news.hada.io/topic?id=39282",
-   "title": "AI 벤치마크 점수는 빙산의 일각, 어떤 모델에 일을 맡길 수 있을까?",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-19T01:50:02+00:00",
-   "image": "https://social.news.hada.io/topic/39282/p48db84f5a69b9b929870a18fcdbeeed",
-   "summary": "Eugene Yan이 NeurIPS 2026 워크숍 기조연설에서 AI에 일을 맡길 때 매번 성공하는 과제가 얼마나 되는지 , 결과를 검토하고 고치는 데 사람의 시",
    "category": "ai",
    "buzz": 0
   },
@@ -447,30 +531,6 @@
    "buzz": 0
   },
   {
-   "id": "b61b56680994",
-   "url": "https://news.hada.io/topic?id=39281",
-   "title": "CockroachDB, 새 버전부터 소스 코드 비공개로 전환",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-19T01:47:38+00:00",
-   "image": "https://social.news.hada.io/topic/39281/p1edc9a9fadca85555a9ceea72f50082",
-   "summary": "Cockroach Labs가 CockroachDB 와 고성능 스토리지 엔진 Pebble 의 개발을 비공개 저장소로 옮기고, 새 버전의 소스 코드 공개를 중단함 A",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "1d47f47b44d2",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218633",
-   "title": "오픈AI, 공익법인 전환 후 첫 공익 영향 보고서 공개",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-19T01:40:23+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218633_223317_3139.jpg",
-   "summary": "오픈AI가 공익목적회사(PBC)로 전환한 이후 처음으로 공익 영향 보고서를 공개했다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
    "id": "8caba60c12a2",
    "url": "https://discuss.pytorch.kr/t/code-proof-meta-lean-4-c/12866",
    "title": "code-proof: Meta가 공개한, 코딩 에이전트가 Lean 4로 버그를 찾고 C 코드의 정확성까지 증명하는 스킬",
@@ -483,30 +543,6 @@
    "buzz": 0
   },
   {
-   "id": "3b6843efc3d7",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218628",
-   "title": "[내면 지도 그리기] 47 Inner Mapping: 나를 찾는 지도",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-19T01:00:00+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218628_223309_2438.jpeg",
-   "summary": "착해서가 아니라, 곁에 있어서어릴 때 우리가 들었던 크리스마스는 어떤 날이었나.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "a1318f0f91e1",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218627",
-   "title": "[AI카툰] Bob, Senior IT guy - 밥, 은행해킹에 대처하기",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-19T01:00:00+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218627_223308_1746.png",
-   "summary": "글·그림 Dr.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
    "id": "f59b880a0545",
    "url": "https://discuss.pytorch.kr/t/pytorch-2-16/12905",
    "title": "PyTorch 2.16 출시 공지 | 파이토치 한국 사용자 모임",
@@ -516,18 +552,6 @@
    "image": "https://discuss.pytorch.kr/uploads/default/original/1X/40d969600704f473ee638268df8651e8137bd49b.png",
    "summary": "PyTorch® 2.16( 릴리즈 노트 )의 출시를 발표하게 되어 기쁩니다!",
    "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "1193b395aef5",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218584",
-   "title": "AI 데이터센터 전력 수요 대응…켄텍, 송전선 증설 없이 100MW급 용량 확보 추진",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-19T00:10:00+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218584_223263_206.jpg",
-   "summary": "AI 데이터센터와 반도체 산업단지 등 대규모 전력 수요처가 늘어나는 가운데 기존 송전망의 수송 능력을 높이는 기술이 호남권에서 개발된다.",
-   "category": "ai",
    "buzz": 0
   },
   {
@@ -696,7 +720,7 @@
    "image": "https://static.toss.im/ipd-tcs/toss_core/live/a16b2e9a-aaa3-4412-8451-517617161743/fig1-paper-intake.png",
    "summary": "토스뱅크 고객은 대부분의 일을 앱에서 끝냅니다.",
    "category": "vibe_coding",
-   "buzz": 1
+   "buzz": 0
   },
   {
    "id": "a91d2b12531e",
@@ -864,31 +888,7 @@
    "image": "https://cdn.aitimes.kr/news/thumbnail/202612/43310_64989_3829_v150.jpg",
    "summary": "로봇이 주변 환경을 이해하고 스스로 행동을 결정하는 피지컬 AI(Physical AI) 시대를 맞아 인공지능(AI) 소프트웨어에 대한 독립적인 안전성 인증이 본격",
    "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "fa9428ef4eeb",
-   "url": "https://yozm.wishket.com/magazine/detail/4094",
-   "title": "QA 1명인 팀, 클로드 코드로 테스트 시나리오 쓴 3개월",
-   "source": "요즘IT",
-   "source_id": "yozm",
-   "published_at": "2026-12-18T05:37:52+00:00",
-   "image": "https://yozm.wishket.com/media/news/4094/img-01.png",
-   "summary": "제가 일하는 팀은 개발자 6명에 QA 담당자가 1명입니다.",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "546a36cf0b80",
-   "url": "https://yozm.wishket.com/magazine/detail/4119",
-   "title": "AI로 배울수록 멍청해지는 중입니다",
-   "source": "요즘IT",
-   "source_id": "yozm",
-   "published_at": "2026-12-18T05:00:17+00:00",
-   "image": "https://yozm.wishket.com/media/news/4119/gre6107c30bdf3-02.jpg",
-   "summary": "AI와 열흘을 들여 만든 기획안인데, 누구의 어떤 문제를 푸느냐는 질문에 답이 떠오르지 않았습니다.",
-   "category": "ai",
-   "buzz": 0
+   "buzz": 1
   },
   {
    "id": "54ed751b7215",
@@ -999,30 +999,6 @@
    "buzz": 0
   },
   {
-   "id": "de9cae8e7dab",
-   "url": "https://yozm.wishket.com/magazine/detail/4107",
-   "title": "AI로 누구나 화면을 만드는 지금, 토스는 디자이너를 어떻게 뽑았을까",
-   "source": "요즘IT",
-   "source_id": "yozm",
-   "published_at": "2026-12-18T00:00:17+00:00",
-   "image": "https://yozm.wishket.com/media/news/4107/03-toss-challenge-cover.png",
-   "summary": "경력과 포트폴리오 대신 일정 조율 캘린더 과제 하나로 결과물 600개를 받은 토스의 과제 설계와 평가 기준, 깃랩이 이슈 페이지마다 사람 눈에는 보이지 않게 넣은",
-   "category": "ai",
-   "buzz": 1
-  },
-  {
-   "id": "8a03edbc1edd",
-   "url": "https://discuss.pytorch.kr/t/opensky-skydive-mac-windows-linux-ai/12893",
-   "title": "Opensky: Skydive처럼 음성으로 Mac, Windows, Linux 데스크톱을 조작하는 오픈소스 AI 에이전트",
-   "source": "PyTorchKR",
-   "source_id": "pytorchkr",
-   "published_at": "2026-12-17T23:00:56+00:00",
-   "image": "https://discuss.pytorch.kr/uploads/default/optimized/3X/c/6/c6e4079af37daed80730e44e2bf0574e599f4624_2_1028x685.jpeg",
-   "summary": "핵심 요약 Opensky 는 음성이나 텍스트로 지시하면 앱을 열고, 버튼을 가리키고, 클릭, 스크롤, 입력을 대신하는 데스크톱 AI 에이전트입니다.",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
    "id": "89008326ab89",
    "url": "https://byline.network/2026/12/17_28172763",
    "title": "AI 에이전트 홍수 시대, 당신에게 필요한 AI는?",
@@ -1059,18 +1035,6 @@
    "buzz": 0
   },
   {
-   "id": "032ad15b0e8b",
-   "url": "https://yozm.wishket.com/magazine/detail/4101",
-   "title": "피클부터 버드까지, 요즘 쏟아지는 AI 에이전트 6개 총정리",
-   "source": "요즘IT",
-   "source_id": "yozm",
-   "published_at": "2026-12-17T06:00:17+00:00",
-   "image": "https://yozm.wishket.com/media/news/4101/07-thumb-collage.jpg",
-   "summary": "대신 예약하고, 주문하고, 전화까지 거는 AI 에이전트가 쏟아지는데, 무엇이 다를까요?",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
    "id": "fc8c2225e5af",
    "url": "https://www.mobiinside.co.kr/2026/12/17/ai-workplace-job-skills",
    "title": "[함께 성장하는 시간] AI 시대, 직업은 정말로 사라질까?",
@@ -1080,18 +1044,6 @@
    "image": "https://mobiinsidecontent.s3.ap-northeast-2.amazonaws.com/kr/wp-content/uploads/2026/12/15080649/autodraft-20261217-r2865-1-1024x538.png",
    "summary": "직업의 파편화, 그리고 기업이 원하는 인재의 변화 우리 회사 해외영업팀의 달라진 일상 우리 회사는 해외 화장품 브랜드에 신제품을 제안하고 개발하여 공급하는 일을 ",
    "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "a600035ebc50",
-   "url": "https://yozm.wishket.com/magazine/detail/4093",
-   "title": "[인터뷰] 현직 FDE는 왜 FDE 커뮤니티를 만들었을까?",
-   "source": "요즘IT",
-   "source_id": "yozm",
-   "published_at": "2026-12-17T05:00:17+00:00",
-   "image": "https://yozm.wishket.com/media/news/4093/%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B0%95%EB%8F%99%ED%98%84FDE_%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0.png",
-   "summary": "“FDE가 뭔가요?”, “제가 하던 일도 FDE인가요?” FDE 커뮤니티 ‘비욘드디플로이’ 채팅방에 가장 자주 올라오는 질문입니다.",
-   "category": "etc",
    "buzz": 0
   },
   {
@@ -1115,42 +1067,6 @@
    "published_at": "2026-12-17T00:00:00+00:00",
    "image": "https://mobiinsidecontent.s3.ap-northeast-2.amazonaws.com/kr/wp-content/uploads/2026/12/16182726/%E2%91%A4_%EC%8D%B8%EB%84%A4%EC%9D%BC_%EB%AA%A8%EB%B9%84%EB%91%90%EC%A0%9C%EA%B3%B5-1024x683.png",
    "summary": "는 모비인사이드가 2027년을 앞두고, 마케터가 내년에 눈여겨봐야 할 다섯 가지 흐름 을 실제 브랜드 사례와 함께 짚어 보는 시리즈입니다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "5a2584a316eb",
-   "url": "https://byline.network/2026/12/16-766",
-   "title": "“해외 AI 모델에만 의존해선 안 돼”…K-콘텐츠의 AI 전환 과제는",
-   "source": "바이라인네트워크",
-   "source_id": "byline",
-   "published_at": "2026-12-16T13:04:38+00:00",
-   "image": "https://cdn.byline.network/wp-content/uploads/2026/12/DJI_20261216142735_0741_D.jpg",
-   "summary": "16일 국회의원회관 제2세미나실에서 열린 ‘AI 전환 시대, 콘텐츠 산업의 미래를 설계하다’ 정책 토론회에서 나온 말이다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "217a417ac4c0",
-   "url": "https://byline.network/2026/12/16-762",
-   "title": "마이크로소프트가 내세운 AI 시대 기업 생존전략, ‘프런티어 생태계 구축’",
-   "source": "바이라인네트워크",
-   "source_id": "byline",
-   "published_at": "2026-12-16T09:49:54+00:00",
-   "image": "https://cdn.byline.network/wp-content/uploads/2026/12/KR-Ignite-Recap-2026-12-16-1.jpg",
-   "summary": "마이크로소프트가 기업의 인공지능(AI) 전환 전략으로 모델 자체의 성능 경쟁을 넘어 기업 고유의 인텔리전스와 업무 환경을 결합한 ‘프런티어 생태계(Frontier",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "4d7692802b2c",
-   "url": "https://byline.network/2026/12/kakao-ai-agent",
-   "title": "살을 내주고 뼈를 취한다…카카오의 AI 커머스 전략",
-   "source": "바이라인네트워크",
-   "source_id": "byline",
-   "published_at": "2026-12-16T09:46:40+00:00",
-   "image": "https://cdn.byline.network/wp-content/uploads/2026/12/kanana-business-connect.webp",
-   "summary": "카카오가 인공지능(AI) 에이전트를 앞세워 카카오톡을 외부 사업자의 판매 채널로 개방합니다.",
    "category": "ai",
    "buzz": 0
   }
