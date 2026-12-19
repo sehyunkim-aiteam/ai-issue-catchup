@@ -1,7 +1,151 @@
 {
  "version": 4,
- "generated_at": "2026-12-19T19:07:30+00:00",
+ "generated_at": "2026-12-19T23:54:16+00:00",
  "items": [
+  {
+   "id": "737fb3782955",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218650",
+   "title": "미 FAA, AI에 항공관제 맡기는 방안 추진...내부선 \"여객기 충돌 위험\"",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-19T22:52:22+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218650_223345_4633.jpg",
+   "summary": "미국 연방항공청(FAA)이 AI에 항공교통 관제 업무 일부를 맡기고 예외적인 상황에서만 인간이 개입하는 방안을 추진 중인 것으로 알려졌다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "7b943cb83aa7",
+   "url": "https://www.venturesquare.net/1138650",
+   "title": "[리포트+] AI를 배우는 시대에서 AI로 일하는 시대로…2027년 기업교육은 무엇을 가르쳐야 할까",
+   "source": "벤처스퀘어",
+   "source_id": "venturesquare",
+   "published_at": "2026-12-19T22:51:17+00:00",
+   "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/2026-12-20-074251-789x509.png",
+   "summary": "2026년은 기업들이 인공지능(AI)의 가능성을 탐색하는 단계를 넘어 실제 업무에 적용하며 생산성을 검증한 해였다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "288ef238c555",
+   "url": "https://news.hada.io/topic?id=39326",
+   "title": "이제 Claude를 떠날 때다",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-19T22:30:40+00:00",
+   "image": "https://social.news.hada.io/topic/39326/pb690a63e0c340b545cdd9aad952d2dc",
+   "summary": "Yann LeCun 이 X에서 Claude를 떠날 때라는 말에 동의함 게시물에서 @alexocheema 를 태그함 “ Time to declaude ”라는 문구를",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "bcfa2d5ca48c",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218649",
+   "title": "앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-19T22:28:20+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218649_223343_2557.jpg",
+   "summary": "앤트로픽이 외부 개발자들이 최신 '클로드'를 이용해 더 강력한 대형언어모델(LLM)을 개발하는 것을 제한하기로 했다.",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "1ce56c0c2636",
+   "url": "https://news.hada.io/topic?id=39325",
+   "title": "1Password, 가짜 채용 면접으로 인한 보안 침해 이후 사내 Linux 기기 사용 중단 예정",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-19T21:38:35+00:00",
+   "image": "https://social.news.hada.io/topic/39325/p803e797fe10a91d79dcc5cfb8382dec",
+   "summary": "1Password 개발자가 가짜 채용 담당자에게 받은 악성 코딩 과제 를 개인 컴퓨터에서 실행한 뒤, 고객 데이터와 비공개 소스 코드가 유출됨 공격자는 기존 SS",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "34b7ff9f4eb1",
+   "url": "https://news.hada.io/topic?id=39324",
+   "title": "Tell HN: LinkedIn이 Premium을 팔려고 사기 수법까지 쓰고 있습니다",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-19T21:35:35+00:00",
+   "image": "https://social.news.hada.io/topic/39324/pae05473684efb3684cd73538afb2a0e",
+   "summary": "LinkedIn에서 서비스 요청 알림 을 받은 지 약 10분 만에 Premium 최상위 요금제 를 결제했는데, 결제 직후 요청 목록이 텅 비었음 최근 Linked",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "6c28f81cbacb",
+   "url": "https://news.hada.io/topic?id=39323",
+   "title": "학술대회는 과부하에 걸렸고 동료 심사는 망가졌다",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-19T20:40:56+00:00",
+   "image": "https://social.news.hada.io/topic/39323/pcc5c3a472625ffafd1cca164a0534a7",
+   "summary": "컴퓨터 과학 학술대회는 연구의 타당성 검증, 연구자 멘토링, 실적 평가, 발표 기회 배분 을 한 번의 논문 채택 결정으로 처리해 동료 심사에 과도한 부담을 지우고",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "778a85ae38c3",
+   "url": "https://news.hada.io/topic?id=39322",
+   "title": "Google에서 AI 해석 가능성 팀을 3년간 이끌고 오늘 사임했습니다",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-19T20:37:56+00:00",
+   "image": "https://social.news.hada.io/topic/39322/p56f59efb4eee39c266e5d6445936d33",
+   "summary": "Google에서 사임한 Neel Nanda 는 AI 발전 속도 가 지나치게 빠르다고 판단함 현재 추세로는 AI 안전성과 해석 가능성 문제를 제때 해결하기 어렵다고",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "df389fe7f630",
+   "url": "https://news.hada.io/topic?id=39321",
+   "title": "YouTube에 따르면 자신이 소유한 미디어를 직접 호스팅하는 건 유해하다 (2025)",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-19T19:40:09+00:00",
+   "image": "https://social.news.hada.io/topic/39321/pef0410f5927962eb6e764bb13345b9e",
+   "summary": "YouTube가 Raspberry Pi 5에서 LibreELEC 으로 4K 재생을 시연한 영상을 ‘위험하거나 유해한 콘텐츠’로 분류해 삭제함 삭제 사유는 유료 콘",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "cef36e8abc79",
+   "url": "https://news.hada.io/topic?id=39320",
+   "title": "Tell HN: Opus 5.5가 ‘생물학과 조금이라도 관련된’ 코드 작업을 전부 거부합니다",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-19T19:37:09+00:00",
+   "image": "https://social.news.hada.io/topic/39320/p31c5a07bf6ce08851f5ce24e35e1e81",
+   "summary": "며칠 전부터 Opus 5.5 가 내 생물학 연구용 머신러닝 코드 작업을 전부 거부하고, 안전장치가 세션을 차단했다는 메시지와 Details: [bio] 만 표시함",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "f83709f55ea0",
+   "url": "https://news.hada.io/topic?id=39319",
+   "title": "Show GN: Insightshub - OpenDART, SEC, 한국은행 데이터를 한 화면에서 보는 주식/경제 대시보드",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-19T19:15:16+00:00",
+   "image": "https://social.news.hada.io/topic/39319/p1914e70fe44ccce044f0af3e83fbd28",
+   "summary": "Insightshub는 여러 매체의 경제 뉴스를 같은 이슈끼리 묶어서, 요약과 호재 요인, 악재 요인, 관련 종목을 보여주는 웹 서비스입니다.",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "491d8d5914c5",
+   "url": "https://news.hada.io/topic?id=39318",
+   "title": "Show GN: 인형뽑기성지 - 인형뽑기 매장 지도와 방문 후기",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-19T19:13:58+00:00",
+   "image": "https://social.news.hada.io/topic/39318/p88dadd4b69d3eba2cda2a0dfe962a63",
+   "summary": "전국 인형뽑기 매장을 지도에서 찾고, 먼저 다녀온 사람들이 남긴 후기(몇 판에 얼마를 썼는지, 집게 상태)를 보는 서비스예요.",
+   "category": "etc",
+   "buzz": 0
+  },
   {
    "id": "5466ae9ee267",
    "url": "https://news.hada.io/topic?id=39317",
@@ -73,114 +217,6 @@
    "summary": "지난 11월 1Password 보안 사고 는 가짜 채용 면접 에서 시작됨.",
    "category": "vibe_coding",
    "buzz": 0
-  },
-  {
-   "id": "6ad36d01a75a",
-   "url": "https://news.hada.io/topic?id=39311",
-   "title": "테크 제품을 둘러싼 낭비",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-19T16:46:30+00:00",
-   "image": "https://social.news.hada.io/topic/39311/pd9dbaed3882bc9bc6785e5d9c66f1b9",
-   "summary": "여전히 쓸 만한 iPhone 8 을 새 제품으로 바꾸라는 주변의 압박은 미국의 소비문화를 잘 보여줌 AT&T의 무료 기기 교체 혜택이 사라지면서 새 iPhone ",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "c9d93fa824f8",
-   "url": "https://news.hada.io/topic?id=39310",
-   "title": "Anthropic이 과학 연구의 자유를 가장 크게 위협하는 존재 중 하나가 되고 있다",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-19T16:43:30+00:00",
-   "image": "https://social.news.hada.io/topic/39310/p1613c8b12c3c09ec60a433d0c10dd7c",
-   "summary": "Anthropic이 차기 Claude Opus부터 LLM 사전학습 연구 요청을 차단 하면서 내부 연구용 모델은 예외 로 둔 데 대해 소프트웨어 개발자 Mark K",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "a03fe18a5238",
-   "url": "https://news.hada.io/topic?id=39309",
-   "title": "Ask HN: AI 시대에도 라이선스를 지켜야 하는 이유는 뭘까요?",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-19T15:43:30+00:00",
-   "image": "https://social.news.hada.io/topic/39309/p5fb69631cb8a1c630b6c3098cd8336a",
-   "summary": "모두가 AI를 쓰고, 거의 모든 AI 연구소가 사람들이 만든 데이터와 예술 작품, 코드 등을 라이선스 조건에 아랑곳하지 않고 학습에 사용한다고 가정해 봅시다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "e59acee99990",
-   "url": "https://news.hada.io/topic?id=39308",
-   "title": "GitLab.com, 양자내성 SSH 키 지원 시작",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-19T15:40:31+00:00",
-   "image": "https://social.news.hada.io/topic/39308/pc9ef82ede2f156de5eeae2710cf8f7b",
-   "summary": "OpenSSH 10.6 이상 을 사용하면 GitLab.com에서 코드를 푸시하고 풀 때 키 교환, 서버 인증, 사용자 인증 모두에 양자내성 암호를 적용할 수 있음",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "525ac164551e",
-   "url": "https://news.hada.io/topic?id=39307",
-   "title": "AI로 직접 만든 앱을 SNS 게시물처럼 공유하는 시대",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-19T13:53:51+00:00",
-   "image": "https://social.news.hada.io/topic/39307/pf8e4b6611d1abead2a1aa7e8f11b6af",
-   "summary": "중국 앤트그룹의 링광취안(灵光圈) 은 AI 비서 링광으로 직접 만든 앱을 게시물처럼 올리고 다른 사람의 앱을 찾아 쓰는 소셜 피드 스마트폰에서 원하는 기능을 말로",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "b2878729f38f",
-   "url": "https://news.hada.io/topic?id=39306",
-   "title": "Reid Hoffman: AI는 코딩을 넘어 경제 전반으로 어떻게 확산될까?",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-19T13:52:17+00:00",
-   "image": "https://social.news.hada.io/topic/39306/pae51ffdf73c93a18824ce891d862809",
-   "summary": "a16z 팟캐스트에서 LinkedIn 공동 창업자 리드 호프만은 AI가 모든 산업을 한꺼번에 바꾸기보다 분야별로 시차를 두고 확산 될 것으로 전망함 지난 1년간 ",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "9d94224226e2",
-   "url": "https://news.hada.io/topic?id=39305",
-   "title": "바이트댄스와 알리바바가 서로의 AI 영상 모델을 쓰는 이유",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-19T13:47:19+00:00",
-   "image": "https://social.news.hada.io/topic/39305/p1ba5466ec97db7d7bb8f49927fa098c",
-   "summary": "상용화 수준에 도달한 AI 영상 모델이 늘면서 경쟁의 중심이 개별 모델 성능에서 창작 과정 전체를 지원하는 플랫폼 으로 옮겨가고 있음 바이트댄스, 알리바바, 텐센",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "a53162975382",
-   "url": "https://news.hada.io/topic?id=39304",
-   "title": "후회의 경제 - 즐겁지도 않은데 왜 계속 스크롤할까?",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-19T13:44:18+00:00",
-   "image": "https://social.news.hada.io/topic/39304/p2f3fd81a24f2c1096a1f4502a6d53ae",
-   "summary": "소셜 미디어와 온라인 도박을 비롯한 21세기 여가 산업은 사람들이 그다지 즐기지도 않고 나중에 후회하면서도 반복하는 행동을 수익화하는 후회 경제 를 형성함 미국인",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "2d0f6660ae8e",
-   "url": "https://news.hada.io/topic?id=39303",
-   "title": "OpenAI, 연구 에이전트가 내린 결정을 연구자가 얼마나 아는지 측정",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-19T12:59:46+00:00",
-   "image": "https://social.news.hada.io/topic/39303/pe47d547ca31e1d680b5bee35d319904",
-   "summary": "OpenAI가 4월부터 11월까지 사내 연구에서 Codex 에이전트의 작업 기록 15만 건을 분석해, 에이전트가 내린 설계 결정과 연구자의 파악 정도를 측정 대량",
-   "category": "vibe_coding",
-   "buzz": 1
   },
   {
    "id": "6221770d093a",
@@ -384,7 +420,7 @@
    "image": "https://cdn.aitimes.com/news/photo/202612/218630_223314_2211.png",
    "summary": "오픈AI가 연구진을 대상으로 AI 에이전트의 의사결정에 대한 이해도를 조사한 결과, 핵심 결정에 관한 질문의 정답률이 51%에 그쳤다.",
    "category": "vibe_coding",
-   "buzz": 1
+   "buzz": 0
   },
   {
    "id": "c4f045e37b6d",
@@ -435,18 +471,6 @@
    "buzz": 0
   },
   {
-   "id": "f556141c8c54",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218638",
-   "title": "메타, '뮤즈 글리머 1.5' 오픈 공개...노트북서 1조 매개변수 AI 넘어",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-19T03:10:06+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218638_223324_215.jpeg",
-   "summary": "메타가 노트북이나 개인용 PC에서 인터넷 연결 없이 구동할 수 있는 300억 매개변수 규모의 AI 모델을 상업적 활용까지 허용하는 오픈 웨이트 방식으로 공개했다.",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
    "id": "c2aed02fb1bb",
    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43319",
    "title": "에이전틱 AI 시대, 세계 20억명은 인터넷조차 못 쓴다…ITU 사무총장, 디지털 불평등 경고",
@@ -471,18 +495,6 @@
    "buzz": 0
   },
   {
-   "id": "8ff522b67b9b",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218637",
-   "title": "오픈AI도 보고 듣고 말하는 AI 출시...구글과 '실시간 AI 비서' 경쟁",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-19T02:46:13+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218637_223336_571.png",
-   "summary": "오픈AI가 보고 듣고 말하는 작업을 동시에 수행할 수 있는 최신 AI 모델을 출시했다.",
-   "category": "ai",
-   "buzz": 1
-  },
-  {
    "id": "303adaea2a06",
    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43318",
    "title": "인공지능은 인간의 창의성을 대체할까, 확장할까?…美 스토니브룩대·오픈AI, 공동연구 착수",
@@ -504,7 +516,7 @@
    "image": "https://cdn.aitimes.kr/news/thumbnail/202612/43317_64996_1946_v150.jpg",
    "summary": "인공지능이 인간의 음성 지시에 응답하는 수준을 넘어 눈앞에서 일어나는 상황을 실시간으로 인식하고, 적절한 순간에 먼저 말을 건네며 문제 해결을 지원하는 기술로 진",
    "category": "ai",
-   "buzz": 1
+   "buzz": 0
   },
   {
    "id": "ba4f9d863dc9",
@@ -720,7 +732,7 @@
    "image": "https://static.toss.im/ipd-tcs/toss_core/live/a16b2e9a-aaa3-4412-8451-517617161743/fig1-paper-intake.png",
    "summary": "토스뱅크 고객은 대부분의 일을 앱에서 끝냅니다.",
    "category": "vibe_coding",
-   "buzz": 0
+   "buzz": 1
   },
   {
    "id": "a91d2b12531e",
@@ -791,18 +803,6 @@
    "published_at": "2026-12-18T07:54:54+00:00",
    "image": "https://cdn.bloter.net/news/thumbnail/202612/681837_297686_2917_v150.jpg",
    "summary": "네이버가 선보인 인공지능(AI) 에이전트 '버드'의 서비스 특징과 경쟁력을 살펴보고 향후 사업 전략을 짚어봅니다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "744a972e8d16",
-   "url": "https://www.venturesquare.net/1138521",
-   "title": "메이크봇, AI가 건 전화를 AI가 받는 시대…‘에이전트 미러’로 새로운 콜센터 대응 체계 제시한다",
-   "source": "벤처스퀘어",
-   "source_id": "venturesquare",
-   "published_at": "2026-12-18T07:20:54+00:00",
-   "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/MAKE-789x444.jpg",
-   "summary": "인공지능(AI) 에이전트의 등장으로 전화 상담의 주체가 달라졌다.",
    "category": "ai",
    "buzz": 0
   },
@@ -889,6 +889,30 @@
    "summary": "로봇이 주변 환경을 이해하고 스스로 행동을 결정하는 피지컬 AI(Physical AI) 시대를 맞아 인공지능(AI) 소프트웨어에 대한 독립적인 안전성 인증이 본격",
    "category": "ai",
    "buzz": 1
+  },
+  {
+   "id": "fa9428ef4eeb",
+   "url": "https://yozm.wishket.com/magazine/detail/4094",
+   "title": "QA 1명인 팀, 클로드 코드로 테스트 시나리오 쓴 3개월",
+   "source": "요즘IT",
+   "source_id": "yozm",
+   "published_at": "2026-12-18T05:37:52+00:00",
+   "image": "https://yozm.wishket.com/media/news/4094/img-01.png",
+   "summary": "제가 일하는 팀은 개발자 6명에 QA 담당자가 1명입니다.",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "546a36cf0b80",
+   "url": "https://yozm.wishket.com/magazine/detail/4119",
+   "title": "AI로 배울수록 멍청해지는 중입니다",
+   "source": "요즘IT",
+   "source_id": "yozm",
+   "published_at": "2026-12-18T05:00:17+00:00",
+   "image": "https://yozm.wishket.com/media/news/4119/gre6107c30bdf3-02.jpg",
+   "summary": "AI와 열흘을 들여 만든 기획안인데, 누구의 어떤 문제를 푸느냐는 질문에 답이 떠오르지 않았습니다.",
+   "category": "ai",
+   "buzz": 0
   },
   {
    "id": "54ed751b7215",
@@ -999,6 +1023,18 @@
    "buzz": 0
   },
   {
+   "id": "de9cae8e7dab",
+   "url": "https://yozm.wishket.com/magazine/detail/4107",
+   "title": "AI로 누구나 화면을 만드는 지금, 토스는 디자이너를 어떻게 뽑았을까",
+   "source": "요즘IT",
+   "source_id": "yozm",
+   "published_at": "2026-12-18T00:00:17+00:00",
+   "image": "https://yozm.wishket.com/media/news/4107/03-toss-challenge-cover.png",
+   "summary": "경력과 포트폴리오 대신 일정 조율 캘린더 과제 하나로 결과물 600개를 받은 토스의 과제 설계와 평가 기준, 깃랩이 이슈 페이지마다 사람 눈에는 보이지 않게 넣은",
+   "category": "ai",
+   "buzz": 1
+  },
+  {
    "id": "89008326ab89",
    "url": "https://byline.network/2026/12/17_28172763",
    "title": "AI 에이전트 홍수 시대, 당신에게 필요한 AI는?",
@@ -1035,6 +1071,18 @@
    "buzz": 0
   },
   {
+   "id": "032ad15b0e8b",
+   "url": "https://yozm.wishket.com/magazine/detail/4101",
+   "title": "피클부터 버드까지, 요즘 쏟아지는 AI 에이전트 6개 총정리",
+   "source": "요즘IT",
+   "source_id": "yozm",
+   "published_at": "2026-12-17T06:00:17+00:00",
+   "image": "https://yozm.wishket.com/media/news/4101/07-thumb-collage.jpg",
+   "summary": "대신 예약하고, 주문하고, 전화까지 거는 AI 에이전트가 쏟아지는데, 무엇이 다를까요?",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
    "id": "fc8c2225e5af",
    "url": "https://www.mobiinside.co.kr/2026/12/17/ai-workplace-job-skills",
    "title": "[함께 성장하는 시간] AI 시대, 직업은 정말로 사라질까?",
@@ -1044,6 +1092,18 @@
    "image": "https://mobiinsidecontent.s3.ap-northeast-2.amazonaws.com/kr/wp-content/uploads/2026/12/15080649/autodraft-20261217-r2865-1-1024x538.png",
    "summary": "직업의 파편화, 그리고 기업이 원하는 인재의 변화 우리 회사 해외영업팀의 달라진 일상 우리 회사는 해외 화장품 브랜드에 신제품을 제안하고 개발하여 공급하는 일을 ",
    "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "a600035ebc50",
+   "url": "https://yozm.wishket.com/magazine/detail/4093",
+   "title": "[인터뷰] 현직 FDE는 왜 FDE 커뮤니티를 만들었을까?",
+   "source": "요즘IT",
+   "source_id": "yozm",
+   "published_at": "2026-12-17T05:00:17+00:00",
+   "image": "https://yozm.wishket.com/media/news/4093/%EC%8D%B8%EB%84%A4%EC%9D%BC_%EA%B0%95%EB%8F%99%ED%98%84FDE_%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0.png",
+   "summary": "“FDE가 뭔가요?”, “제가 하던 일도 FDE인가요?” FDE 커뮤니티 ‘비욘드디플로이’ 채팅방에 가장 자주 올라오는 질문입니다.",
+   "category": "etc",
    "buzz": 0
   },
   {
