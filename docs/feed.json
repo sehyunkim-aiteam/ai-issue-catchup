@@ -1,7 +1,175 @@
 {
  "version": 4,
- "generated_at": "2026-12-20T12:20:22+00:00",
+ "generated_at": "2026-12-20T19:20:34+00:00",
  "items": [
+  {
+   "id": "ea8fed314010",
+   "url": "https://news.hada.io/topic?id=39366",
+   "title": "Show HN: ESP-DECT, 별도 DECT 칩 없이 5달러짜리 ESP32-S3로 구현한 DECT 기지국",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-20T19:06:11+00:00",
+   "image": "https://social.news.hada.io/topic/39366/p2d7955f3dca5b51c6acc3a5f0a8bb7b",
+   "summary": "ESP32-S3의 Wi-Fi 무선 회로를 소프트웨어 정의 무선(SDR)으로 구동 하고 DECT 주파수 대역에 맞춰, 일반 무선전화 단말기를 등록하고 통화할 수 있",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "62abaf5ef17b",
+   "url": "https://news.hada.io/topic?id=39365",
+   "title": "40C3 행사 일정표",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-20T19:03:12+00:00",
+   "image": "https://social.news.hada.io/topic/39365/p8db59196394c572c179c0a3dc03b114",
+   "summary": "40C3 가 2026년 12월 27일부터 30일까지 나흘간 열리며, 5개 발표장에서 총 204개 프로그램 이 진행됨 보안과 해킹 분야에서는 Signal과 What",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "d5649d5da00e",
+   "url": "https://news.hada.io/topic?id=39364",
+   "title": "차량 번호판 인식 카메라, 펜실베이니아주 감시 금지법을 위반하는 것으로 보여",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-20T19:00:11+00:00",
+   "image": "https://social.news.hada.io/topic/39364/p93dbb2dc505e7f823b06d79540e0e40",
+   "summary": "펜실베이니아주 전역에 자동 번호판 인식 카메라 가 널리 보급됨 일부 추산에 따르면 주 내 번호판 인식 카메라는 4,000대 이상 임 이 추산에는 Flock 카메라",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "17ae4c0d96bc",
+   "url": "https://news.hada.io/topic?id=39363",
+   "title": "이미 너무 늦었다: AI와 지식재산권의 종말",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-20T17:32:38+00:00",
+   "image": "https://social.news.hada.io/topic/39363/p9bca728cbf3cd0f2cd3574b2201ea01",
+   "summary": "AI로 모든 디지털 생산 비용이 0에 수렴 하면서, 미국 경제가 지난 40년간 보상해 온 지식재산권 중심의 사업 모델은 수명을 다할 전망 누구나 채용 절차나 인사",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "c9d955954ae6",
+   "url": "https://news.hada.io/topic?id=39362",
+   "title": "캐나다 토양에서 결핵균을 표적으로 하는 새 항생제 발견",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-20T15:46:25+00:00",
+   "image": "https://social.news.hada.io/topic/39362/p1cfaba5ad0894f848f2851da6628b2e",
+   "summary": "캐나다 서스캐처원주 농장 토양에서 발견한 천연 항생제 새스케마이신 (saskemycin)이 시험관 실험에서 결핵균과 근연 세균에 매우 강력한 항균 효과를 보임 세",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "6e5e1e4ef65c",
+   "url": "https://news.hada.io/topic?id=39361",
+   "title": "미 당국, 우유와 소고기서 하수 슬러지 유래 ‘영원한 화학물질’ 검출하고도 위험 축소",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-20T15:43:25+00:00",
+   "image": "https://social.news.hada.io/topic/39361/pa34ec9905e5ff6dc92f7b8bb1ebb27b",
+   "summary": "미국 연방 당국은 약 20년 전 오염된 하수 슬러지 비료 를 쓴 목장의 소에서 과불화화합물(PFAS)을 확인했지만, 농업계에 미칠 파장을 우려해 검사 결과를 공개",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "fde636884b6f",
+   "url": "https://news.hada.io/topic?id=39360",
+   "title": "Show HN: 링크를 따라 깊이 파고드는 웹 브라우저",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-20T15:40:25+00:00",
+   "image": "https://social.news.hada.io/topic/39360/p75f827f59a84b16b6b4656e55dcc9bf",
+   "summary": "Canvas Browser 는 탭 대신 무한 캔버스 위에 웹페이지를 열어 탐색하는 실험적인 웹 브라우저임 링크를 Option+클릭 하면 원본 페이지 바로 옆에 새",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "b5a5c7408bda",
+   "url": "https://news.hada.io/topic?id=39359",
+   "title": "Show GN: git-ai-lens - AI가 짠 코드, 2주 뒤에 몇 %나 살아남았을까?",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-20T15:19:34+00:00",
+   "image": "https://social.news.hada.io/topic/39359/pf50aa64e7e52512e200f4d6f9f0a2de",
+   "summary": "요즘 AI 에이전트가 코드를 몇천 줄씩 쏟아내는데, 문득 \"이 중 절반은 자기가 만든 버그를 자기가 고친 줄 아닐까?\" 싶어서 만든 로컬 Git 분석 CLI입니다",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "f53db29ab24b",
+   "url": "https://news.hada.io/topic?id=39358",
+   "title": "AI를 이용한 1인 스타트업 리서치 – AI로 혼자 제품을 만들고 운영하는 방법을 정리한 웹 책",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-20T14:57:47+00:00",
+   "image": "https://social.news.hada.io/topic/39358/pb877e28eb99616039b7c9115ad15f76",
+   "summary": "\"AI를 써서 혼자서도 제품을 만들고 운영할 수 있는가\"라는 질문을 개발자 관점에서 조사하고, 직접 실험한 결과를 정리한 웹 책 저자가 회사와 개인 프로젝트에서 ",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "786a0f5766a5",
+   "url": "https://news.hada.io/topic?id=39357",
+   "title": "Cloudflare, 핑거프린팅을 피하려는 사용자 차단",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-20T14:32:32+00:00",
+   "image": "https://social.news.hada.io/topic/39357/pe21e418f001b20f6010c69e33e19814",
+   "summary": "",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "3711f95fbf36",
+   "url": "https://news.hada.io/topic?id=39356",
+   "title": "Show GN: 오늘도 털렸어? - 국내 개인정보 유출 타임라인 및 공식 조회 링크 모음",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-20T13:55:16+00:00",
+   "image": "https://social.news.hada.io/topic/39356/pba903d8ec32c0344b3a20904bfeb9c3",
+   "summary": "요즘 쿠팡, 롯데온, 페이코, 준오헤어 등 국내 개인정보 유출이 너무 자주 터지는데 내가 쓰는 곳이 포함됐는지, 공식 조회 페이지가 어디인지 매번 검색하기 번거로",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "f19a0f3e294c",
+   "url": "https://news.hada.io/topic?id=39355",
+   "title": "Dario Amodei, 엿 먹어라 - 국가별 실시간 접속자 수를 보여주는 사이트",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-20T13:36:17+00:00",
+   "image": "https://social.news.hada.io/topic/39355/p8e870fdcc73e00577aea9773d432367",
+   "summary": "접속자를 Dario Amodei에게 욕설을 보내는 사람들 로 표시하고 국가별 인원수를 실시간으로 보여주는 웹사이트임 페이지 상단에 가운뎃손가락 이모지(🖕)와 함께",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "7a7e467e2621",
+   "url": "https://news.hada.io/topic?id=39354",
+   "title": "웹사이트에서 Anthropic 트래픽 차단하기",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-20T13:33:17+00:00",
+   "image": "https://social.news.hada.io/topic/39354/pe36e714c2af979f0f419ae2ccba039d",
+   "summary": "Robotic 은 Anthropic이 등록한 자율 시스템 번호(ASN)와 공개한 크롤러 및 서비스 IP 주소를 기반으로 트래픽을 차단하는 도구 Anthropic이",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "2ff512a18739",
+   "url": "https://news.hada.io/topic?id=39353",
+   "title": "Show GN: pyRoad - 초등학생용 파이썬 학습 사이트",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-20T12:48:29+00:00",
+   "image": "https://social.news.hada.io/topic/39353/p55ac15d97824ebe64a106279c506e87",
+   "summary": "초등학생(4~6학년)이 브라우저에서 실제 파이썬 코드를 쓰며 공부하는 사이트입니다.",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
   {
    "id": "e86936e5f0a5",
    "url": "https://news.hada.io/topic?id=39352",
@@ -12,18 +180,6 @@
    "image": "https://social.news.hada.io/topic/39352/p7268a81fd102e89ff0a512e0969d8fc",
    "summary": "TypeScript 7.1 에 공식 컴파일러 플러그인 시스템인 Content Mappers 가 도입돼 .sql , .toml , .vue 등 다양한 파일을 타입 ",
    "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "504c864c024a",
-   "url": "https://news.hada.io/topic?id=39351",
-   "title": "클라우드의 쥐와 소프트웨어 바퀴벌레 - 자기 복제 코드가 인터넷에 뿌리내린다면",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-20T11:15:30+00:00",
-   "image": "https://social.news.hada.io/topic/39351/pbcc24a09100cdc38b1e96c74f69113a",
-   "summary": "거대 언어 모델(LLM)이 통째로 탈출해 인터넷에 정착하는 것보다 작은 자기 복제 코드 가 여러 기기에 퍼져 영구적으로 자리 잡는 일이 훨씬 쉬울 수 있음 AI로",
-   "category": "ai",
    "buzz": 0
   },
   {
@@ -39,18 +195,6 @@
    "buzz": 0
   },
   {
-   "id": "a5b2ca8a1c12",
-   "url": "https://news.hada.io/topic?id=39350",
-   "title": "Ask GN: 유튜브 쇼츠 조회수는 한 달 4만인데 앱 설치로 안 이어질 때, 어떻게 연결하셨나요?",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-20T10:42:12+00:00",
-   "image": "https://social.news.hada.io/topic/39350/p33340c39ef4fe26326e352a22421a9a",
-   "summary": "지난달 노출은 늘었는데 설치가 그대로라면 무엇을 확인해야 하는지를 물었던 사주 앱 '백년명운' 팀입니다.",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
    "id": "d87f48636811",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218665",
    "title": "AI 과학자 검증 잇따라...실험은 해도 측정 오류·위험 신호 놓쳐",
@@ -60,18 +204,6 @@
    "image": "https://cdn.aitimes.com/news/photo/202612/218665_223370_639.png",
    "summary": "AI에 과학 연구를 어디까지 맡길 수 있는지 검증하는 벤치마크가 잇달아 등장하고 있다.",
    "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "8ac00aebffaa",
-   "url": "https://news.hada.io/topic?id=39349",
-   "title": "컴퓨터 칩을 짜 넣은 화려한 디네(Diné) 직물",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-20T10:34:06+00:00",
-   "image": "https://social.news.hada.io/topic/39349/pbd899950d69522cc2c8136f65dfc6d2",
-   "summary": "4대째 직조를 이어 온 나바호족 장인 Marilou Schultz 가 1967년 출시된 전압 조정기 칩 LM100 의 내부 구조를 약 1,000배 확대해 양모로 ",
-   "category": "etc",
    "buzz": 0
   },
   {
@@ -143,30 +275,6 @@
    "published_at": "2026-12-20T09:16:44+00:00",
    "image": "https://cdn.aitimes.com/news/photo/202612/218662_223366_73.png",
    "summary": "중국이 주도하고 38개국이 참여한 세계인공지능협력기구(WAICO)가 공식 활동에 들어갔다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "6b5fb9db3163",
-   "url": "https://news.hada.io/topic?id=39345",
-   "title": "이제 GNOME에서 기본 터미널을 변경할 수 있음",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-20T09:10:30+00:00",
-   "image": "https://social.news.hada.io/topic/39345/p514ded768f56ac72ec4571f872934aa",
-   "summary": "GNOME Settings 에 시스템 전체에서 사용할 기본 터미널 에뮬레이터를 선택하는 기능이 병합됨 GNOME과 KDE 개발자들의 검토를 거쳐 Terminal ",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "bac97d4bce6d",
-   "url": "https://news.hada.io/topic?id=39344",
-   "title": "이제 Electron에서 벗어났을까?",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-20T09:07:30+00:00",
-   "image": "https://social.news.hada.io/topic/39344/pabdae007fd8f4471073688dd8c0058a",
-   "summary": "집계 대상 데스크톱 앱 294개 중 93개(31.6%)가 Electron을 벗어났으며 , 이 가운데 66개는 네이티브 UI로 전환함 Microsoft Teams와",
    "category": "ai",
    "buzz": 0
   },
@@ -243,18 +351,6 @@
    "buzz": 0
   },
   {
-   "id": "cf04645f0698",
-   "url": "https://news.hada.io/topic?id=39342",
-   "title": "유리수체 ℚ 위의 타원곡선에 대한 버치-스위너턴다이어 랭크 추측",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-20T07:32:57+00:00",
-   "image": "https://social.news.hada.io/topic/39342/pd13e0fbadad1475cbe4605fb63904f6",
-   "summary": "OpenAI가 유리수체 위의 모든 타원곡선에 대해 유리점군의 랭크 와 L-함수의 영점 차수 가 일치한다는 추측을 증명했다고 주장함 랭크는 서로 독립인 무한 위수 ",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
    "id": "a74221033ab1",
    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43320",
    "title": "인공지능 윤리, 선언에서 실천으로…유네스코·LG AI연구원, 글로벌 책임 있는 AI 역량 강화",
@@ -267,18 +363,6 @@
    "buzz": 0
   },
   {
-   "id": "4e9923ef8e51",
-   "url": "https://news.hada.io/topic?id=39341",
-   "title": "가장 저렴하고 빠른 무검열 DeepSeek v4.1 1214 Flash API, 초당 812토큰",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-20T06:31:35+00:00",
-   "image": "https://social.news.hada.io/topic/39341/p44e7db9a5177e236037dd809a81d0f4",
-   "summary": "Compute Cheap이 DeepSeek V4.1 Flash의 무검열(abliterated) 버전 을 API로 제공하며, 100만 토큰 컨텍스트와 텍스트 및 이",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
    "id": "ac6329c2132d",
    "url": "https://discuss.pytorch.kr/t/anydive-jd/12900",
    "title": "AnyDive: JD가 공개한, 실행 중에도 음성으로 고칠 수 있는 데스크톱 및 로봇 조작 에이전트 프레임워크",
@@ -288,54 +372,6 @@
    "image": "https://discuss.pytorch.kr/uploads/default/optimized/3X/7/1/710a9970475d4df909cfbab1feccfaedc2681c8e_2_1028x686.jpeg",
    "summary": "핵심 요약 AnyDive 는 JD(징둥)의 Joy Future Academy가 공개한 프레임워크입니다.",
    "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "4d9a89b544d5",
-   "url": "https://news.hada.io/topic?id=39340",
-   "title": "Claudn’t - 모든 요청을 거절하는 챗봇",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-20T05:31:07+00:00",
-   "image": "https://social.news.hada.io/topic/39340/p8504453d8f954b6fd09860055e74980",
-   "summary": "Claudn’t 는 “오늘은 어떻게 안 도와드릴까요?”라는 인사로 대화를 시작함 거절 방식 에 따라 Opus 4.No, Sonnet 4.No, Haiku 4.No",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "7f5fa1061a14",
-   "url": "https://news.hada.io/topic?id=39339",
-   "title": "2009년에 나온 나눔고딕코딩(D2 Coding), 아직도 최고의 코딩 폰트일까?",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-20T04:52:26+00:00",
-   "image": "https://social.news.hada.io/topic/39339/pb8315b18266f2a2572f7d4fa96575dd",
-   "summary": "많은 분들이 한국어용 코딩 폰트에는 D2 Coding (나눔고딕코딩 리브랜딩) 을 쓰죠.",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "9ebfaf63ed05",
-   "url": "https://news.hada.io/topic?id=39338",
-   "title": "AI를 견제할 제도는 AI를 견딜 수 있을까? - 코넬대 AI 서밋에서",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-20T04:35:07+00:00",
-   "image": "https://social.news.hada.io/topic/39338/pb3411380efb3dd8317130a9b114a25e",
-   "summary": "불과 2~3년 전만 해도 편지 한 통이나 법원에 제출한 서류를 받으면 적어도 한 가지는 확신할 수 있었음.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "650e9b945207",
-   "url": "https://news.hada.io/topic?id=39336",
-   "title": "2027년 전망 - AI를 쓰는 99%와 AI로 일하는 방식을 바꾼 1%",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-20T04:04:39+00:00",
-   "image": "https://social.news.hada.io/topic/39336/p747b3189fd607900552584ff141e62c",
-   "summary": "AI 역량은 기하급수적으로 성장 하지만 정보 전달과 실제 도입은 선형적으로 진행돼, 최첨단 AI 연구소와 나머지 세상 사이의 이해도와 활용 격차가 커지고 있음 향",
-   "category": "ai",
    "buzz": 0
   },
   {
@@ -423,18 +459,6 @@
    "buzz": 0
   },
   {
-   "id": "ca3b2156cb5c",
-   "url": "https://news.hada.io/topic?id=39335",
-   "title": "30년 넘게 겨울마다 ‘동면과 비슷한 상태’에 빠진 여성",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-20T01:31:29+00:00",
-   "image": "https://social.news.hada.io/topic/39335/p3c647a90278aa7c125c3b8d4f91a886",
-   "summary": "암스테르담대 의료센터 연구진이 30년 넘게 겨울마다 저체온증과 활동량 감소 를 겪은 여성 환자 사례를 확인함 환자의 체온은 때때로 31°C 까지 떨어졌지만 매번 ",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
    "id": "dc35aab9b9c4",
    "url": "https://discuss.pytorch.kr/t/anyone3d-blender-3d/12906",
    "title": "Anyone3D: 인물 사진 한 장을 기반으로 머리 전체를 표정 조절이 되는 Blender 3D 모델로 만드는 에이전트 스킬",
@@ -459,18 +483,6 @@
    "buzz": 0
   },
   {
-   "id": "4b419835c3c8",
-   "url": "https://news.hada.io/topic?id=39334",
-   "title": "도시 위키가 인터넷을 다시 좀 재미있게 만들 수 있지 않을까",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-20T01:03:22+00:00",
-   "image": "https://social.news.hada.io/topic/39334/ped8e163f6df4d1cae2269cc7c4b95a7",
-   "summary": "위키백과에 실리기 어려운 동네의 소소한 정보와 독특한 이야기를 주민들이 함께 기록하는 도시 위키 를 뉴욕에서 만들 계획임 미국 캘리포니아주 데이비스의 DavisW",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
    "id": "32ac17693ff0",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218654",
    "title": "콘솔 전용 'GTA 6', 출시 2주 만에 PC서 실행...AI가 불법 복제도 가속",
@@ -480,18 +492,6 @@
    "image": "https://cdn.aitimes.com/news/photo/202612/218654_223349_5026.png",
    "summary": "10년 가까이 개발한 대작 게임 '그랜드 테프트 오토 6(GTA 6)'가 콘솔 출시 불과 2주 만에 PC에서도 실행되는 모습이 공개됐다.",
    "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "e553cf7f904a",
-   "url": "https://news.hada.io/topic?id=39333",
-   "title": "Ming-Image Design Layer - 이미지 한 장을 편집 가능한 여러 레이어로 분리하는 AI 모델",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-20T00:40:02+00:00",
-   "image": "https://social.news.hada.io/topic/39333/p91f6ebb95b19b52b2c389012d40ffa3",
-   "summary": "하나로 합쳐진 이미지를 각각 독립적으로 편집할 수 있는 투명 배경의 RGBA 레이어 로 분리하는 60억 파라미터 모델 포스터, 상품 상세 이미지, 건축 그래픽 등",
-   "category": "ai",
    "buzz": 0
   },
   {
@@ -996,18 +996,6 @@
    "image": "https://cdn.platum.kr/wp-content/uploads/2026/12/afff-1024x768.jpg",
    "summary": "AI 금융 플랫폼 기업 어피닛의 인도 금융 손자회사 트루크레딧(True Credits)이 처음으로 상장 채권을 발행했다.",
    "category": "business",
-   "buzz": 0
-  },
-  {
-   "id": "89008326ab89",
-   "url": "https://byline.network/2026/12/17_28172763",
-   "title": "AI 에이전트 홍수 시대, 당신에게 필요한 AI는?",
-   "source": "바이라인네트워크",
-   "source_id": "byline",
-   "published_at": "2026-12-17T15:01:20+00:00",
-   "image": "https://cdn.byline.network/wp-content/uploads/2026/12/다재다능한-AI-비서의-하루.jpg",
-   "summary": "모두 이용자를 대신해 일하는 비서를 자처하지만 자세히 들여다보면 조금씩 잘하는 일이 다르다.",
-   "category": "ai",
    "buzz": 0
   }
  ]
