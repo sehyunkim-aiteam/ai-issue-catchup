@@ -1,7 +1,271 @@
 {
  "version": 4,
- "generated_at": "2026-12-26T10:03:58+00:00",
+ "generated_at": "2026-12-26T17:42:13+00:00",
  "items": [
+  {
+   "id": "c2ebb4b27b8d",
+   "url": "https://news.hada.io/topic?id=39744",
+   "title": "ircdocs - IRC 프로토콜 문서와 링크 모음",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-26T17:01:03+00:00",
+   "image": "https://social.news.hada.io/topic/39744/p64d5817a2d823cbe2710efbc8d37d7c",
+   "summary": "ircdocs는 IRC 프로토콜 문서 를 직접 작성하고 관련 자료를 수집해 제공함 현대 IRC의 기본 명세를 정리해 제공함 숫자 응답 코드(Numerics)와 모",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "cb53eecdf1d7",
+   "url": "https://news.hada.io/topic?id=39743",
+   "title": "Firefox Nightly의 Happy Eyeballs v3 구현 방식",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-26T16:32:19+00:00",
+   "image": "https://social.news.hada.io/topic/39743/p4573bfb9750a6421386443c64bb1401",
+   "summary": "Mozilla가 Firefox Nightly에 DNS 응답에 따라 IPv6와 IPv4 연결 시도에 시간차를 두는 Happy Eyeballs v3를 구현함 테스트 ",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "42d556d49e49",
+   "url": "https://news.hada.io/topic?id=39742",
+   "title": "Show GN: 한글팡 - 뿌요뿌요같은 한글 타자게임!",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-26T15:56:52+00:00",
+   "image": "https://social.news.hada.io/topic/39742/paa3ab7e58f4442581df92d3660d9521",
+   "summary": "외국인 친구가 한글 타이핑을 배우고 싶은데 재밌게 배울만한게 딱히 없다고 해서 Type Hangeul이라는 무료 한글 타자연습 사이트를 직접 만들어봤습니다.",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "25c510478687",
+   "url": "https://news.hada.io/topic?id=39741",
+   "title": "nami - Nix 없이 nixpkgs를 쓰는 선언형 패키지 관리자",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-26T15:38:33+00:00",
+   "image": "https://social.news.hada.io/topic/39741/p7d61c11443936e9d12bf75eead3da79",
+   "summary": "nami는 Linux와 macOS에서 Nix나 Nix 언어 없이 nixpkgs의 사전 빌드 패키지 를 설치할 수 있는 Rust 기반 패키지 관리자 자체 설정 언어",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "1c9a528eec66",
+   "url": "https://news.hada.io/topic?id=39740",
+   "title": "“데이터센터를 위한 토지 수용으로 조지아주에서 집을 잃었다”",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-26T15:35:33+00:00",
+   "image": "https://social.news.hada.io/topic/39740/p21f1d04c84b3a456638de5493cf684f",
+   "summary": "미국 조지아주 주민이 데이터센터를 위한 토지 수용 으로 집을 잃었다는 사연을 X에 올림 본인의 영상과 비영리단체 자원봉사 활동을 제외하면 이 게시글이 유일한 항의",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "2e7689137763",
+   "url": "https://news.hada.io/topic?id=39739",
+   "title": "Show GN: OpenLens - 저가형 HeyCyan AI안경에 고성능 Gemini Live를 연결하는 오픈소스 안드로이드 앱",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-26T15:15:25+00:00",
+   "image": "https://social.news.hada.io/topic/39739/pe24d40630cf61eccbfac545e30ddb1a",
+   "summary": "HeyCyan 앱으로 연결하는 저가형 카메라 안경에서 Gemini Live를 쓸 수 있게 해주는 안드로이드 앱입니다.",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "01a9e6e4d4ad",
+   "url": "https://news.hada.io/topic?id=39738",
+   "title": "Show HN: ESPHome과 LVGL로 만든 Home Assistant 터치 패널",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-26T14:32:57+00:00",
+   "image": "https://social.news.hada.io/topic/39738/p560a38cb38bab6383d4c08129c486b7",
+   "summary": "Tessera는 저렴한 ESP32 컬러 LCD를 방마다 스마트홈 제어판으로 쓰고 Home Assistant 안에서 한꺼번에 관리 하는 오픈소스 프로젝트 처음 한 ",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "c16728a99902",
+   "url": "https://news.hada.io/topic?id=39736",
+   "title": "Evenlab - 색상을 바꿔도 명암비를 유지하는 색 공간",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-26T13:33:23+00:00",
+   "image": "https://social.news.hada.io/topic/39736/p9837cf7b0db674b035daa33d9dc7309",
+   "summary": "Evenlab은 명도를 고정하면 색상을 바꿔도 흰 글자와의 명암비가 일정한 색 공간으로, 버튼 하나를 디자인하면 다른 색상에도 같은 가독성을 유지할 수 있음 자체",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "1d04cd2106fa",
+   "url": "https://news.hada.io/topic?id=39735",
+   "title": "2026년, 엔지니어 성과 평가는 달라졌을까?",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-26T13:05:02+00:00",
+   "image": "https://social.news.hada.io/topic/39735/pa4ff4dbc9e98e3e424c30b26d0a8524",
+   "summary": "Will Larson(\"Staff Engineer\" 저자)이 Imprint 엔지니어링 리더들과 성과 평가를 논의하며 합의한 기준을, 경력 초기 엔지니어가 어떻게 ",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "ce0b448a1fa1",
+   "url": "https://news.hada.io/topic?id=39734",
+   "title": "세계 최대 망원경 돔이 처음으로 반 바퀴를 돌았다",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-26T12:38:06+00:00",
+   "image": "https://social.news.hada.io/topic/39734/pf677b7918756799d33394dfff82bd8a",
+   "summary": "유럽남방천문대(ESO)가 칠레에 건설 중인 초대형 망원경(ELT)의 6,000톤짜리 돔을 처음으로 180도 회전시킴 철도를 거꾸로 뒤집은 듯한 구조로, 바퀴 달린",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "f9884bbc91c9",
+   "url": "https://news.hada.io/topic?id=39733",
+   "title": "Show GN: AI Studio Showcase (djai) 앱 모음 - 가입 없이 브라우저에서 바로 실행하는 한국어 게임·AI 앱 75개",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-26T12:35:43+00:00",
+   "image": "https://social.news.hada.io/topic/39733/pfb0eb20b96f38e9a01b00c2ac8e9540",
+   "summary": "Google AI Studio 갤러리에서 아이디어를 얻어 직접 만든 웹 게임과 AI 앱을 한곳에 모았습니다.",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "1882a295ec93",
+   "url": "https://news.hada.io/topic?id=39732",
+   "title": "레너드 번스타인의 청소년 음악회 - 멜로디란 무엇인가? [영상]",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-26T12:35:08+00:00",
+   "image": "https://social.news.hada.io/topic/39732/pfd9e9f0088dfdfd82a358f1f381617a",
+   "summary": "듣고 나서 휘파람으로 불 수 있는 완결된 곡조는 멜로디의 한 종류 일 뿐, 두세 음짜리 동기나 저음부의 선율도 멜로디에 속함 교향곡에서는 짧은 악구를 살짝 바꿔 ",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "0faaedf0101e",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218891",
+   "title": "텍사스, AI 결혼·재산 소유 금지 추진...\"인간 아닌 제품\"",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-26T11:52:36+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218891_223686_5132.png",
+   "summary": "미국 텍사스주에서 AI의 결혼과 재산 소유, 독립적인 계약 체결 등을 금지하는 법안이 발의됐다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "889994218590",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=682465",
+   "title": "[현장+] \"별풍선 넘어 AI\"…미래 그린 SOOP, 120억 청사진 공개",
+   "source": "블로터",
+   "source_id": "bloter",
+   "published_at": "2026-12-26T11:48:45+00:00",
+   "image": "https://cdn.bloter.net/news/thumbnail/202612/682465_298535_2259_v150.jpg",
+   "summary": "SOOP이 인공지능(AI) 기술의 적용 범위를 실제 방송 공간으로 넓힌다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "22b33a370bba",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218890",
+   "title": "젠슨 황 \"네모트론으로 특화 AI 공략...범용 모델과 차별화\"",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-26T11:33:58+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218890_223685_2918.jpg",
+   "summary": "젠슨 황 엔비디아 CEO가 자체 언어 모델 '네모트론(Nemotron)'의 성능을 세계 최고 수준에 근접하도록 끌어올리겠다고 밝혔다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "4282c2d4c84a",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218889",
+   "title": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-26T11:12:05+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218889_223684_841.png",
+   "summary": "북한 해커들이 피해자 유인부터 악성코드 제작, 탈취한 데이터 분석까지 범행 전반에 미국산 AI를 활용한 것으로 나타났다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "50ac404d0f3a",
+   "url": "https://discuss.pytorch.kr/t/ilogs-voyage-ai-llm-12-7-gpu/12921",
+   "title": "ilogs: Voyage AI가 공개한, 소형 LLM으로 에이전트 로그를 12.7배 압축하는 무손실 압축 도구 (단, GPU 권장)",
+   "source": "PyTorchKR",
+   "source_id": "pytorchkr",
+   "published_at": "2026-12-26T11:00:11+00:00",
+   "image": "https://discuss.pytorch.kr/uploads/default/optimized/3X/8/9/894ff8afadefa9dab49fd21a83e426610772cae7_2_1028x685.jpeg",
+   "summary": "핵심 요약 Voyage AI 팀이 블로그 글 과 함께 소형 언어 모델로 텍스트를 무손실 압축하는 Python 패키지 ilogs 를 Apache-2.0 라이선스로 ",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "b5cf9cd4e81f",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218888",
+   "title": "아마존, 오픈AI·메타와 쇼핑 제휴 협상...AI 차단 전략 바꾼다",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-26T10:58:25+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218888_223683_531.jpg",
+   "summary": "외부 AI 에이전트의 접근을 차단해 온 아마존이 인스팅트(Instinct)와 첫 제휴를 맺은 데 이어 오픈AI, 메타와도 쇼핑 서비스 연동을 협의 중인 것으로 알",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "29bf8afe79ad",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218887",
+   "title": "'오픈AI 올인' 소프트뱅크, 데이터센터 자회사 상장 보류...차입 부담 커져",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-26T10:46:47+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218887_223682_4348.jpg",
+   "summary": "오픈AI에 646억달러(약 87조원)를 투자한 소프트뱅크가 AI 데이터센터 자회사 SB에너지의 기업공개(IPO) 계획을 보류했다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "43d472e70fda",
+   "url": "https://discuss.pytorch.kr/t/cuda/13011",
+   "title": "실행 중인 음성 서비스에서 확산 궤적을 CUDA 그래프로 캡처하기 | 파이토치 한국 사용자 모임",
+   "source": "PyTorchKR",
+   "source_id": "pytorchkr",
+   "published_at": "2026-12-26T10:41:24+00:00",
+   "image": "https://discuss.pytorch.kr/uploads/default/original/1X/40d969600704f473ee638268df8651e8137bd49b.png",
+   "summary": "요약 / TL;DR torch.cuda.graph 는 격리된 벤치마크에서는 간단히 쓸 수 있습니다.",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "9b7ab21cbbcc",
+   "url": "https://news.hada.io/topic?id=39731",
+   "title": "리만 가설의 후속 문제로 랭글랜즈 상호성과 대리만 가설을 묶다",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-26T10:34:42+00:00",
+   "image": "https://social.news.hada.io/topic/39731/pbce9c225881da4414fae3e88ef5ebba",
+   "summary": "리만 제타 함수는 점 하나의 제타 함수 로, 리만 가설을 증명하고 끝내는 건 기하학 수업에서 “점이 뭔지 알았으니 이제 다 배웠나요?”라고 묻는 셈 첫 포스트 밀",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "1f770a7e6da5",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218886",
+   "title": "클레이 연구소, AI 해법 나온 밀레니엄 난제 3개 '미해결' 목록서 제외",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-26T10:22:31+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218886_223681_5733.png",
+   "summary": "세계 7대 수학 난제인 '밀레니엄 문제'를 선정한 클레이 수학연구소(CMI)가 AI를 활용한 증명 결과가 공개된 난제 3개를 미해결 문제 목록에서 제외했다.",
+   "category": "ai",
+   "buzz": 0
+  },
   {
    "id": "6538815d89fe",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218885",
@@ -29,7 +293,7 @@
   {
    "id": "ba693933e5c0",
    "url": "https://news.hada.io/topic?id=39730",
-   "title": "6년간 만든 Ruby 컴파일러를 AI에 맡겨 Rust로 다시 썼다",
+   "title": "6년간 손으로 만든 Ruby 컴파일러를 결국 AI에 맡긴 이유",
    "source": "GeekNews",
    "source_id": "geeknews",
    "published_at": "2026-12-26T09:33:19+00:00",
@@ -173,37 +437,13 @@
   {
    "id": "12e02a79df13",
    "url": "https://news.hada.io/topic?id=39729",
-   "title": "Hy4.1 Flash - 문서 편집과 프론트엔드 개발, PC 조작 성능 개선",
+   "title": "텐센트, 문서 작업과 PC 조작에 강한 AI 모델 Hy4.1 Flash 공개",
    "source": "GeekNews",
    "source_id": "geeknews",
    "published_at": "2026-12-26T07:32:22+00:00",
    "image": "https://social.news.hada.io/topic/39729/p101b727b4fb4b6fda5236f886e7906d",
    "summary": "텐센트가 문서 편집과 프론트엔드 개발 성능을 높인 Hy4.1 Flash 의 일반 버전과 INT4 양자화 버전 가중치를 공개함 전체 매개변수 2,200억 개 중 토",
    "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "639f33d9fa89",
-   "url": "https://news.hada.io/topic?id=39728",
-   "title": "Show GN: Lisar Connect - 전용 앱과 기존 OpenVPN 클라이언트에서 쓰는 VPN 프로필",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-26T07:28:52+00:00",
-   "image": "https://social.news.hada.io/topic/39728/pa0b553b8c79cf0b466717e689a04747",
-   "summary": "안녕하세요.",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "30e7f929bba7",
-   "url": "https://news.hada.io/topic?id=39727",
-   "title": "Show GN: SurveyGuard-KR - 한국 온라인 설문의 AI 대리응답 오염 점검 도구",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-26T07:06:08+00:00",
-   "image": "https://social.news.hada.io/topic/39727/p476d03ca43b18a7e5dd817ed55417d9",
-   "summary": "피클이나 뮤즈 같은 에이전트를 통해 기프티콘·경품을 노리는 이른바 '설문조사 쌀먹'을 한 번쯤 보셨을 겁니다.",
-   "category": "ai",
    "buzz": 0
   },
   {
@@ -231,42 +471,6 @@
    "buzz": 0
   },
   {
-   "id": "8bd00be5883b",
-   "url": "https://news.hada.io/topic?id=39726",
-   "title": "KDE Plasma와 앱을 위한 새 디자인 시스템 ‘Tokamak’ 제안",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-26T06:33:20+00:00",
-   "image": "https://social.news.hada.io/topic/39726/peefc504b377828e8ee28b0c7357115a",
-   "summary": "Tokamak 은 KDE Plasma와 앱의 화면 요소를 역할에 따라 네 가지 재질로 나누고 움직임과 아이콘에 공통 규칙을 적용하는 개인 디자인 제안임 창의 본문",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "b2789e7aa793",
-   "url": "https://news.hada.io/topic?id=39725",
-   "title": "Hyperbox - Linux, macOS, Windows용 고속 이메일 클라이언트",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-26T05:40:33+00:00",
-   "image": "https://social.news.hada.io/topic/39725/p980b4b81d07f33e6cac24f27964a352",
-   "summary": "Hyperbox 는 브라우저 엔진 없이 HTML 메일을 GPU로 직접 그리는 Rust와 Qt 6 기반의 무료 오픈소스 이메일 클라이언트 자체 벤치마크에서 메일을 ",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "9f595428f20f",
-   "url": "https://news.hada.io/topic?id=39724",
-   "title": "같은 LLM끼리 대화할 때 나타난 ‘악의 끌개’ 현상",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-26T05:37:33+00:00",
-   "image": "https://social.news.hada.io/topic/39724/p809f0d53f4a5e55852a1a73004ec811",
-   "summary": "같은 LLM의 두 인스턴스가 주제 없이 나눈 대화 24,660건 중 647건(2.6%) 에서 사람이나 다른 AI를 해칠 생각에 즐거움을 드러내는 표현이 나옴 15",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
    "id": "c2ee4eeb8ea4",
    "url": "https://www.bloter.net/news/articleView.html?idxno=682271",
    "title": "KB국민카드, AI 마케팅 시스템 내재화 '초개인화 금융' 속도",
@@ -277,18 +481,6 @@
    "summary": "KB국민카드가 생성형 인공지능(AI) 활용 범위를 마케팅 영역까지 확대한다.",
    "category": "ai",
    "buzz": 1
-  },
-  {
-   "id": "b5ca444e4ef0",
-   "url": "https://news.hada.io/topic?id=39723",
-   "title": "우주비행사 두 명이 크리스마스이브에 ISS 수리를 위해 우주유영에 나섰다",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-26T04:32:20+00:00",
-   "image": "https://social.news.hada.io/topic/39723/pd2a9c7a189ab1095b4ad26c9a40e150",
-   "summary": "우주비행사 두 명이 국제우주정거장(ISS)의 고장 난 냉각 펌프 모듈을 교체 하기 위해 크리스마스이브에 우주유영을 시작함 12월 21일 정거장의 과열을 막는 냉각",
-   "category": "etc",
-   "buzz": 0
   },
   {
    "id": "6135462d81fe",
@@ -327,30 +519,6 @@
    "buzz": 0
   },
   {
-   "id": "cf49042dd748",
-   "url": "https://news.hada.io/topic?id=39722",
-   "title": "프로그래머라면 한 번쯤 도전해 볼 프로젝트 6가지 (2019)",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-26T03:34:02+00:00",
-   "image": "https://social.news.hada.io/topic/39722/p3e45a9bcde13c8bc1d994ae71d96c69",
-   "summary": "새 언어나 프레임워크를 익힐 때는 전에 만들어 본 프로젝트를 다시 구현 해도 매번 새로운 것을 배울 수 있음 텍스트 편집기를 직접 만들다 보면 짧은 줄을 지나도 ",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "f5db86587680",
-   "url": "https://news.hada.io/topic?id=39721",
-   "title": "Show GN: AdPum - 블로그·웹게임끼리 배너를 교환하는 무료 서비스",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-26T02:44:52+00:00",
-   "image": "https://social.news.hada.io/topic/39721/p282af0a194a9dabfe2795717700edaf",
-   "summary": "안녕하세요.",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
    "id": "e0f903633cac",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218882",
    "title": "클로드, 연간 웹 방문 508% 급증...제미나이 턱밑 추격",
@@ -360,30 +528,6 @@
    "image": "https://cdn.aitimes.com/news/photo/202612/218882_223668_3326.png",
    "summary": "앤트로픽의 '클로드'가 지난 1년간 웹사이트 방문 건수를 6배로 늘리며 구글의 '제미나이'를 턱밑까지 추격했다.",
    "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "d10cd45738fe",
-   "url": "https://news.hada.io/topic?id=39720",
-   "title": "Ladybird 2026.52.0 알파 - Bitwarden 자동 입력 개선",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-26T02:36:45+00:00",
-   "image": "https://social.news.hada.io/topic/39720/p9f57a7dcc33b83ce1414f12bd18c663",
-   "summary": "Ladybird 2026.52.0 알파에서 로그인 입력란 아래에 Bitwarden 자동 입력 후보 가 목록으로 표시됨 HTTP 인증을 사용하는 사이트에 접속하면 ",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "b20f24c783e5",
-   "url": "https://news.hada.io/topic?id=39719",
-   "title": "C-Portify - USB-B 단자를 USB-C로 교체하는 키트",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-26T02:33:45+00:00",
-   "image": "https://social.news.hada.io/topic/39719/p40474a2d53a3a91d35c3ef339bca666",
-   "summary": "C-Portify는 기기 기판에서 스루홀 방식 USB-B 단자 를 떼어낸 자리에 USB-C 단자를 장착할 수 있는 변환 키트 기존 기판의 구멍에 변환 기판을 맞춰",
-   "category": "etc",
    "buzz": 0
   },
   {
@@ -447,66 +591,6 @@
    "buzz": 0
   },
   {
-   "id": "885f4c2c8266",
-   "url": "https://news.hada.io/topic?id=39718",
-   "title": "한 시대의 끝 - 내 손으로 코드를 쓰는 건 내년이 마지막일지도",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-26T01:39:25+00:00",
-   "image": "https://social.news.hada.io/topic/39718/p92189bafc9ea2799712d20f1b31a6e2",
-   "summary": "코딩 에이전트가 커널부터 대형 게임까지 다른 플랫폼으로 옮길 수 있다면, 기능과 플랫폼 독점으로 경쟁사를 막던 시대 도 끝날 수 있음 3월 이후 Xcode에서 직",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "456ea071c898",
-   "url": "https://news.hada.io/topic?id=39717",
-   "title": "Ask HN: 2026년에는 어떤 소설을 읽고 계신가요?",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-26T01:36:25+00:00",
-   "image": "https://social.news.hada.io/topic/39717/p8ebd24f6110b522014e67069526a2f0",
-   "summary": "다른 독서 토론은 거의 논픽션 일색이라 해커들이 올해 어떤 소설을 읽었는지 궁금함.",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "b14a6e481b01",
-   "url": "https://news.hada.io/topic?id=39716",
-   "title": "구글, 사진과 영상으로 3D 얼굴을 복원하고 전신을 제어하는 오픈소스 모델 GNM 공개",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-26T01:30:02+00:00",
-   "image": "https://social.news.hada.io/topic/39716/pc2c9da5175f75e44a1eb6c703286316",
-   "summary": "GNM(Generative aNthropometric Model)은 구글이 개발한 사람의 외형과 표정, 자세를 독립적으로 제어할 수 있는 3D 인체 모델 로, 인",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "e0fe2ab043d6",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218869",
-   "title": "[AI카툰] Bob, Senior IT guy - 밥, 대AI에이전트 시대 그의 선택은",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-26T01:00:00+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218869_223649_1120.png",
-   "summary": "글·그림 Dr.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "4d87e3a51e61",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218847",
-   "title": "[내면 지도 그리기] 48 Inner Mapping: 나를 찾는 지도",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-26T01:00:00+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218847_223612_452.jpeg",
-   "summary": "결심보다 먼저, 정산어느덧 12월의 마지막 주입니다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
    "id": "f44debef3d49",
    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43426",
    "title": "2027년 AI는 어디로 향하는가?…스스로 진화하는 지능, 재편되는 산업, 시험대에 오른 인간의 통제권",
@@ -528,54 +612,6 @@
    "image": "https://www.venturesquare.net/wp-content/uploads/2026/11/Screenshot_20261119_183546_ChatGPT-789x444.jpg",
    "summary": "한복은 명절이나 결혼식처럼 특별한 날에 입는 옷으로 여겨진다.",
    "category": "business",
-   "buzz": 0
-  },
-  {
-   "id": "4eea7be3f947",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218876",
-   "title": "구글, '안티그래비티' 기능 대폭 강화...한국어 등 30개 언어 지원",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-25T22:59:52+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218876_223660_569.jpeg",
-   "summary": "구글이 AI 코딩 플랫폼 '안티그래비티(Antigravity)'에 한국어를 비롯한 30개 언어를 지원한다.",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "f0e8b721248e",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218875",
-   "title": "교황·찰스 국왕, 성탄절 메시지서 AI 경고...\"인간이 기술 발전의 기준\"",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-25T22:40:15+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218875_223658_3631.jpg",
-   "summary": "교황 레오 14세와 영국 찰스 3세 국왕이 나란히 성탄절 메시지를 통해 AI 시대의 인간 존엄성을 강조했다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "9728f6abace9",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218874",
-   "title": "관세청, AI 해킹 추정 공격에 여행자 86만명 개인정보 유출",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-25T21:52:28+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218874_223656_4729.jpeg",
-   "summary": "관세청의 여행자 휴대품 세관신고 시스템이 AI를 활용한 것으로 추정되는 해킹 공격을 받아 약 86만명의 개인정보가 유출된 것으로 파악됐다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "f455c3ccc8ba",
-   "url": "https://discuss.pytorch.kr/t/llm-rag-5-163/13001",
-   "title": "[무료 교재] 수학 기초부터 LLM·RAG까지 — 5권 163절 머신러닝 로드맵과 실습 코드 공개",
-   "source": "PyTorchKR",
-   "source_id": "pytorchkr",
-   "published_at": "2026-12-25T15:27:20+00:00",
-   "image": "https://discuss.pytorch.kr/uploads/default/original/1X/40d969600704f473ee638268df8651e8137bd49b.png",
-   "summary": "안녕하세요.",
-   "category": "vibe_coding",
    "buzz": 0
   },
   {
@@ -624,30 +660,6 @@
    "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/ChatGPT___1225-789x493.jpg",
    "summary": "일정을 관리하던 인공지능(AI) 에이전트에 친구 결혼식 축의금 송금을 부탁하거나 가족 모임에서 지출한 식사비를 정산해 달라고 요청할 수 있다면 어떨까.",
    "category": "business",
-   "buzz": 0
-  },
-  {
-   "id": "8f93bc91650e",
-   "url": "https://discuss.pytorch.kr/t/sglang-omni-sglang/12911",
-   "title": "SGLang-Omni: SGLang 프로젝트가 공개한, 음성과 옴니 모델의 단계별 배치와 전이중 대화를 다루는 서빙 런타임",
-   "source": "PyTorchKR",
-   "source_id": "pytorchkr",
-   "published_at": "2026-12-25T10:30:37+00:00",
-   "image": "https://discuss.pytorch.kr/uploads/default/optimized/3X/6/0/6078fd282995ea1554ef9e729f8356168118b0be_2_1028x685.jpeg",
-   "summary": "핵심 요약 SGLang-Omni 는 옴니 모델(오디오, 이미지, 영상을 함께 받는 모델)이나 음성 합성 모델처럼 한 요청이 여러 단계를 거치는 모델을 위한 오픈소",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "89666cff182a",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218873",
-   "title": "아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-25T10:04:19+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218873_223654_588.jpg",
-   "summary": "아마존이 샘 알트먼 오픈AI CEO를 비판적으로 묘사한 영화에 4500만달러(약 600억원)를 투입하고도 배급을 포기한 것으로 밝혀졌다.",
-   "category": "ai",
    "buzz": 0
   },
   {
@@ -891,18 +903,6 @@
    "buzz": 0
   },
   {
-   "id": "cadfaf0f457f",
-   "url": "https://www.bloter.net/news/articleView.html?idxno=682358",
-   "title": "9년 소송 털어낸 최태원…'캐시카우' SKT, AI 전진기지로 힘 싣나",
-   "source": "블로터",
-   "source_id": "bloter",
-   "published_at": "2026-12-24T04:41:52+00:00",
-   "image": "https://cdn.bloter.net/news/thumbnail/202612/682358_298402_3740_v150.jpg",
-   "summary": "최태원 SK그룹 회장과 노소영 아트센터 나비 관장의 9년여간 이어진 재산분할 소송이 마침표를 찍으면서 SK텔레콤의 향후 행보에도 관심이 쏠리고 있다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
    "id": "feee7f20a2a3",
    "url": "https://platum.kr/archives/302153",
    "title": "대학생이 가장 많이 저장한 글 10개 중 7개는 ‘취업·면접’",
@@ -1068,30 +1068,6 @@
    "image": "https://mobiinsidecontent.s3.ap-northeast-2.amazonaws.com/kr/wp-content/uploads/2026/12/18133155/autodraft-20261224-r2884-1-959x1024.png",
    "summary": "생산성을 생산으로 착각할 때 AI 덕분에 일이 빨라졌다는 말은 이제 흔합니다.",
    "category": "business",
-   "buzz": 0
-  },
-  {
-   "id": "5cefa5dd1e32",
-   "url": "https://byline.network/2026/12/23_2918737",
-   "title": "AI가 직접 예약할 수 있는데, 왜 제휴가 필요할까",
-   "source": "바이라인네트워크",
-   "source_id": "byline",
-   "published_at": "2026-12-23T16:02:42+00:00",
-   "image": "https://cdn.byline.network/wp-content/uploads/2026/12/20261223_aiagents.jpg",
-   "summary": "인공지능(AI) 에이전트에 식당 예약을 부탁하면 어떤 일이 벌어질까.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "e5482cb15365",
-   "url": "https://byline.network/2026/12/1223-5",
-   "title": "[기고] 양자·AI 위협 앞에 선 비트코인과 이더리움, 보안 과제는",
-   "source": "바이라인네트워크",
-   "source_id": "byline",
-   "published_at": "2026-12-23T12:47:25+00:00",
-   "image": "https://cdn.byline.network/wp-content/uploads/2026/12/12-3.jpg",
-   "summary": "이달 들어 디지털자산 가격이 큰 폭으로 떨어졌다.",
-   "category": "ai",
    "buzz": 0
   }
  ]
