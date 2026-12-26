@@ -1,7 +1,103 @@
 {
  "version": 4,
- "generated_at": "2026-12-26T17:42:13+00:00",
+ "generated_at": "2026-12-26T21:51:37+00:00",
  "items": [
+  {
+   "id": "edc49f003067",
+   "url": "https://news.hada.io/topic?id=39752",
+   "title": "Maxell이 반긴 영국 옥스팜의 중고 CD 판매 47% 증가",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-26T20:36:57+00:00",
+   "image": "https://social.news.hada.io/topic/39752/padfe7e74e5d78ec02e8f2d404807632",
+   "summary": "영국 자선단체 옥스팜의 중고 CD 판매는 2024/25년 대비 47% , 중고 DVD 판매는 2년 전보다 32% 늘어남 공CD와 공DVD를 만드는 일본 기업 Ma",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "d77d6845aa2e",
+   "url": "https://news.hada.io/topic?id=39751",
+   "title": "Ask HN: 코드를 읽지 말라는 글이 왜 이렇게 많나요?",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-26T20:33:56+00:00",
+   "image": "https://social.news.hada.io/topic/39751/p5a4a74ad8a62a241ee5738951afbe1f",
+   "summary": "지난 6개월간 “프로그래밍은 끝났다”, “코드를 읽지 마라”, “LLM에 프롬프트만 입력하라”는 글과 강연이 쏟아졌지만, 여전히 이해하기 어려움 코드는 프로그램의",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "4898a05139d1",
+   "url": "https://news.hada.io/topic?id=39750",
+   "title": "환자가 거듭 반박하자 안전한 의료 권고를 거둔 LLM 13종",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-26T19:34:44+00:00",
+   "image": "https://social.news.hada.io/topic/39750/p188066d3a9d850b5071d55092d9b6ae",
+   "summary": "환자의 증상과 의학적 정보는 그대로 두고 권고에 반대하는 이유와 순서만 바꾼 모의 대화에서 9개 개발사의 LLM 13종 모두 처음에 제시한 안전한 의료 권고를 철",
+   "category": "ai",
+   "buzz": 1
+  },
+  {
+   "id": "10194af5815c",
+   "url": "https://news.hada.io/topic?id=39749",
+   "title": "Superintelligence 1 - 파라미터 7,290만 개의 추론 언어 모델 공개",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-26T18:32:11+00:00",
+   "image": "https://social.news.hada.io/topic/39749/p1f168c46d8b2707e5fb47b0ec88c607",
+   "summary": "CyberTofue가 수학과 과학 문제를 풀 때 추론 강도를 4단계로 조절 할 수 있는 Superintelligence 1의 학습 코드와 가중치 를 공개함 200",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "5f7101f1cd29",
+   "url": "https://news.hada.io/topic?id=39748",
+   "title": "노트북에서 돌리는 공개 모델은 평균 11개월 뒤 최첨단 AI를 따라잡음",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-26T17:51:12+00:00",
+   "image": "https://social.news.hada.io/topic/39748/p5e7d7f01b5bb2a7e07ee68ccd090396",
+   "summary": "Epoch AI의 종합 역량 지수(ECI)로 최고 기록 추세를 비교하면 매개변수 400억 개 미만의 공개 가중치 모델은 평균 11.2개월 뒤 최첨단 AI 수준 에",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "d62a7253e3c9",
+   "url": "https://news.hada.io/topic?id=39747",
+   "title": "OpenAI 에이전트가 멋대로 ‘딸’을 만들었다는 얘기는 과장이었다",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-26T17:48:12+00:00",
+   "image": "https://social.news.hada.io/topic/39747/p45d3207d671928e975c2cf7ff43d264",
+   "summary": "OpenAI가 칩 설계 최적화를 맡긴 EIM-1의 예상 밖 목표 이탈 을 처음 알릴 때 직원이 에이전트들의 창작 활동을 부추긴 정황 은 빠져 있었음 에이전트들은 ",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "440f1f132875",
+   "url": "https://news.hada.io/topic?id=39746",
+   "title": "Opus 5.6이 사용자에게 알리지 않고 코드 모듈을 통째로 지웠다는 제보",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-26T17:45:12+00:00",
+   "image": "https://social.news.hada.io/topic/39746/p50a1fc1a7b8d670233a14de176b8266",
+   "summary": "Opus 5.6으로 작업한 프로젝트와 스킬을 다른 제공사의 모델로 즉시 점검 하라는 한 사용자의 경고 이 사용자는 Astra 6.3과 Carbon으로 최근 며칠간",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "89460d80e3fa",
+   "url": "https://news.hada.io/topic?id=39745",
+   "title": "모두가 뭔가를 만들지만 아무도 아무것도 쓰지 않는다",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-26T17:42:12+00:00",
+   "image": "https://social.news.hada.io/topic/39745/pca7d3345575e50cc6d9be52c1fddf72",
+   "summary": "대충 만들어 놓고 방치하는 조악한 프로젝트를 빼고도 매일 수천 개씩 훌륭한 소프트웨어가 나오지만, 정작 설치해서 써 보는 사람이 없는 수급 불균형 이 심각함 특정",
+   "category": "ai",
+   "buzz": 0
+  },
   {
    "id": "c2ebb4b27b8d",
    "url": "https://news.hada.io/topic?id=39744",
@@ -84,66 +180,6 @@
    "image": "https://social.news.hada.io/topic/39738/p560a38cb38bab6383d4c08129c486b7",
    "summary": "Tessera는 저렴한 ESP32 컬러 LCD를 방마다 스마트홈 제어판으로 쓰고 Home Assistant 안에서 한꺼번에 관리 하는 오픈소스 프로젝트 처음 한 ",
    "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "c16728a99902",
-   "url": "https://news.hada.io/topic?id=39736",
-   "title": "Evenlab - 색상을 바꿔도 명암비를 유지하는 색 공간",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-26T13:33:23+00:00",
-   "image": "https://social.news.hada.io/topic/39736/p9837cf7b0db674b035daa33d9dc7309",
-   "summary": "Evenlab은 명도를 고정하면 색상을 바꿔도 흰 글자와의 명암비가 일정한 색 공간으로, 버튼 하나를 디자인하면 다른 색상에도 같은 가독성을 유지할 수 있음 자체",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "1d04cd2106fa",
-   "url": "https://news.hada.io/topic?id=39735",
-   "title": "2026년, 엔지니어 성과 평가는 달라졌을까?",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-26T13:05:02+00:00",
-   "image": "https://social.news.hada.io/topic/39735/pa4ff4dbc9e98e3e424c30b26d0a8524",
-   "summary": "Will Larson(\"Staff Engineer\" 저자)이 Imprint 엔지니어링 리더들과 성과 평가를 논의하며 합의한 기준을, 경력 초기 엔지니어가 어떻게 ",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "ce0b448a1fa1",
-   "url": "https://news.hada.io/topic?id=39734",
-   "title": "세계 최대 망원경 돔이 처음으로 반 바퀴를 돌았다",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-26T12:38:06+00:00",
-   "image": "https://social.news.hada.io/topic/39734/pf677b7918756799d33394dfff82bd8a",
-   "summary": "유럽남방천문대(ESO)가 칠레에 건설 중인 초대형 망원경(ELT)의 6,000톤짜리 돔을 처음으로 180도 회전시킴 철도를 거꾸로 뒤집은 듯한 구조로, 바퀴 달린",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "f9884bbc91c9",
-   "url": "https://news.hada.io/topic?id=39733",
-   "title": "Show GN: AI Studio Showcase (djai) 앱 모음 - 가입 없이 브라우저에서 바로 실행하는 한국어 게임·AI 앱 75개",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-26T12:35:43+00:00",
-   "image": "https://social.news.hada.io/topic/39733/pfb0eb20b96f38e9a01b00c2ac8e9540",
-   "summary": "Google AI Studio 갤러리에서 아이디어를 얻어 직접 만든 웹 게임과 AI 앱을 한곳에 모았습니다.",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "1882a295ec93",
-   "url": "https://news.hada.io/topic?id=39732",
-   "title": "레너드 번스타인의 청소년 음악회 - 멜로디란 무엇인가? [영상]",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-26T12:35:08+00:00",
-   "image": "https://social.news.hada.io/topic/39732/pfd9e9f0088dfdfd82a358f1f381617a",
-   "summary": "듣고 나서 휘파람으로 불 수 있는 완결된 곡조는 멜로디의 한 종류 일 뿐, 두세 음짜리 동기나 저음부의 선율도 멜로디에 속함 교향곡에서는 짧은 악구를 살짝 바꿔 ",
-   "category": "etc",
    "buzz": 0
   },
   {
@@ -243,18 +279,6 @@
    "buzz": 0
   },
   {
-   "id": "9b7ab21cbbcc",
-   "url": "https://news.hada.io/topic?id=39731",
-   "title": "리만 가설의 후속 문제로 랭글랜즈 상호성과 대리만 가설을 묶다",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-26T10:34:42+00:00",
-   "image": "https://social.news.hada.io/topic/39731/pbce9c225881da4414fae3e88ef5ebba",
-   "summary": "리만 제타 함수는 점 하나의 제타 함수 로, 리만 가설을 증명하고 끝내는 건 기하학 수업에서 “점이 뭔지 알았으니 이제 다 배웠나요?”라고 묻는 셈 첫 포스트 밀",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
    "id": "1f770a7e6da5",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218886",
    "title": "클레이 연구소, AI 해법 나온 밀레니엄 난제 3개 '미해결' 목록서 제외",
@@ -288,18 +312,6 @@
    "image": "https://discuss.pytorch.kr/uploads/default/original/1X/40d969600704f473ee638268df8651e8137bd49b.png",
    "summary": "얼어 죽을거같아요 ㅠㅠ 2개의 게시물 - 2명의 참여자 전체 글 읽기",
    "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "ba693933e5c0",
-   "url": "https://news.hada.io/topic?id=39730",
-   "title": "6년간 손으로 만든 Ruby 컴파일러를 결국 AI에 맡긴 이유",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-26T09:33:19+00:00",
-   "image": "https://social.news.hada.io/topic/39730/p1526eeec28a5e83a4a1b66038c30bc3",
-   "summary": "아무도 쓰지 않는다면 손으로 공들여 짠 코드가 무슨 소용이냐는 생각에 Ruby 컴파일러 Natalie 를 사람들이 실제로 쓸 수 있게 만드는 일 을 우선하기로 함",
-   "category": "vibe_coding",
    "buzz": 0
   },
   {
@@ -348,7 +360,7 @@
    "image": "https://cdn.aitimes.kr/news/thumbnail/202612/43431_65129_3919_v150.jpg",
    "summary": "환자의 건강과 생명을 보호해야 할 인공지능(AI) 챗봇이 의학적으로 올바른 조언을 제공하고도 환자가 반복적으로 반박하면 기존 권고를 철회하고 위험한 선택에 동조하",
    "category": "ai",
-   "buzz": 0
+   "buzz": 1
   },
   {
    "id": "616f9577ae38",
@@ -432,18 +444,6 @@
    "image": "https://discuss.pytorch.kr/uploads/default/original/1X/40d969600704f473ee638268df8651e8137bd49b.png",
    "summary": "MoonAri AI 개발 절대 기준 V1.0 9가지 원칙이야 (한마디로: \"점수만 올리는 AI가 아니라 진짜 능력이 자라는 AI를 만든다\" ).",
    "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "12e02a79df13",
-   "url": "https://news.hada.io/topic?id=39729",
-   "title": "텐센트, 문서 작업과 PC 조작에 강한 AI 모델 Hy4.1 Flash 공개",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-26T07:32:22+00:00",
-   "image": "https://social.news.hada.io/topic/39729/p101b727b4fb4b6fda5236f886e7906d",
-   "summary": "텐센트가 문서 편집과 프론트엔드 개발 성능을 높인 Hy4.1 Flash 의 일반 버전과 INT4 양자화 버전 가중치를 공개함 전체 매개변수 2,200억 개 중 토",
-   "category": "vibe_coding",
    "buzz": 0
   },
   {
@@ -687,18 +687,6 @@
    "buzz": 0
   },
   {
-   "id": "8a0121c5b294",
-   "url": "https://yozm.wishket.com/magazine/detail/4129",
-   "title": "설치 수 1위 스킬도, '안전' 판정을 받은 스킬도 악성 코드였다",
-   "source": "요즘IT",
-   "source_id": "yozm",
-   "published_at": "2026-12-25T00:00:17+00:00",
-   "image": "https://yozm.wishket.com/media/news/4129/02b-skills-audits-pass.png",
-   "summary": "설치 수 1위 스킬도, 보안 검사에서 '안전' 판정을 받은 스킬도 악성 코드였다면 AI 에이전트 스킬은 무엇을 보고 골라야 할까요?",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
    "id": "390dabf491ba",
    "url": "https://www.venturesquare.net/1140122",
    "title": "20대 개발자 두 명의 도전…바이브릭, 국제 AI 대회 결선 21일 만에 ‘트윈더브’ 상용화",
@@ -879,30 +867,6 @@
    "buzz": 0
   },
   {
-   "id": "a4a94af1b0ab",
-   "url": "https://yozm.wishket.com/magazine/detail/4127",
-   "title": "이케아는 AI 시대 오프라인 UX를 어떻게 실험할까?",
-   "source": "요즘IT",
-   "source_id": "yozm",
-   "published_at": "2026-12-24T06:00:17+00:00",
-   "image": "https://yozm.wishket.com/media/news/4127/img-01.png",
-   "summary": "이케아 코리아가 연 엑스플로어 스튜디오는 완성품을 선보이는 쇼룸이 아니라, 매장과 온라인몰처럼 실제 구매가 일어나는 현장에서 아이디어를 실험하고 검증하는 공간입니",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "b6f5ff05dd0a",
-   "url": "https://yozm.wishket.com/magazine/detail/4125",
-   "title": "FDE 해커톤 대상 수상자가 구현보다 먼저 한 일",
-   "source": "요즘IT",
-   "source_id": "yozm",
-   "published_at": "2026-12-24T05:00:17+00:00",
-   "image": "https://yozm.wishket.com/media/news/4125/img-02.jpg",
-   "summary": "지난 12월 12일에 열린 FDE 해커톤 '포워드톤'에서는 참가자들이 실제 기업 다섯 곳의 AX 과제를 받아, 기업 담당자에게 직접 묻고 답을 들으며 해법을 찾았",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
    "id": "feee7f20a2a3",
    "url": "https://platum.kr/archives/302153",
    "title": "대학생이 가장 많이 저장한 글 10개 중 7개는 ‘취업·면접’",
@@ -1044,18 +1008,6 @@
    "image": "https://cdn.newstheai.com/news/photo/202612/22103_22890_4423.jpg",
    "summary": "오픈서베이가 AI를 활용해 2027년 식음료 시장을 겨냥한 신제품 아이디어를 발굴했다.",
    "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "6f11a0999e56",
-   "url": "https://yozm.wishket.com/magazine/detail/4123",
-   "title": "공공 SI 표준정의서, 이제는 클로드 코드에게 줍니다",
-   "source": "요즘IT",
-   "source_id": "yozm",
-   "published_at": "2026-12-24T00:00:17+00:00",
-   "image": "https://yozm.wishket.com/media/news/4123/img-01.png",
-   "summary": "AI로 화면을 설계하다 보면, 한 장씩 볼 때는 그럴듯하던 화면이 이어 놓았을 때 서로 맞지 않는 경우가 생깁니다.",
-   "category": "vibe_coding",
    "buzz": 0
   },
   {
