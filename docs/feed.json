@@ -1,7 +1,199 @@
 {
  "version": 4,
- "generated_at": "2026-12-28T11:34:08+00:00",
+ "generated_at": "2026-12-28T22:29:48+00:00",
  "items": [
+  {
+   "id": "3295ffc16494",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218913",
+   "title": "[12월28일] \"AI가 발전하는 동안 잠이나 자라\"...'대수면 이론'이 화제인 이유",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-28T22:00:00+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218913_223715_1957.png",
+   "summary": "AI의 발전 속도가 너무 빨라 지금 열심히 일하는 것보다 차라리 잠을 자고 다음 모델을 기다리는 것이 낫다는 '대수면 이론(Big Sleep Theory)'이 화",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "d336f33c2441",
+   "url": "https://news.hada.io/topic?id=39888",
+   "title": "제프리 힌튼이 최신 고성능 AI 모델의 가중치 공개 금지를 제안함",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-28T20:32:38+00:00",
+   "image": "https://social.news.hada.io/topic/39888/padd47438612a42a1f02c16a9b681c11",
+   "summary": "노벨 물리학상 수상자 제프리 힌튼이 ABC 뉴스 인터뷰 에서 최신 고성능 AI 모델의 가중치 공개를 금지 하되, 소스 코드 공개에는 반대하지 않는다고 밝힘 가중치",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "39b94057d2b4",
+   "url": "https://news.hada.io/topic?id=39887",
+   "title": "Lava가 Ansible 공식 레지스트리 침해 사실을 확인",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-28T19:32:04+00:00",
+   "image": "https://social.news.hada.io/topic/39887/p1342baf5a5bb8eb9a05315c466729df",
+   "summary": "Lava는 공격자가 제로데이 취약점을 악용해 Ansible Galaxy 운영 인프라에 침입 한 사실을 2026년 12월 26일 발견함 12월 28일 발표 당시 R",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "cb3003e9caab",
+   "url": "https://news.hada.io/topic?id=39886",
+   "title": "로컬망 접속만으로 Starlink 단말기의 루트 권한을 얻기까지",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-28T18:40:38+00:00",
+   "image": "https://social.news.hada.io/topic/39886/pd5c9f13fa6c5c0c57a00266251a4725",
+   "summary": "연구팀이 Starlink 사용자 단말기(Dish)에 물리적으로 접근하지 않고 로컬 네트워크 접속만으로 루트 권한을 획득 한 과정을 40C3에서 발표 기존 연구에서",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "c62cfeab4cb2",
+   "url": "https://news.hada.io/topic?id=39885",
+   "title": "Three.js로 만드는 클레이 애니메이션",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-28T18:37:38+00:00",
+   "image": "https://social.news.hada.io/topic/39885/p7b222ec640b7ad0b32b7b31bfbea8d9",
+   "summary": "claymation은 외부 3D 모델이나 영상 생성 AI 없이 모든 형상을 코드로 빚는 Three.js 기반 클레이 애니메이션 키트 브라우저에서 그림을 그리면 점",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "8988b1b2a64b",
+   "url": "https://news.hada.io/topic?id=39884",
+   "title": "MTG와 D&D 제작진이 투표자 85%의 찬성으로 노조를 결성함",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-28T18:34:37+00:00",
+   "image": "https://social.news.hada.io/topic/39884/pb56ad773412f5c5c084e3f9780e3dcd",
+   "summary": "Wizards of the Coast에서 매직: 더 개더링(MTG)과 던전 앤 드래곤(D&D)을 만드는 직원들이 투표자 85%의 찬성 으로 노조를 결성함 미국 전",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "36b3c723fc5c",
+   "url": "https://news.hada.io/topic?id=39883",
+   "title": "Show GN: AI에 붙여 쓰는 한국 데이터 API 3개 (키워드 트렌드, 화장품 랭킹, 쇼핑 순위)",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-28T18:16:26+00:00",
+   "image": "https://social.news.hada.io/topic/39883/p79a007a4e6d8087ec1e188d0e9c87be",
+   "summary": "클로드 같은 AI나 자동화 코드에서 한국 데이터를 바로 불러 쓸 수 있게 만들었습니다.",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "fc3e58f420fc",
+   "url": "https://news.hada.io/topic?id=39882",
+   "title": "Show GN: 법령 개정 일괄 점검 - 개정으로 깨지는 인용 조문(법령·조례·서식)을 찾아주는 도구",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-28T18:07:17+00:00",
+   "image": "https://social.news.hada.io/topic/39882/pcf11c970d5407d536546eaaadd8a41d",
+   "summary": "입법예고나 공포된 개정안을 고르면, 삭제되거나 번호가 바뀐 조항을 인용하는 법령·행정규칙·조례·규칙·서식 을 양쪽 원문과 함께 보여주는 도구를 만들었습니다.",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "ab56373da9a7",
+   "url": "https://news.hada.io/topic?id=39881",
+   "title": "Thinking Machines 안전팀에 합류한 이유",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-28T17:42:43+00:00",
+   "image": "https://social.news.hada.io/topic/39881/p2c3bb8a8f10adb6c4186537304d67aa",
+   "summary": "소수 기업의 ‘기계 신’이 사람과 조직을 대체하는 대신, 각자 자신의 가치와 목표에 맞는 AI 를 두고 주도권을 지키는 길도 있음 AI 개발사가 고객과 같은 시장",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "c6e1fc6adb35",
+   "url": "https://news.hada.io/topic?id=39880",
+   "title": "중국 여권 발급용 인증서에서 RSA 개인키를 복원할 수 있는 취약점 발견",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-28T17:39:43+00:00",
+   "image": "https://social.news.hada.io/topic/39880/pdeb3ad0b28c1907d03736a06ea57215",
+   "summary": "중국 전자여권 발급용 인증서에서 RSA 개인키를 손쉽게 복원할 수 있는 취약점 두 가지 가 발견됨 인증서 20개는 RSA 키를 구성하는 두 소수의 값이 지나치게 ",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "74b02a25e77e",
+   "url": "https://news.hada.io/topic?id=39879",
+   "title": "NetHack 5.0.1 출시",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-28T17:36:43+00:00",
+   "image": "https://social.news.hada.io/topic/39879/p6647d05be0381b269c479166d5881d9",
+   "summary": "NetHack 개발팀이 5.0.1 버전을 공개 하고 릴리스 노트 를 게시함 공식 다운로드 페이지 에서 Windows 10/11용 배포판과 소스 코드 를 받을 수 ",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "3d66510b638c",
+   "url": "https://news.hada.io/topic?id=39878",
+   "title": "리만 가설의 Lean 형식화로 만든 증명 학습 데이터셋 Riemann-8K",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-28T16:49:16+00:00",
+   "image": "https://social.news.hada.io/topic/39878/p28f7629eee20407a74a11e61cb665eb",
+   "summary": "연구팀은 리만 가설 형식화에 쓰인 1,700만 줄 이상의 Lean 코드에서 연습문제를 뽑아 Lean 검증을 통과한 증명 8,058건 을 담은 학습 데이터셋 Rie",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "41d96f1e6ebb",
+   "url": "https://news.hada.io/topic?id=39877",
+   "title": "애리조나대가 사이버 보안 사고로 학내 시스템 접속을 일시 차단",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-28T16:46:16+00:00",
+   "image": "https://social.news.hada.io/topic/39877/p25022f7179df2c1be857c1ee0d75ff7",
+   "summary": "애리조나대가 2026년 12월 24일 발생한 사이버 보안 사고에 대응해 예방 차원에서 NetID 로그인이 필요한 학내 시스템 접속을 차단함 12월 27일 오후 7",
+   "category": "etc",
+   "buzz": 1
+  },
+  {
+   "id": "c55eb11d5ef3",
+   "url": "https://news.hada.io/topic?id=39876",
+   "title": "꿀벌 사료에 스테롤을 보충하니 번데기 수가 최대 15배",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-28T16:43:15+00:00",
+   "image": "https://social.news.hada.io/topic/39876/p880c518fa3160f2c7dfd3de66c08045",
+   "summary": "옥스퍼드대 연구팀이 기존 꿀벌 사료에 부족한 꽃가루 스테롤 6종 을 생산하도록 효모의 유전자를 편집해 이 효모를 사료에 첨가함 외부에서 꽃가루를 채집할 수 없는 ",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "b5bba69ca8b8",
+   "url": "https://news.hada.io/topic?id=39875",
+   "title": "OpenSSH 10.7 출시 - 양자내성 하이브리드 서명을 우선 사용",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-28T16:40:15+00:00",
+   "image": "https://social.news.hada.io/topic/39875/p0a098879e4917e17e1741e8e440a64a",
+   "summary": "OpenSSH가 10.7 버전 에서 공개키 서명 알고리즘을 선택할 때 양자내성 하이브리드 서명을 우선하도록 기본 설정을 변경 ssh-keygen 으로 새 키를 생",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "a6f7d85c8324",
+   "url": "https://news.hada.io/topic?id=39874",
+   "title": "Somebody - 낯선 사람이 AI 대신 답해 주는 서비스",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-28T15:37:00+00:00",
+   "image": "https://social.news.hada.io/topic/39874/pf7eacc44f6f58e515bf10d25daab1e1",
+   "summary": "Somebody는 ChatGPT에 묻듯 질문하면 낯선 사람이 AI 역할을 맡아 답하는 서비스 답변자는 질문을 받고 120초 안에 글이나 그림으로 답해야 함 질문할",
+   "category": "ai",
+   "buzz": 0
+  },
   {
    "id": "c43f754feb90",
    "url": "https://discuss.pytorch.kr/t/epoch-ai-40b-11-2/13014",
@@ -48,18 +240,6 @@
    "image": "https://cdn.aitimes.com/news/photo/202612/218912_223758_3920.jpg",
    "summary": "오픈AI가 세계 7대 수학 난제 중 하나인 '버치-스위너턴다이어(BSD) 추측'의 강한 형태까지 증명했다고 주장했다.",
    "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "54ef9cd89d75",
-   "url": "https://news.hada.io/topic?id=39865",
-   "title": "AI로 일은 빨라졌는데, 나는 완전히 지쳤다",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-28T09:32:32+00:00",
-   "image": "https://social.news.hada.io/topic/39865/ped35c0e445d056dfc3a2df72a6d130e",
-   "summary": "AI로 문제를 푸는 속도가 빨라지자 그 쾌감에 오히려 일을 더 많이 하게 됨 원격 근무로 가뜩이나 외로운데, 동료와 몇 시간씩 머리를 맞대던 문제를 AI로 몇 초",
-   "category": "ai",
    "buzz": 0
   },
   {
@@ -195,18 +375,6 @@
    "buzz": 0
   },
   {
-   "id": "5fbf04cc7d37",
-   "url": "https://news.hada.io/topic?id=39864",
-   "title": "Show GN: Plixsa – 사진을 서버에 업로드하지 않고 오래된 사진을 복원하는 웹 도구",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-28T08:50:08+00:00",
-   "image": "https://social.news.hada.io/topic/39864/pb573361127e07cf62038cfaeae8ab2a",
-   "summary": "안녕하세요.",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
    "id": "72675ca84f54",
    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43452",
    "title": "AI 튜터가 영어 학습의 팀이 된다…스픽, 신규 브랜드 캠페인 ‘팀 스픽’ 공개",
@@ -252,7 +420,7 @@
    "image": "https://cdn.aitimes.kr/news/thumbnail/202612/43451_65149_430_v150.jpg",
    "summary": "지능형 출입통제 및 물리보안 전문기업 슈프리마(대표 이재원·김한철)가 자체 개발한 AI 얼굴인증 기술 ‘큐페이스 엔진(Q-Face Engine)’으로 미국 생체인",
    "category": "ai",
-   "buzz": 0
+   "buzz": 1
   },
   {
    "id": "38b1de134c13",
@@ -264,18 +432,6 @@
    "image": "https://cdn.aitimes.kr/news/thumbnail/202612/43450_65148_3857_v150.jpg",
    "summary": "인하대학교(총장 최기영)는 최지원 석·박사통합과정이 정밀한 이동 경로 데이터 없이도 로봇의 위치를 추정하는 인공지능(AI) 기술로 ‘퀄컴 이노베이션 펠로우십 코리",
    "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "69658eba7871",
-   "url": "https://news.hada.io/topic?id=39863",
-   "title": "미국이 F-35 전투기로 쿠바 아바나항을 공습",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-28T08:34:10+00:00",
-   "image": "https://social.news.hada.io/topic/39863/p4727912bd6be831b72dc1007dc8563e",
-   "summary": "미국은 2026년 12월 28일 새벽 쿠바의 공격용 드론과 미사일 개발을 저지하기 위해 아바나항의 군사 시설과 해군 조선소 를 정밀 공습 했다고 발표함 트럼프 대",
-   "category": "etc",
    "buzz": 0
   },
   {
@@ -373,30 +529,6 @@
    "summary": "2026년 국내 벤처생태계는 투자와 기업 성장 모두에서 새로운 기록을 썼다.",
    "category": "business",
    "buzz": 1
-  },
-  {
-   "id": "c124e3089120",
-   "url": "https://news.hada.io/topic?id=39860",
-   "title": "Show GN: Boopden - Windows 바탕화면에 사는 작은 3D 고양이",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-28T07:49:17+00:00",
-   "image": "https://social.news.hada.io/topic/39860/pbd4a64d3645f696e01b59b8a239133a",
-   "summary": "Boopden은 Windows 10/11(64비트)용 데스크탑 펫 앱입니다.",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "4bad431b669b",
-   "url": "https://news.hada.io/topic?id=39859",
-   "title": "Show GN: 슈퍼캡슐 – 링크를 저장하면 요약 노트와 주제별 LLM Wiki로 만들어주는 서비스",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-28T07:47:45+00:00",
-   "image": "https://social.news.hada.io/topic/39859/p977c3048e6dbac947504d4b996fef32",
-   "summary": "안녕하세요 슈퍼캡슐은 링크를 저장하면 원문을 보관하고, 핵심을 담은 짧은 지식 노트를 쓰고, 비슷한 것끼리 주제별 위키로 묶어 주는 서비스입니다.",
-   "category": "ai",
-   "buzz": 0
   },
   {
    "id": "648616db22fb",
@@ -507,54 +639,6 @@
    "buzz": 0
   },
   {
-   "id": "04e14eff04ef",
-   "url": "https://news.hada.io/topic?id=39858",
-   "title": "MNIST 정확도 95%를 달성한 154바이트 모델 (Weight 포함)",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-28T06:47:10+00:00",
-   "image": "https://social.news.hada.io/topic/39858/pf3ba248b9ed9796b4092cc516b8c38c",
-   "summary": "케임브리지 대학교 조교수이자 Symbolic Regression 라이브러리 PySR의 개발자인 Miles Cranmer가 Astra와 PySR(Symbolic R",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "d3b49d6340bb",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218815",
-   "title": "서울대·LG전자, 피지컬 AI 공동연구센터 추진…거실·주방 재현해 로봇 기술 실증",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-28T06:45:00+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218815_223570_3328.png",
-   "summary": "서울대학교와 LG전자가 피지컬 AI 공동연구센터와 실제 가정환경을 재현한 생활환경 실증공간 구축을 추진한다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "5d5fd1e20ba3",
-   "url": "https://news.hada.io/topic?id=39857",
-   "title": "Show GN: Besidesk - 맥 상태바·바탕화면 픽셀 벚나무 (Claude Code 완료 점등·타이핑 반응)",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-28T06:36:56+00:00",
-   "image": "https://social.news.hada.io/topic/39857/pafabd856bdbcba82c36fe3f0ce6b0e5",
-   "summary": "Besidesk는 맥 바탕화면과 상태바에 픽셀 벚나무를 띄우는 무료 맥 앱입니다.",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "484a93a3c26f",
-   "url": "https://news.hada.io/topic?id=39856",
-   "title": "생각이 글쓰기를 이끄는 게 아니라 글쓰기가 생각을 이끈다",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-28T06:32:44+00:00",
-   "image": "https://social.news.hada.io/topic/39856/pa9239f5c8f1ff3936b0d62b88de60f5",
-   "summary": "무엇을 말하고 싶은지 아직 막연해도 주장을 문장으로 써 보면 생각의 윤곽이 잡히고 미처 떠올리지 못한 생각까지 이어짐 메모를 정리하는 것만으로는 글이 한 쪽도 나",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
    "id": "fc89afb5169d",
    "url": "https://discuss.pytorch.kr/t/ai-2027-4-cohere-labs/13018",
    "title": "AI 직업 노출도 점수의 한계와 2027년에 지켜볼 4가지 추세: Cohere Labs가 공개한 연구 및 블로그 글 정리",
@@ -591,18 +675,6 @@
    "buzz": 0
   },
   {
-   "id": "4fac7f6033b1",
-   "url": "https://jeho.page/essay/2026/12/28/caught-trying-to-hack-my-server.html",
-   "title": "내 서버를 해킹하려다 잡힌 녀석들",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-28T06:00:00+00:00",
-   "image": "https://jeho.page/assets/img/rootone.jpg",
-   "summary": "며칠 전에 제가 운영하는 서버에 이상한 트래픽이 들어오기 시작했습니다.",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
    "id": "81864a70dfe0",
    "url": "https://byline.network/2026/12/ai-math",
    "title": "수학 잘한다고 자랑하던 AI 기업들, 이제는 수학 연구에 제동",
@@ -623,18 +695,6 @@
    "published_at": "2026-12-28T05:32:00+00:00",
    "image": "https://static.toss.im/ipd-tcs/toss_core/live/2eb281f3-d9b3-4a07-9676-98317af38c37/route-ocr-toss.png",
    "summary": "토스뱅크에서는 종이 서류를 시스템이 받아서 읽고, 사람은 마지막에 확인만 하도록 바꾸는 일을 페이퍼제로 라고 불러요.",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "7daf6ed0da68",
-   "url": "https://news.hada.io/topic?id=39855",
-   "title": "Show GN: 면접 키워드 퀴즈 – 기본 세트(경력 12·시스템 설계 10문항)와 키워드 채점·복습 개선 업데이트",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-28T05:25:55+00:00",
-   "image": "https://social.news.hada.io/topic/39855/pb15f5149a1d70d9f41602c9fa365d94",
-   "summary": "지난 12월 16일에 소개했던 백엔드 면접 키워드 퀴즈를 직접 써 보며 개선한 내용을 공유합니다.",
    "category": "vibe_coding",
    "buzz": 0
   },
@@ -660,30 +720,6 @@
    "image": "https://www.youtube.com/embed/W_lPOgOsi28",
    "summary": "소락, 웹툰 원작을 기획하고 여러 매체로 확장하는 콘텐츠 스튜디오 한 편의 웹툰이 다른 언어로 연재되거나 영상으로 만들어질 때도 이야기의 중심은 유지되어야 합니다",
    "category": "business",
-   "buzz": 0
-  },
-  {
-   "id": "353349a3ac8d",
-   "url": "https://news.hada.io/topic?id=39854",
-   "title": "Show GN: 모아쓰기 – 친구와 실시간으로 겨루는 한글 자모 퍼즐",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-28T04:41:07+00:00",
-   "image": "https://social.news.hada.io/topic/39854/p724c525073898af6add375a066756ff",
-   "summary": "자모 6칸짜리 한글 단어를 색 힌트로 맞히는 웹 게임을 만들었습니다.",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "cdf4822ea45a",
-   "url": "https://news.hada.io/topic?id=39853",
-   "title": "Show GN: OpenNöe - 여러 AI 에이전트가 함께 쓰는 프로젝트 기억 계층",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-28T04:40:48+00:00",
-   "image": "https://social.news.hada.io/topic/39853/p9ddea1bc93f7418e3a9ef93fb4076a2",
-   "summary": "코딩 에이전트에게 시키던 일을 다른 에이전트로 옮기면, 뭘 왜 그렇게 정했고 어디까지 했는지부터 다시 설명해야 합니다.",
-   "category": "vibe_coding",
    "buzz": 0
   },
   {
@@ -735,18 +771,6 @@
    "buzz": 0
   },
   {
-   "id": "4b65b248890a",
-   "url": "https://news.hada.io/topic?id=39852",
-   "title": "Show GN: solos - 내 PC에 켜 둔 Claude Code·Codex tmux 세션을 폰에서 채팅·관제판으로 관리하기넘",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-28T04:15:44+00:00",
-   "image": "https://social.news.hada.io/topic/39852/p9bb730dfd2ba359b118263acf7bd9a1",
-   "summary": "PC에 tmux 세션 여러 개 띄워 놓고 Claude Code랑 Codex를 동시에 굴리는데, 자리 비우고 폰으로 확인하려니 매번 답답했습니다.",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
    "id": "a6758c48f696",
    "url": "https://outstanding.kr/picklescost20261228",
    "title": "도대체 피클은 한 달에 얼마를 쓰고 있을까요",
@@ -759,18 +783,6 @@
    "buzz": 0
   },
   {
-   "id": "18369d952a73",
-   "url": "https://news.hada.io/topic?id=39851",
-   "title": "AI가 빼앗은 것은 ‘기술만 있으면 나도 만들 수 있다’는 마지막 핑계",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-28T04:00:04+00:00",
-   "image": "https://social.news.hada.io/topic/39851/pdce2d882bd71ed7b048c69c929dbba3",
-   "summary": "AI로 무엇이든 만들 수 있게 되면서 “기술만 있으면 나도 만들 수 있을 텐데”라는 마지막 핑계 가 사라지고 있음 막상 무엇이든 이뤄 주는 마법 지팡이를 손에 쥐",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
    "id": "149c2a870b8e",
    "url": "https://www.bloter.net/news/articleView.html?idxno=682508",
    "title": "함저협, AI 활용 음악도 저작권 등록…인간 창작 부분만 인정",
@@ -779,18 +791,6 @@
    "published_at": "2026-12-28T03:55:16+00:00",
    "image": "https://cdn.bloter.net/news/thumbnail/202612/682508_298615_544_v150.jpg",
    "summary": "함께하는음악저작권협회(함저협)가 인공지능(AI)을 활용한 음악의 저작권 신탁 등록 기준을 마련했다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "fb3eec25ee1e",
-   "url": "https://news.hada.io/topic?id=39850",
-   "title": "Anthropic 엔지니어가 Claude에 조건부 살상 권한을 주자는 글을 삭제함",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-28T03:49:47+00:00",
-   "image": "https://social.news.hada.io/topic/39850/p0486f2244a5978dc22c6e4b2481ba6d",
-   "summary": "Claude 훈련에 참여하는 Michael Graczyk이 경찰과 군인의 총기 소지에 빗대 특정 상황에서는 Claude에 살상 권한을 줘야 한다 는 개인 의견을 ",
    "category": "ai",
    "buzz": 0
   },
@@ -903,18 +903,6 @@
    "buzz": 0
   },
   {
-   "id": "a1a28e10cd9e",
-   "url": "https://www.bloter.net/news/articleView.html?idxno=682496",
-   "title": "[금융 人事 키워드] 5대 금융 ‘권력 재편’…커진 지주 역할, 무거워진 책임",
-   "source": "블로터",
-   "source_id": "bloter",
-   "published_at": "2026-12-28T02:22:15+00:00",
-   "image": "https://cdn.bloter.net/news/thumbnail/202612/682496_298575_5047_v150.jpg",
-   "summary": "5대 금융그룹의 연말 조직 개편과 임원 인사는 계열사 간 사업 연계, 은행의 조직 효율화, 전문성을 고려한 세대교체, 통제 기능 강화로 압축된다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
    "id": "9be4a9f23212",
    "url": "https://www.bloter.net/news/articleView.html?idxno=682488",
    "title": "허태수 GS 회장, 15조 AIDC 이어 정미년 '반도체 소재' 겨냥",
@@ -1008,6 +996,18 @@
    "image": "https://discuss.pytorch.kr/images/emoji/fluentui/fire.png?v=16",
    "summary": "PyTorchKR​ 이번 주 선정된 10편의 논문들을 살펴보면, 대체적으로 AI가 스스로 코드를 작성하고 가중치와 검증기까지 개선하는 자율성의 범위를 넓히는 동시",
    "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "7be1570bb56e",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=682337",
+   "title": "[데스크시각] '모두의 AI' 정책 설계, 기업 부담만 키운다",
+   "source": "블로터",
+   "source_id": "bloter",
+   "published_at": "2026-12-27T11:00:00+00:00",
+   "image": "https://cdn.bloter.net/news/thumbnail/202612/682337_298376_164_v150.jpg",
+   "summary": "지난 15일 출시된 전 국민 무료 인공지능(AI) 서비스 '모두의 AI'의 초기 반응이 엇갈린다.",
+   "category": "business",
    "buzz": 0
   },
   {
