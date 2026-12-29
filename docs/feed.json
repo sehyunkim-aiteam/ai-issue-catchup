@@ -1,7 +1,223 @@
 {
  "version": 4,
- "generated_at": "2026-12-29T17:17:26+00:00",
+ "generated_at": "2026-12-29T23:40:49+00:00",
  "items": [
+  {
+   "id": "2302ef661f20",
+   "url": "https://discuss.pytorch.kr/t/2dsd-uc-berkeley/13052",
+   "title": "2DSD: UC Berkeley 연구진이 공개한, 루프 언어 모델을 토큰과 루프 두 축에서 가속하는 추측 디코딩",
+   "source": "PyTorchKR",
+   "source_id": "pytorchkr",
+   "published_at": "2026-12-29T23:30:42+00:00",
+   "image": "https://discuss.pytorch.kr/uploads/default/optimized/3X/a/d/add946198572422e4776dd08bb3fc5d701e27114_2_1028x706.jpeg",
+   "summary": "핵심 요약 2DSD 는 같은 층을 여러 번 반복해 계산하는 루프 언어 모델(Looped Language Model)의 생성 속도를 높이는 구현입니다.",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "f5d21f75bf3e",
+   "url": "https://www.venturesquare.net/1140896",
+   "title": "가격 올리면 고객은 얼마나 이탈할까…달파가 주목한 2027년 AI 화두 ‘행동 예측’",
+   "source": "벤처스퀘어",
+   "source_id": "venturesquare",
+   "published_at": "2026-12-29T23:23:48+00:00",
+   "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/KIM-372x522.png",
+   "summary": "신제품을 출시하면 소비자는 어떤 반응을 보일까.",
+   "category": "business",
+   "buzz": 0
+  },
+  {
+   "id": "c606c053ec4c",
+   "url": "https://www.venturesquare.net/1140887",
+   "title": "사람의 동작을 로봇이 배운다…‘로스콘 코리아 2027’ 내년 2월 대구서 개최",
+   "source": "벤처스퀘어",
+   "source_id": "venturesquare",
+   "published_at": "2026-12-29T23:22:02+00:00",
+   "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/XYZ-4-372x522.jpg",
+   "summary": "피지컬 AI 기술의 핵심인 강화학습과 모방학습의 최신 연구 성과를 공유하고 실물 로봇을 활용해 AI 학습 과정을 직접 체험할 수 있는 국내 로봇 개발자 콘퍼런스가",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "fc065ac23c16",
+   "url": "https://www.venturesquare.net/1140883",
+   "title": "제주창조경제혁신센터·큐네스티, AI 신약개발·체험형 콘텐츠 스타트업 2곳에 투자",
+   "source": "벤처스퀘어",
+   "source_id": "venturesquare",
+   "published_at": "2026-12-29T23:20:10+00:00",
+   "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/jj-752x522.jpg",
+   "summary": "제주창조경제혁신센터와 큐네스티가 산업 현장의 기술 수요를 기반으로 스타트업을 발굴하고 투자와 실증, 사업화를 연계하는 오픈이노베이션 투자에 나섰다.",
+   "category": "business",
+   "buzz": 0
+  },
+  {
+   "id": "cd760905606f",
+   "url": "https://www.venturesquare.net/1140879",
+   "title": "기업 핵심 업무 맡는 AI 에이전트, 보안은 어떻게…인핸스·서울대 기술 협력",
+   "source": "벤처스퀘어",
+   "source_id": "venturesquare",
+   "published_at": "2026-12-29T23:15:30+00:00",
+   "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/eh-522x522.jpg",
+   "summary": "기업의 인공지능 (AI) 활용 범위가 정보 검색과 데이터 분석에서 실제 업무 수행으로 확대되면서 보안 기술의 중요성도 커지고 있다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "59a00b35a977",
+   "url": "https://www.venturesquare.net/1140241",
+   "title": "[VS 기획] 식품·뷰티부터 소재·인프라까지…할랄 시장의 지평 넓히는 K-스타트업",
+   "source": "벤처스퀘어",
+   "source_id": "venturesquare",
+   "published_at": "2026-12-29T23:00:38+00:00",
+   "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/할랄-시장을-개척하는-K-스타트업-789x444.png",
+   "summary": "K푸드와 K뷰티가 세계 시장에서 저변을 넓혀가는 가운데 약 20억명의 무슬림 인구를 기반으로 한 할랄(Halal) 시장이 국내 스타트업의 새로운 성장 무대로 부상",
+   "category": "business",
+   "buzz": 0
+  },
+  {
+   "id": "c331d7721ce0",
+   "url": "https://news.hada.io/topic?id=39965",
+   "title": "로컬 사용자가 비밀번호 없이 루트 권한을 얻을 수 있는 26년 된 glibc 버그",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-29T22:33:03+00:00",
+   "image": "https://social.news.hada.io/topic/39965/pd6ec2afea9a2d759df4cb07d93a5e94",
+   "summary": "Wakefield 연구팀이 glibc의 로컬 권한 상승 취약점(CVE-2026-136270)을 이용해 Debian 12에서 su 가 비밀번호를 묻기 전에 루트 셸",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "f5097f89c308",
+   "url": "https://news.hada.io/topic?id=39964",
+   "title": "Show GN: 스탄푸 – 온디바이스 사진 위치 스캔으로 일본 1,719개 시·정·촌 도장을 찍는 1인 개발 앱 (+1,586명 데이터 리포트)",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-29T22:15:22+00:00",
+   "image": "https://social.news.hada.io/topic/39964/p340a1ac11d2434dceb8fe9550acfe3c",
+   "summary": "안녕하세요.",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "70bc8a9b775d",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218989",
+   "title": "구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-29T21:52:10+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218989_223809_4725.png",
+   "summary": "구글이 해커의 공격으로 최고급 AI 모델인 '제미나이 4 카본'과 고속 처리 모델인 '하이드로젠'의 코드를 탈취당했다.",
+   "category": "ai",
+   "buzz": 1
+  },
+  {
+   "id": "8e53026e8fca",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218957",
+   "title": "[12월29일] 2026년 AI 결산 : 예상을 앞지른 기술, 시험대에 오른 산업",
+   "source": "AI타임스",
+   "source_id": "aitimes",
+   "published_at": "2026-12-29T21:50:00+00:00",
+   "image": "https://cdn.aitimes.com/news/photo/202612/218957_223770_734.png",
+   "summary": "지금으로부터 1년 전, 우리는 AI가 어디까지 발전할 수 있을지를 놓고 다양한 전망을 내놓았습니다.",
+   "category": "vibe_coding",
+   "buzz": 1
+  },
+  {
+   "id": "b967d8f54b06",
+   "url": "https://news.hada.io/topic?id=39963",
+   "title": "인터넷 아카이브에 레이브 테이프 1,700개가 올라옴",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-29T21:31:32+00:00",
+   "image": "https://social.news.hada.io/topic/39963/p80e5a0fb7b0e58dc614db784e07febd",
+   "summary": "인터넷 아카이브 에 1988~1995년 레이브 테이프 1,700개 가 MP3로 공개됨 날짜와 행사명, 장소를 파일명에 넣고 전체 녹음을 시간순으로 정리함 모든 트",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "52069970cc5e",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=682601",
+   "title": "[데스크시각] 정의선의 인사, 그 너머의 지분",
+   "source": "블로터",
+   "source_id": "bloter",
+   "published_at": "2026-12-29T21:30:00+00:00",
+   "image": "https://cdn.bloter.net/news/thumbnail/202612/682601_298707_016_v150.jpg",
+   "summary": "현대자동차그룹이 최근 단행한 정기 임원 인사에서 시선을 끈 대목은 현대오토에버의 수장 교체다.",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "8948ef7b1e9d",
+   "url": "https://news.hada.io/topic?id=39962",
+   "title": "바이브 코딩으로 만든 프로젝트는 오픈소스라도 믿지 말라",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-29T20:39:44+00:00",
+   "image": "https://social.news.hada.io/topic/39962/p80e9d8df23f656a324fb8ebac02b9fb",
+   "summary": "오픈소스의 장점은 누구나 코드를 읽을 수 있다는 것이지만, 누군가 실제로 코드를 검토했다는 보장은 없음 GitHub에 매일 수많은 도구와 애플리케이션이 등장하는 ",
+   "category": "vibe_coding",
+   "buzz": 0
+  },
+  {
+   "id": "6cbbe82fc779",
+   "url": "https://news.hada.io/topic?id=39961",
+   "title": "Anthropic이 나쁜 회사인 이유",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-29T20:36:44+00:00",
+   "image": "https://social.news.hada.io/topic/39961/pe460eb3141941b9ede43a3bad3951eb",
+   "summary": "개인정보 보호 및 공급업체 위험 관리 기업 Osano의 CEO Arlo Gilbert가 Claude 구독을 해지하고 다른 기업에도 해지를 권하는 이유 를 정리 고",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "4ec737f42291",
+   "url": "https://news.hada.io/topic?id=39960",
+   "title": "380kv.eu - 유럽의 전력 현황을 국가별로 보여주는 실시간 지도",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-29T19:31:30+00:00",
+   "image": "https://social.news.hada.io/topic/39960/peccf18f7bd5387754d535a1f6377194",
+   "summary": "380kv.eu에서 유럽 국가를 선택하면 해당 국가의 전력 현황을 실시간 지도 로 볼 수 있음 첫 화면에 유럽 39개국 의 이름과 두 글자 국가 코드를 함께 표시",
+   "category": "etc",
+   "buzz": 0
+  },
+  {
+   "id": "ceb727e4ff9a",
+   "url": "https://news.hada.io/topic?id=39959",
+   "title": "수체 위 GLₙ의 랭글랜즈 상호성과 대 리만 가설을 다룬 익명의 Lean 코드",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-29T18:36:24+00:00",
+   "image": "https://social.news.hada.io/topic/39959/p9bc2bfbe2251fdd93d71b32b68c7d98",
+   "summary": "익명의 작성자가 constantterm/gln 저장소의 Challenge.lean 에 수체 위 GLₙ의 랭글랜즈 상호성 과 대 리만 가설을 함께 담음 같은 범위의",
+   "category": "etc",
+   "buzz": 1
+  },
+  {
+   "id": "13251126de04",
+   "url": "https://news.hada.io/topic?id=39958",
+   "title": "2.6 GB Marlin-4B, 6개 평가 평균에서 Gemma 3 12B를 앞서",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-29T18:33:24+00:00",
+   "image": "https://social.news.hada.io/topic/39958/p9c5349f86094c68b587c8f1fdb08301",
+   "summary": "Simeron Technologies가 Qwen3.5-4B를 기반으로 수학 문제 풀이와 코드 생성에 쓸 수 있는 4비트 양자화 모델 Marlin-4B(2.6 GB",
+   "category": "ai",
+   "buzz": 0
+  },
+  {
+   "id": "9f3482fb43f2",
+   "url": "https://news.hada.io/topic?id=39957",
+   "title": "사모펀드의 시대, 전화를 받아 준 한 사람에게 감사하며",
+   "source": "GeekNews",
+   "source_id": "geeknews",
+   "published_at": "2026-12-29T17:32:09+00:00",
+   "image": "https://social.news.hada.io/topic/39957/pa1249e98f633f54bee6f11fca096709",
+   "summary": "사모펀드가 인수한 병원에서 환자들에게 알리지 않고 의사 전원을 내보냄 생명 유지에 필요한 약을 다시 처방받아야 하는 환자에게 병원은 담당의가 출산 휴가 중이라는 ",
+   "category": "etc",
+   "buzz": 0
+  },
   {
    "id": "a9a179854d2f",
    "url": "https://news.hada.io/topic?id=39955",
@@ -41,7 +257,7 @@
   {
    "id": "3559c36daa27",
    "url": "https://news.hada.io/topic?id=39952",
-   "title": "텍스트 파일에 어제 못 끝낸 일만 옮겨 적는 알뜰한 업무 관리법",
+   "title": "텍스트 파일 하나로 2년간 업무를 관리한 방법",
    "source": "GeekNews",
    "source_id": "geeknews",
    "published_at": "2026-12-29T16:37:12+00:00",
@@ -75,54 +291,6 @@
    "buzz": 0
   },
   {
-   "id": "b36407bb8378",
-   "url": "https://news.hada.io/topic?id=39948",
-   "title": "Show GN: 어시스트톡 - 넣어 둔 자료 안에서만 답하는 홈페이지 AI 상담 채팅",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-29T16:19:14+00:00",
-   "image": "https://social.news.hada.io/topic/39948/pdf2fc6b928b38e52f2ccca4761c6b80",
-   "summary": "작은 회사나 가게 홈페이지에 붙이는 AI 상담 채팅을 만들었습니다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "24a04a42e7e3",
-   "url": "https://news.hada.io/topic?id=39947",
-   "title": "구글, 해킹으로 Gemini 4 Hydrogen과 Carbon 코드 유출",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-29T15:31:59+00:00",
-   "image": "https://social.news.hada.io/topic/39947/p077b244e4deddc0f15b98f898b1974e",
-   "summary": "12월 24~25일 외부 공격자가 구글의 독립된 클라우드 테스트 환경에 침입해 Gemini 4 Hydrogen과 Gemini 4 Carbon의 특정 버전에서 코드",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "dcab67cacdb6",
-   "url": "https://news.hada.io/topic?id=39946",
-   "title": "Show GN: BlogFolio – GitHub 저장소 링크로 편집 가능한 포트폴리오 PPTX·블로그 초안 만들기",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-29T15:03:36+00:00",
-   "image": "https://social.news.hada.io/topic/39946/p751e55610601055508cb039ea73e73a",
-   "summary": "본문 GitHub 저장소 링크를 넣으면 한국어 기술 블로그 초안과 PowerPoint에서 직접 수정할 수 있는 포트폴리오 PPTX 초안을 만들어 주는 서비스입니다",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
-   "id": "d8847da8d107",
-   "url": "https://news.hada.io/topic?id=39945",
-   "title": "Anthropic이 고지 없이 기기 정보를 수집하던 Claude 기능을 제거함",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-29T14:31:46+00:00",
-   "image": "https://social.news.hada.io/topic/39945/p2268d7964dd9d674d3769a913c75244",
-   "summary": "Anthropic이 Claude Desktop에서 사용자에게 명확히 알리지 않고 기기 정보를 수집하던 Umber Finch 모듈 을 제거함 모듈을 발견한 개발자의",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
    "id": "e4e51603e5f2",
    "url": "https://www.venturesquare.net/1140863",
    "title": "타이디비, 베트남 대학에 AI 브랜드 디자이너 ‘요비’ 공급 추진…현지 시장 진출 발판",
@@ -131,30 +299,6 @@
    "published_at": "2026-12-29T14:26:09+00:00",
    "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/DSC06802DSC06802-1-789x512.jpg",
    "summary": "AI 브랜드 디자이너 ‘요비(Yo-B)’를 운영하는 타이디비가 베트남 대학 교육 현장을 거점으로 동남아시아 AI 브랜딩 시장 진출에 나선다.",
-   "category": "ai",
-   "buzz": 1
-  },
-  {
-   "id": "68606a7e07fb",
-   "url": "https://news.hada.io/topic?id=39944",
-   "title": "Show GN: 나랑 결 맞는 타입 vs 피해야 할 타입 - 10문항 연애 결 테스트 (비서팅)",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-29T13:45:34+00:00",
-   "image": "https://social.news.hada.io/topic/39944/p2599a78519abda6daf12e86b0c8fab7",
-   "summary": "10가지 짧은 장면에 A/B로 답하면, 나랑 결이 맞는 타입과 피해야 할 타입을 한 장의 카드로 정리해 주는 테스트입니다.",
-   "category": "etc",
-   "buzz": 0
-  },
-  {
-   "id": "d22cf441796e",
-   "url": "https://news.hada.io/topic?id=39943",
-   "title": "플레이스테이션, 개인정보 이용 목적에 AI 학습 추가… 거부 설정은 없어",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-29T13:32:21+00:00",
-   "image": "https://social.news.hada.io/topic/39943/pfdc11e7f4b339c9e0970ebb3415d749",
-   "summary": "소니가 플레이스테이션 개인정보 처리방침 버전 10에 이용자 개인정보를 AI 모델 개발과 학습에 쓸 수 있다는 조항 을 추가함 AI 학습만 따로 거부하는 설정 은 ",
    "category": "ai",
    "buzz": 1
   },
@@ -168,7 +312,7 @@
    "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/3-784x522.jpeg",
    "summary": "구글이 인공지능(AI) 서비스 제미나이와 유튜브 웹예능 ‘전과자’의 협업으로 마련한 팝업스토어 수익금을 대학생들의 생활비 장학금으로 지원한다.",
    "category": "ai",
-   "buzz": 0
+   "buzz": 1
   },
   {
    "id": "27177f8ac456",
@@ -183,42 +327,6 @@
    "buzz": 0
   },
   {
-   "id": "5afc32c16481",
-   "url": "https://www.venturesquare.net/1140830",
-   "title": "김치찌개부터 프랜차이즈 메뉴까지…헬스매치, 식약처 데이터 기반 영양 계산기 6종 공개",
-   "source": "벤처스퀘어",
-   "source_id": "venturesquare",
-   "published_at": "2026-12-29T13:10:07+00:00",
-   "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/press_photo_2_app_ai_coach-789x444.jpg",
-   "summary": "새해를 앞두고 식단 관리에 나서는 이들에게 매 끼니의 열량과 영양성분을 기록하는 일은 적지 않은 부담이다.",
-   "category": "business",
-   "buzz": 0
-  },
-  {
-   "id": "2a8e02153f98",
-   "url": "https://www.venturesquare.net/1140823",
-   "title": "연구노트 작성부터 정부과제 정산까지…알지소프트, PC 저장형 AI 연구관리 서비스 개편",
-   "source": "벤처스퀘어",
-   "source_id": "venturesquare",
-   "published_at": "2026-12-29T13:06:31+00:00",
-   "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/photo-01-alji-pc-dashboard-726x522.jpg",
-   "summary": "정부 연구개발(R&D) 과제와 창업지원사업을 수행하는 스타트업에는 연구개발 못지않게 행정 업무도 부담이다.",
-   "category": "business",
-   "buzz": 0
-  },
-  {
-   "id": "7190b496c5ab",
-   "url": "https://www.venturesquare.net/1140819",
-   "title": "에이딘로보틱스, 섬유 제조 현장에 휴머노이드 적용…‘AI 데이터 팩토리’ 공동 개발",
-   "source": "벤처스퀘어",
-   "source_id": "venturesquare",
-   "published_at": "2026-12-29T12:59:29+00:00",
-   "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/MOU-13-747x522.jpg",
-   "summary": "섬유처럼 형태가 일정하지 않고 외부의 힘에 따라 쉽게 변형되는 소재를 다루는 작업은 로봇 자동화의 난도가 높은 분야다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
    "id": "781426bf03dd",
    "url": "https://discuss.pytorch.kr/t/mobius-1-flash-vllm-semantic-router-9b/13066",
    "title": "MOBIUS-1 Flash: vLLM Semantic Router 팀이 공개한, 일부 층을 두 번 실행하는 9B 결정 모델",
@@ -228,18 +336,6 @@
    "image": "https://discuss.pytorch.kr/uploads/default/optimized/3X/3/6/36a992252412b292684d7851306aeef2fcc5348f_2_1028x646.jpeg",
    "summary": "핵심 요약 vLLM Semantic Router 팀이 결정 모델 MOBIUS-1 Flash의 가중치를 Apache-2.0으로 공개했습니다.",
    "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "44faa0a190d5",
-   "url": "https://news.hada.io/topic?id=39941",
-   "title": "피와 땀과 맥주, 대형 음악 축제에서 모기는 누구에게 더 끌렸나",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-29T10:32:41+00:00",
-   "image": "https://social.news.hada.io/topic/39941/p2abfdef46421717486ad53e546b6b4a",
-   "summary": "네덜란드 Lowlands 음악 축제 참가자 465명을 조사한 결과, 최근 12시간 안에 맥주를 마신 사람은 마시지 않은 사람보다 팔 쪽에 모기가 앉은 횟수가 35",
-   "category": "etc",
    "buzz": 0
   },
   {
@@ -291,18 +387,6 @@
    "buzz": 0
   },
   {
-   "id": "e0d716160465",
-   "url": "https://www.venturesquare.net/1140796",
-   "title": "1년 새 매출 28배, 투자기관 63곳 확보…애즈플로우가 비상장기업 데이터에 베팅한 이유",
-   "source": "벤처스퀘어",
-   "source_id": "venturesquare",
-   "published_at": "2026-12-29T09:16:13+00:00",
-   "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/KakaoTalk_20261224_111500694-789x444.png",
-   "summary": "상장기업에 투자하려는 사람은 공시시스템을 통해 기업의 재무제표와 경영 현황, 주요 사업의 변화를 확인할 수 있다.",
-   "category": "business",
-   "buzz": 0
-  },
-  {
    "id": "14ee3213b170",
    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43459",
    "title": "삼성청년SW·AI아카데미, 누적 취업자 1만600명…피지컬 AI 시대 실전형 인재 양성 가속",
@@ -312,18 +396,6 @@
    "image": "https://cdn.aitimes.kr/news/thumbnail/202612/43459_65178_1023_v150.jpg",
    "summary": "삼성의 청년 소프트웨어(SW)·인공지능(AI) 인재 양성 프로그램이 누적 취업자 1만 명을 돌파하며 산업계의 실전형 AI 인재 확보와 국내 AI 생태계 확대에 기",
    "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "715579157c0b",
-   "url": "https://news.hada.io/topic?id=39940",
-   "title": "Show GN: mcp-audit – 오프라인 MCP 설정 보안 감사 · 툴 스키마 토큰 비용 측정 CLI (의존성 0개)",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-29T09:02:43+00:00",
-   "image": "https://social.news.hada.io/topic/39940/p15c22a4139b79ccb059d13d228d4d96",
-   "summary": "Claude Code, Cursor, VS Code, Codex CLI 등에 MCP 서버를 여러 개 붙여서 쓰다 보니 두 가지가 계속 찝찝했습니다.",
-   "category": "vibe_coding",
    "buzz": 0
   },
   {
@@ -360,7 +432,7 @@
    "image": "https://cdn.aitimes.com/news/photo/202612/218984_223799_5254.jpg",
    "summary": "'클로드'가 리만 가설을 증명하는 과정에서 생성한 방대한 수학 코드를 활용해 다른 AI의 수학 능력을 크게 향상하는 데 성공했다.",
    "category": "ai",
-   "buzz": 0
+   "buzz": 1
   },
   {
    "id": "d73d0c0e3755",
@@ -372,18 +444,6 @@
    "image": "https://cdn.bloter.net/news/thumbnail/202612/682741_298834_4557_v150.jpg",
    "summary": "올해 한국인이 사용한 애플리케이션(앱) 중 이용자 수와 실행 횟수가 가장 많았던 앱은 카카오톡, 사용 시간이 가장 길었던 앱은 유튜브인 것으로 나타났다.",
    "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "428ef37fecec",
-   "url": "https://news.hada.io/topic?id=39939",
-   "title": "Show GN: 네이버지도 후기 카카오맵 후기 같이 보는 확장 프로그램",
-   "source": "GeekNews",
-   "source_id": "geeknews",
-   "published_at": "2026-12-29T08:54:51+00:00",
-   "image": "https://social.news.hada.io/topic/39939/p3d57444089da836f3f0ec566c5a624e",
-   "summary": "맛집이나 카페 찾을 때 네이버 후기랑 카카오 후기 같이 보시는 분들을 위해 간단한 크롬 확장 프로그램을 만들어봤어요.",
-   "category": "etc",
    "buzz": 0
   },
   {
@@ -528,7 +588,7 @@
    "image": "https://cdn.newstheai.com/news/photo/202612/22106_22893_4422.jpg",
    "summary": "아스테로모프는 연구 맥락을 반영해 검색 문헌의 관련성을 재평가하는 리랭커 모델 ‘’아스테로랭크'를 개발했다고 29일 밝혔다.",
    "category": "ai",
-   "buzz": 2
+   "buzz": 1
   },
   {
    "id": "78cbab016a73",
@@ -540,7 +600,7 @@
    "image": "https://cdn.aitimes.com/news/photo/202612/218987_223803_324.jpg",
    "summary": "소니가 플레이스테이션 이용자의 개인정보를 AI 모델 학습에 활용할 수 있도록 개인정보 보호정책을 개정한 사실이 뒤늦게 알려졌다.",
    "category": "ai",
-   "buzz": 1
+   "buzz": 0
   },
   {
    "id": "3679c48d1909",
@@ -591,18 +651,6 @@
    "buzz": 0
   },
   {
-   "id": "a3c80f6b5490",
-   "url": "https://www.venturesquare.net/1140776",
-   "title": "도시를 그대로 복제…테크트리이노베이션, 피지컬 AI의 ‘훈련장’ 짓는다",
-   "source": "벤처스퀘어",
-   "source_id": "venturesquare",
-   "published_at": "2026-12-29T07:20:29+00:00",
-   "image": "https://www.venturesquare.net/wp-content/uploads/2026/12/tech2-789x428.jpg",
-   "summary": "테크트리이노베이션은 지난 5월 엔비디아와 진행하는 글로벌 협업 프로그램 엔업에 선정됐다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
    "id": "2520a285b8c9",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218975",
    "title": "GPU 메모리당 문서 저장 3배↑...노타, ICLR 논문 채택",
@@ -611,30 +659,6 @@
    "published_at": "2026-12-29T07:19:17+00:00",
    "image": "https://cdn.aitimes.com/news/photo/202612/218975_223787_1736.jpg",
    "summary": "노타(대표 채명수)는 자사 연구진이 참여한 논문 2편이 머신러닝 학회 'ICLR 2027'에 채택됐다고 29일 밝혔다.",
-   "category": "ai",
-   "buzz": 0
-  },
-  {
-   "id": "a9f289af638b",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218977",
-   "title": "아스테로모프, AI 논문 검색 모델 '아스테로랭크' 개발",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-29T07:18:54+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218977_223791_3833.jpg",
-   "summary": "아스테로모프(대표 이민형)는 연구 맥락에 맞춰 문헌 검색 결과를 재정렬하는 AI 문헌 검색 모델 '아스테로랭크(AsteroRank)'를 개발했다고 29일 밝혔다.",
-   "category": "ai",
-   "buzz": 2
-  },
-  {
-   "id": "bce4969684f0",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218980",
-   "title": "이 대통령 \"찾아가서 AI 가르치면 어떨까\"...'모두의 AI' 방문교육 제안",
-   "source": "AI타임스",
-   "source_id": "aitimes",
-   "published_at": "2026-12-29T07:18:24+00:00",
-   "image": "https://cdn.aitimes.com/news/photo/202612/218980_223795_1738.jpg",
-   "summary": "이재명 대통령이 경로당과 학교, 동호회 등을 직접 찾아가 정부의 대국민 AI 서비스 '모두의 AI(약칭 모두아이)' 활용법을 가르칠 인력을 일자리 사업으로 양성해",
    "category": "ai",
    "buzz": 0
   },
@@ -660,7 +684,7 @@
    "image": "https://cdn.aitimes.kr/news/thumbnail/202612/43476_65176_947_v150.jpg",
    "summary": "과학 초지능(Scientific Superintelligence) AI 기업 아스테로모프(대표 이민형)가 연구 목적과 실험 조건에 적합한 과학적 근거를 선별하는 ",
    "category": "ai",
-   "buzz": 2
+   "buzz": 1
   },
   {
    "id": "a351ac9b2201",
@@ -867,18 +891,6 @@
    "buzz": 1
   },
   {
-   "id": "54972e39818e",
-   "url": "https://www.bloter.net/news/articleView.html?idxno=682630",
-   "title": "[단독]SK하이닉스, 청주 HBM 후공정 또 확장…HBM4E 대응 채비",
-   "source": "블로터",
-   "source_id": "bloter",
-   "published_at": "2026-12-29T04:49:22+00:00",
-   "image": "https://cdn.bloter.net/news/thumbnail/202612/682630_298727_386_v150.jpg",
-   "summary": "SK하이닉스가 충북 청주 HBM(고대역폭메모리) 후공정 시설을 또 확장한다.",
-   "category": "business",
-   "buzz": 0
-  },
-  {
    "id": "44ea7248efcd",
    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43472",
    "title": "중기부, 9년 만에 기업성장정책실 신설…중소기업 AI 확산·신성장 산업 육성 강화",
@@ -999,18 +1011,6 @@
    "buzz": 0
   },
   {
-   "id": "dfbd6043f8e2",
-   "url": "https://discuss.pytorch.kr/t/pytorch-ai-23/13049",
-   "title": "PyTorch 개발자 셜록 황 인터뷰: AI 에이전트가 밤새 만든 코드를 검증하는 방법과 사람의 역할 [영문 인터뷰 / 한국어 자막 / 23분]",
-   "source": "PyTorchKR",
-   "source_id": "pytorchkr",
-   "published_at": "2026-12-29T02:30:36+00:00",
-   "image": "https://discuss.pytorch.kr/uploads/default/original/2X/f/fa98c2196c22febe7475e503792febf39ba7a0de.svg?v=16",
-   "summary": "핵심 요약 지난 11월 21일 진행되었던 PyTorch Day Korea 2026 행사에서 키노트 연사였던 Meta의 셜록 황(Sherlock Huang)님의 인",
-   "category": "vibe_coding",
-   "buzz": 0
-  },
-  {
    "id": "7a708933ec11",
    "url": "https://www.mobiinside.co.kr/2026/12/28/ad-zip-2026-december-week-3",
    "title": "[12월 3주차 Ad-Zip] AI 비서가 단골 가게만 예약하면, 새 손님은 어디서 만나나요?",
@@ -1032,7 +1032,7 @@
    "image": "https://cdn.byline.network/wp-content/uploads/2026/12/2026-IT-News-top-10_BN.jpg",
    "summary": "바이라인 주간 프리미엄 트렌드 리포트 502호가 발간됐습니다.",
    "category": "business",
-   "buzz": 0
+   "buzz": 1
   },
   {
    "id": "d18124dde10a",
